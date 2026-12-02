@@ -1,0 +1,2040 @@
+<title>부루마블 세계여행</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gaegu:wght@400;700&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+
+<style>
+:root{
+  --ink:#0E2038; --ink-soft:#33465F; --ink-faint:#7A8798;
+  --paper:#E8EDEF; --paper-2:#F4F7F8; --paper-3:#DCE4E7;
+  --line:#BFCBD1; --line-strong:#8F9FA8;
+  --orange:#E4572E; --teal:#1F7A73; --stamp:#B5403A;
+  --gold:#B8860B; --gold-bright:#D8A31A;
+  --shadow:0 1px 2px rgba(14,32,56,.10), 0 8px 24px rgba(14,32,56,.10);
+  --shadow-lift:0 4px 10px rgba(14,32,56,.14), 0 22px 50px rgba(14,32,56,.22);
+  --font-display:'Black Han Sans','IBM Plex Sans KR',system-ui,sans-serif;
+  --font-kid:'Gaegu','IBM Plex Sans KR',system-ui,sans-serif;
+  --font-body:'IBM Plex Sans KR',system-ui,-apple-system,'Malgun Gothic',sans-serif;
+  --font-mono:'IBM Plex Mono','IBM Plex Sans KR',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ink:#E4EBF1; --ink-soft:#AEBECD; --ink-faint:#7D8FA1;
+    --paper:#0B1524; --paper-2:#132133; --paper-3:#1C2E44;
+    --line:#2C4159; --line-strong:#46607E;
+    --orange:#FF7A52; --teal:#4FB3A8; --stamp:#E0685F;
+    --gold:#D8A31A; --gold-bright:#F0C247;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+    --shadow-lift:0 4px 10px rgba(0,0,0,.45), 0 22px 50px rgba(0,0,0,.55);
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#E4EBF1; --ink-soft:#AEBECD; --ink-faint:#7D8FA1;
+  --paper:#0B1524; --paper-2:#132133; --paper-3:#1C2E44;
+  --line:#2C4159; --line-strong:#46607E;
+  --orange:#FF7A52; --teal:#4FB3A8; --stamp:#E0685F;
+  --gold:#D8A31A; --gold-bright:#F0C247;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+  --shadow-lift:0 4px 10px rgba(0,0,0,.45), 0 22px 50px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+button{font-family:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:3px}
+
+/* ===== 16:9 무대 — 1600×900 을 화면에 꼭 맞게 확대·축소 ===== */
+html,body{height:100%}
+body{overflow:hidden}
+.viewport{position:fixed;inset:0;overflow:hidden;background:var(--paper)}
+.stage{position:absolute;top:0;left:0;width:1600px;height:900px;transform-origin:top left}
+.stage-grid{width:100%;height:100%;display:flex;flex-direction:column;gap:10px;padding:12px}
+html.portrait body{overflow:auto}
+html.portrait .viewport{position:relative;inset:auto;overflow:visible}
+
+.flag-img{display:inline-block;line-height:0;vertical-align:middle}
+.flag-img .fsvg{display:block;width:100%;height:auto;border-radius:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px}
+.lg{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--ink-soft)}
+.lg i{width:14px;height:14px;border-radius:3px;flex:none}
+.tiny{margin:0;font-size:13px;line-height:1.6;color:var(--ink-faint)}
+.tiny b{color:var(--ink-soft)}
+
+/* 위쪽 띠 — 팀마다 지금 어느 나라에 있는지 */
+.topbar{flex:none;display:flex;align-items:center;gap:16px;border-bottom:3px solid var(--ink);padding:0 4px 9px}
+.tb-brand{font-family:var(--font-display);font-size:27px;line-height:1;white-space:nowrap}
+.tb-brand em{font-style:normal;color:var(--orange)}
+.tb-teams{flex:1;display:flex;gap:10px;min-width:0}
+.tteam{display:flex;align-items:center;gap:9px;border:2px solid var(--line);border-radius:32px;
+  padding:5px 16px 5px 6px;background:var(--paper-2);min-width:0;transition:all .18s}
+.tteam.on{border-color:var(--orange);background:color-mix(in srgb,var(--orange) 12%,var(--paper-2));
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--orange) 24%,transparent)}
+.tteam .tb-bead{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:19px;flex:none}
+.tteam.on .tb-bead{width:40px;height:40px;font-size:23px}
+.tb-txt{display:flex;flex-direction:column;min-width:0;line-height:1.18}
+.tb-nm{font-size:11.5px;font-weight:600;color:var(--ink-faint);white-space:nowrap}
+.tb-at{font-family:var(--font-display);font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-ct{font-family:var(--font-mono);font-size:20px;font-weight:600;color:var(--orange);flex:none;font-variant-numeric:tabular-nums}
+.tb-hint{flex:1;font-family:var(--font-kid);font-size:22px;color:var(--ink-soft)}
+.tb-hint b{color:var(--orange)}
+.tb-actions{display:flex;gap:8px;flex:none}
+.tbtn{font-family:var(--font-body);font-weight:700;font-size:14.5px;background:transparent;
+  border:2px solid var(--line);color:var(--ink-soft);padding:10px 18px;border-radius:4px;cursor:pointer}
+.tbtn:hover{border-color:var(--orange);color:var(--orange)}
+.tbtn.solid{background:var(--orange);border-color:var(--orange);color:#fff}
+.tbtn.solid:hover{color:#fff;filter:brightness(1.06)}
+
+/* 보드 — 12칸 × 6칸 */
+.board{flex:none;align-self:center;width:1568px;display:grid;
+  grid-template-columns:repeat(12,128px);grid-template-rows:repeat(6,128px);
+  gap:2px;background:var(--line-strong);border:3px solid var(--ink);padding:2px;box-shadow:var(--shadow)}
+.cell{position:relative;background:var(--paper-2);border:0;padding:0;margin:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:1px;cursor:pointer;text-align:center;overflow:hidden;transition:background .15s}
+.cell:hover{background:var(--paper-3)}
+.cell .stripe{position:absolute;background:var(--g)}
+.cell.side-bottom .stripe{top:0;left:0;right:0;height:18%}
+.cell.side-top .stripe{bottom:0;left:0;right:0;height:18%}
+.cell.side-left .stripe{right:0;top:0;bottom:0;width:18%}
+.cell.side-right .stripe{left:0;top:0;bottom:0;width:18%}
+.cell.side-bottom{padding-top:18%}.cell.side-top{padding-bottom:18%}
+.cell.side-left{padding-right:18%}.cell.side-right{padding-left:18%}
+.cell .flag-img{margin-bottom:3px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.cell .city{font-family:var(--font-display);font-size:19px;line-height:1.05;letter-spacing:-.03em}
+.cell .nation{font-size:12px;color:var(--ink-faint);line-height:1.2;font-weight:500}
+.cell.visited-any::after{content:"";position:absolute;top:0;right:0;border-width:0 15px 15px 0;
+  border-style:solid;border-color:transparent var(--stamp) transparent transparent;opacity:.75}
+.cell.corner{background:var(--paper-3)}
+.cell .corner-icon{font-size:44px;line-height:1}
+.cell .corner-name{font-family:var(--font-display);font-size:20px;line-height:1.1}
+.cell .corner-sub{font-family:var(--font-mono);font-size:10px;color:var(--ink-faint)}
+.cell.selectable{background:color-mix(in srgb,var(--teal) 22%,var(--paper-2));animation:pulse 1.1s ease-in-out infinite}
+@keyframes pulse{50%{background:color-mix(in srgb,var(--teal) 42%,var(--paper-2))}}
+
+.tokens{position:absolute;bottom:4px;left:0;right:0;height:46px;display:flex;
+  justify-content:center;align-items:flex-end;gap:4px;pointer-events:none}
+.token{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:14px;
+  border:2px solid #FFFFFF;box-shadow:0 2px 4px rgba(0,0,0,.35);transition:width .2s,height .2s,font-size .2s}
+.token.now{width:46px;height:46px;font-size:26px;border:3px solid #FFFFFF;
+  box-shadow:0 0 0 3px var(--ink),0 5px 12px rgba(0,0,0,.45);animation:hop .62s ease-in-out infinite alternate}
+@keyframes hop{to{transform:translateY(-7px)}}
+
+/* 가운데 세계지도 */
+.console{grid-area:2/2/6/12;position:relative;overflow:hidden;background:#DCEAF1;
+  border:2px solid var(--ink);display:block}
+.console svg{display:block;width:100%;height:100%}
+.mapbadge{position:absolute;left:0;bottom:0;background:var(--ink);color:#F0F5F8;
+  padding:11px 24px 13px;display:flex;flex-direction:column;gap:1px;border-top-right-radius:4px;max-width:64%}
+.mapbadge .bd-t{font-family:var(--font-display);font-size:26px;line-height:1.1;color:#fff;display:flex;align-items:center;gap:9px}
+.mapbadge .bd-t em{font-style:normal;color:var(--gold-bright)}
+.mapbadge .bd-t i{width:16px;height:16px;border-radius:50%;display:inline-block;flex:none}
+.mapbadge .bd-s{font-family:var(--font-mono);font-size:11px;letter-spacing:.13em;color:#93A8BE;text-transform:uppercase}
+
+.mapbadge .bd-m{font-family:var(--font-kid);font-size:23px;line-height:1.25;color:#EAF1F8;margin-top:3px}
+
+/* 지도 위 주사위 */
+.rollfab{position:absolute;right:22px;bottom:22px;z-index:4;
+  font-family:var(--font-display);font-size:25px;line-height:1.15;text-align:center;
+  background:var(--orange);color:#fff;border:4px solid #fff;border-radius:18px;
+  padding:16px 24px;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.28),0 10px 24px rgba(0,0,0,.28);
+  transition:transform .1s,box-shadow .1s}
+.rollfab:hover{transform:translateY(-2px);box-shadow:0 8px 0 rgba(0,0,0,.28),0 12px 26px rgba(0,0,0,.3)}
+.rollfab:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.28)}
+.rollfab:disabled{background:#9AA9B4;cursor:not-allowed;transform:none;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.rollfab small{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;opacity:.85;margin-top:3px}
+
+.mdice{position:absolute;left:44%;top:62%;transform:translate(-50%,-50%);display:flex;gap:22px;
+  pointer-events:none;z-index:3;opacity:0;transition:opacity .25s}
+.mdice.show{opacity:1}
+.mdie{width:84px;height:84px;border-radius:14px;background:#FFFDF6;color:#10203a;
+  display:grid;place-items:center;font-family:var(--font-display);font-size:50px;
+  border:3px solid var(--ink);box-shadow:0 10px 20px rgba(0,0,0,.32),inset 0 -7px 0 rgba(0,0,0,.1)}
+.mdie.rollA{animation:tumbleA 1s cubic-bezier(.22,.68,.3,1)}
+.mdie.rollB{animation:tumbleB 1s cubic-bezier(.22,.68,.3,1)}
+@keyframes tumbleA{
+  0%{transform:translate(430px,170px) rotate(0deg) scale(.45)}
+  55%{transform:translate(150px,-70px) rotate(450deg) scale(1.18)}
+  80%{transform:translate(22px,30px) rotate(660deg) scale(.98)}
+  100%{transform:translate(0,0) rotate(720deg) scale(1)}}
+@keyframes tumbleB{
+  0%{transform:translate(480px,200px) rotate(0deg) scale(.45)}
+  55%{transform:translate(190px,20px) rotate(-400deg) scale(1.18)}
+  80%{transform:translate(34px,-26px) rotate(-610deg) scale(.98)}
+  100%{transform:translate(0,0) rotate(-720deg) scale(1)}}
+
+/* 시작·결과 시트 */
+.sheet{background:var(--paper-2);border:3px solid var(--ink);box-shadow:var(--shadow-lift);
+  padding:26px 30px 28px;width:min(92vw,560px);max-height:88vh;overflow-y:auto}
+.sheet.wide{width:min(95vw,1220px)}
+.sheet h2{font-family:var(--font-display);font-size:33px;margin:0 0 5px;line-height:1.1}
+.sheet .sub{font-size:14.5px;color:var(--ink-soft);margin:0 0 20px}
+.sheet .setup{display:flex;flex-direction:column;gap:16px}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.chip{background:var(--paper-3);border:2px solid var(--line);color:var(--ink-soft);padding:6px 15px;
+  font-size:14px;font-weight:600;cursor:pointer;border-radius:3px;transition:all .12s}
+.chip:hover{border-color:var(--orange)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper-2)}
+.field-label{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
+.setup{display:flex;flex-direction:column;gap:12px}
+.btn{font-family:var(--font-display);background:var(--orange);color:#fff;border:0;padding:14px 22px;font-size:24px;
+  cursor:pointer;border-radius:4px;box-shadow:0 4px 0 rgba(0,0,0,.28);transition:transform .1s,box-shadow .1s;width:100%}
+.btn:hover{transform:translateY(-1px);box-shadow:0 5px 0 rgba(0,0,0,.28)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+.btn:disabled{background:var(--line);color:var(--paper-2);box-shadow:none;transform:none;cursor:not-allowed}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--ink-soft);box-shadow:none;
+  font-family:var(--font-body);font-weight:700;font-size:14px;padding:8px 14px;width:auto}
+.btn.ghost:hover{border-color:var(--orange);transform:none}
+.btnrow{display:flex;gap:10px;align-items:center;margin-top:6px}
+
+/* 팀별 여권 — 게임이 끝나면 봅니다 */
+.rgrid{display:grid;gap:14px}
+.rteam{border:2px solid var(--line);border-radius:5px;padding:13px 15px 15px;background:var(--paper-2)}
+.rteam.win{border-color:var(--orange);border-width:3px;background:color-mix(in srgb,var(--orange) 8%,var(--paper-2))}
+.rhead{display:flex;align-items:center;gap:11px;border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:11px}
+.rhead .rb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:22px;flex:none}
+.rhead .rn{font-family:var(--font-display);font-size:21px;flex:1;min-width:0}
+.rhead .rc{font-family:var(--font-mono);font-size:25px;font-weight:600;color:var(--orange);font-variant-numeric:tabular-nums}
+.rhead .rc span{font-size:.5em;color:var(--ink-faint)}
+.rhead .crown{font-size:22px}
+.rflags{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.rstamp{border:2px solid var(--stamp);border-radius:50%;aspect-ratio:1/1;display:grid;place-items:center;
+  gap:1px;padding:5px;color:var(--stamp);transform:rotate(var(--rot,-6deg));background:#FFFDF8;
+  animation:thud .4s cubic-bezier(.2,1.6,.4,1)}
+@keyframes thud{0%{transform:rotate(var(--rot,-6deg)) scale(2.2);opacity:0}60%{opacity:1}100%{transform:rotate(var(--rot,-6deg)) scale(1);opacity:1}}
+.rstamp .nmk{font-family:var(--font-display);font-size:11px;line-height:1.02;text-align:center}
+.rstamp .dt{font-family:var(--font-mono);font-size:6.5px}
+.rstamp.bonus{border-color:var(--teal);color:var(--teal)}
+.rstamp.bonus .ic{font-size:17px;line-height:1.1}
+.rempty{font-size:14px;color:var(--ink-faint);padding:14px 0}
+
+/* ===== 카드 ===== */
+.scrim{position:fixed;inset:0;background:rgba(8,16,28,.72);display:none;align-items:center;justify-content:center;padding:14px;z-index:50;backdrop-filter:blur(3px)}
+.scrim.open{display:flex}
+.flipzone{width:min(94vw,1020px);height:min(88vh,640px);perspective:2200px}
+/* 나라 카드는 수업용이라 화면을 가득 채운다 */
+#cardScrim{padding:0}
+#cardScrim .flipzone{width:100vw;height:100vh;max-width:none;max-height:none;perspective:3000px}
+#cardScrim .face{border:0}
+/* 화면을 채운 만큼 글씨도 같이 키운다 - 교실 뒤에서도 읽혀야 한다 */
+#cardScrim .back-head{padding:clamp(11px,1.1vw,22px) clamp(14px,1.5vw,32px)}
+#cardScrim .back-head .fl{font-size:clamp(32px,2.6vw,58px)}
+#cardScrim .back-head .cn{font-size:clamp(22px,1.9vw,42px)}
+#cardScrim .back-head .en{font-size:clamp(10px,.8vw,17px)}
+#cardScrim .back-head .close{width:clamp(34px,3vw,56px);height:clamp(34px,3vw,56px);font-size:clamp(17px,1.4vw,29px)}
+#cardScrim .pg-body{padding:clamp(20px,2vw,44px) clamp(24px,2.4vw,52px) clamp(16px,1.6vw,36px);gap:clamp(13px,1.2vw,28px)}
+#cardScrim .pg-title{font-size:clamp(31px,2.6vw,58px)}
+#cardScrim .pg-text{font-size:clamp(28px,2.2vw,50px)}
+#cardScrim .greet{font-size:clamp(44px,3.6vw,84px)}
+#cardScrim .greet small{font-size:clamp(13px,.95vw,22px)}
+#cardScrim .factchip{font-size:clamp(15px,1.15vw,26px)}
+#cardScrim .link .ic{font-size:clamp(30px,2.3vw,50px)}
+#cardScrim .link .t1{font-size:clamp(17px,1.3vw,29px)}
+#cardScrim .link .t2{font-size:clamp(12.5px,.95vw,21px)}
+#cardScrim .navbtn{font-size:clamp(21px,1.7vw,38px);padding:clamp(11px,1vw,20px) clamp(24px,2.2vw,48px)}
+#cardScrim .dot-pg{width:clamp(14px,1.1vw,24px);height:clamp(14px,1.1vw,24px)}
+#cardScrim .vidflag{font-size:clamp(110px,9vw,200px)}
+#cardScrim .vidcap{font-size:clamp(26px,2.1vw,46px)}
+#cardScrim .inkstamp{width:clamp(110px,8.5vw,188px);height:clamp(110px,8.5vw,188px)}
+#cardScrim .inkstamp .s1{font-size:clamp(15px,1.2vw,26px)}
+#cardScrim .inkstamp .s2{font-size:clamp(8.5px,.68vw,15px)}
+#cardScrim .front .bigflag{font-size:clamp(96px,8vw,184px)}
+#cardScrim .front .route{font-size:clamp(56px,4.6vw,104px)}
+.card3d{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.75,.2,1)}
+.card3d.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border:3px solid var(--ink);background:var(--paper-2);box-shadow:var(--shadow-lift);display:flex;flex-direction:column;overflow:hidden}
+.face.back{transform:rotateY(180deg)}
+.face.front{background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(31,122,115,.05) 12px 24px),var(--paper-2);
+  align-items:center;justify-content:center;gap:12px;padding:26px;text-align:center}
+.front .airline{font-family:var(--font-mono);font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--teal)}
+.front .bigflag{font-size:96px;line-height:1;filter:drop-shadow(0 6px 12px rgba(0,0,0,.2))}
+.front .route{font-family:var(--font-display);font-size:56px;line-height:1}
+.front .sub{font-family:var(--font-mono);font-size:13px;letter-spacing:.12em;color:var(--ink-soft)}
+.front .barcode{width:60%;height:34px;margin-top:6px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px);opacity:.75}
+.front .hint{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;color:var(--ink-faint)}
+
+.back-head{flex:none;background:var(--ink);color:#F0F5F8;padding:11px 14px;display:flex;align-items:center;gap:11px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .back-head{background:#060D18}}
+:root[data-theme="dark"] .back-head{background:#060D18}
+.back-head .fl{font-size:32px;line-height:1;flex:none}
+.back-head .names{min-width:0;flex:1}
+.back-head .cn{font-family:var(--font-display);font-size:22px;line-height:1.1;color:#fff}
+.back-head .en{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;color:#93A8BE;text-transform:uppercase}
+.back-head .close{background:transparent;border:1px solid #3B5673;color:#C7D6E4;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:17px;flex:none}
+.back-head .close:hover{border-color:var(--orange);color:var(--orange)}
+
+.pager{flex:1;position:relative;overflow:hidden;background:var(--paper-2)}
+.pg{position:absolute;inset:0;display:grid;grid-template-columns:44% 56%;transition:grid-template-columns .25s ease}
+/* 가로로 긴 사진은 사진 칸을 넓혀 준다 - 흐린 여백을 줄이고 사진을 크게 보여주려고 */
+.pg.wide{grid-template-columns:62% 38%}
+.pg.enter-r{animation:slideR .32s ease}
+.pg.enter-l{animation:slideL .32s ease}
+@keyframes slideR{from{transform:translateX(18%);opacity:0}}
+@keyframes slideL{from{transform:translateX(-18%);opacity:0}}
+
+.artcol{background:#FDFBF4;border-right:3px solid var(--ink);position:relative;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;overflow:hidden}
+/* 사진은 비율을 가리지 않는다 - 3:4든 16:9든 통째로 보이고, 남는 자리는 같은 사진을 흐리게 깔아 채운다 */
+.artcol .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;z-index:2}
+.artcol .photobg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:1;
+  filter:blur(26px) saturate(1.2);transform:scale(1.15);opacity:.55;pointer-events:none}
+.artfb{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.artcol .tapehint,.artcol .inkstamp{z-index:3}
+.artcol .vidflag,.artcol .vidcap{position:relative;z-index:2}
+.artfill{width:100%}
+.artfill svg{display:block;width:100%;height:auto}
+.tapehint{position:absolute;right:10px;bottom:8px;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:#8A9099}
+.plate{width:178px;height:178px;border-radius:50%;background:#fff;border:5px solid #E3DCC9;display:grid;place-items:center;font-size:86px;box-shadow:0 7px 0 rgba(0,0,0,.06)}
+.side-emo{display:flex;gap:20px;font-size:46px}
+.party{width:100%;display:flex;justify-content:center;align-items:center;gap:20px;font-size:62px;position:relative;min-height:180px}
+.party .conf{position:absolute;width:11px;height:11px;border-radius:2px;opacity:.85}
+.frame{width:168px;height:196px;border:6px solid #C7A867;border-radius:7px;background:linear-gradient(#FFF9EC,#F2E7CE);display:grid;place-items:center;font-size:78px;box-shadow:0 7px 0 rgba(0,0,0,.08)}
+.nameplate{background:var(--ink);color:#fff;font-family:var(--font-display);font-size:20px;padding:4px 18px;border-radius:2px}
+.vidflag{font-size:110px;line-height:1;filter:drop-shadow(0 7px 14px rgba(0,0,0,.18))}
+.vidcap{font-family:var(--font-display);font-size:26px;color:var(--ink);text-align:center;line-height:1.2}
+.vidcap small{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:#8A9099;margin-top:6px}
+
+.pg-body{padding:20px 24px 16px;display:flex;flex-direction:column;gap:13px;overflow-y:auto}
+.pg-title{font-family:var(--font-display);font-size:31px;line-height:1.12;margin:0;color:var(--ink);text-wrap:balance}
+.pg-text{font-family:var(--font-kid);font-size:28px;line-height:1.5;color:var(--ink);margin:0}
+.pg-text b{color:var(--orange)}
+.greet{font-family:var(--font-display);font-size:44px;line-height:1.05;color:var(--teal)}
+.greet small{display:block;font-family:var(--font-mono);font-size:13px;letter-spacing:.12em;color:var(--ink-faint);margin-top:4px}
+.chiprow{display:flex;gap:8px;flex-wrap:wrap}
+.factchip{background:var(--paper-3);border:1px solid var(--line);padding:5px 13px;font-size:15px;font-weight:600;border-radius:16px;display:flex;align-items:center;gap:6px}
+.factchip i{font-style:normal;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;color:var(--teal);text-transform:uppercase}
+.links{display:flex;flex-direction:column;gap:10px}
+.link{display:flex;align-items:center;gap:13px;text-decoration:none;border:2px solid var(--line);padding:13px 15px;background:var(--paper-2);transition:border-color .12s,transform .12s;border-radius:4px}
+.link:hover{border-color:var(--orange);transform:translateX(3px)}
+.link .ic{font-size:30px;line-height:1;flex:none}
+.link .tx{min-width:0;flex:1}
+.link .t1{font-weight:700;font-size:17px;line-height:1.25}
+.link .t2{font-size:12.5px;color:var(--ink-faint);line-height:1.3}
+.link .ar{color:var(--orange);font-size:19px;flex:none}
+.link.kid{border-color:var(--gold-bright);background:color-mix(in srgb,var(--gold-bright) 10%,var(--paper-2))}
+.link.official{border-left:5px solid var(--stamp)}
+
+.inkstamp{position:absolute;top:14px;right:14px;width:110px;height:110px;border-radius:50%;border:3px double var(--stamp);
+  color:var(--stamp);display:grid;place-items:center;text-align:center;transform:rotate(-14deg);pointer-events:none;opacity:.92;
+  background:rgba(253,251,244,.55);animation:thud .45s cubic-bezier(.2,1.6,.4,1);z-index:3}
+.inkstamp .s1{font-family:var(--font-display);font-size:15px;line-height:1}
+.inkstamp .s2{font-family:var(--font-mono);font-size:8.5px}
+
+.pgnav{flex:none;border-top:3px solid var(--ink);background:var(--paper-3);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px}
+.navbtn{font-family:var(--font-display);font-size:21px;background:var(--ink);color:var(--paper-2);border:0;border-radius:5px;
+  padding:11px 24px;cursor:pointer;display:flex;align-items:center;gap:7px;box-shadow:0 4px 0 rgba(0,0,0,.28)}
+.navbtn:disabled{opacity:.3;cursor:not-allowed;box-shadow:none}
+.navbtn.go{background:var(--orange);color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .navbtn{background:var(--teal);color:#06131c}}
+:root[data-theme="dark"] .navbtn{background:var(--teal);color:#06131c}
+.dots{display:flex;gap:9px}
+.dot-pg{width:14px;height:14px;border-radius:50%;border:2px solid var(--line-strong);background:transparent;padding:0;cursor:pointer}
+.dot-pg[aria-current="true"]{background:var(--orange);border-color:var(--orange);transform:scale(1.2)}
+
+.eventcard{width:min(94vw,430px);border:3px solid var(--ink);background:var(--paper-2);box-shadow:var(--shadow-lift);animation:dealin .35s cubic-bezier(.2,1.3,.4,1)}
+@keyframes dealin{from{transform:translateY(26px) rotate(-3deg);opacity:0}}
+.eventcard .ehead{padding:13px 18px;display:flex;align-items:center;gap:10px;background:var(--gold-bright);color:#1A1203}
+.eventcard.welfare .ehead{background:var(--teal);color:#fff}
+.eventcard.notice .ehead{background:var(--ink);color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eventcard.notice .ehead{background:#060D18}}
+:root[data-theme="dark"] .eventcard.notice .ehead{background:#060D18}
+.eventcard .ehead .ei{font-size:28px;line-height:1}
+.eventcard .ehead .et{font-family:var(--font-display);font-size:19px;line-height:1.1}
+.eventcard .ehead .es{font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.eventcard .ebody{padding:24px 20px;font-family:var(--font-kid);font-size:28px;line-height:1.45;text-align:center}
+.eventcard .efoot{padding:0 18px 18px;display:flex;justify-content:center}
+.eventcard .ebtn{font-family:var(--font-display);background:var(--ink);color:var(--paper-2);border:0;padding:11px 30px;font-size:17px;cursor:pointer;border-radius:3px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .eventcard .ebtn{background:var(--orange);color:#fff}}
+:root[data-theme="dark"] .eventcard .ebtn{background:var(--orange);color:#fff}
+
+@media (prefers-reduced-motion: reduce){*{animation-duration:.001s !important;transition-duration:.001s !important}}
+/* 좁은 화면(세로 태블릿·휴대폰)에서는 카드가 위아래로 쌓입니다 */
+@media (max-width:820px){
+  .flipzone{width:96vw;height:92vh}
+  .pg{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
+  .artcol{border-right:0;border-bottom:3px solid var(--ink);padding:10px}
+  .plate{width:130px;height:130px;font-size:62px}.side-emo{font-size:34px}
+  .frame{width:120px;height:142px;font-size:58px}.party{font-size:46px;min-height:120px}
+  .vidflag{font-size:74px}
+  .pg-title{font-size:24px}.pg-text{font-size:23px}.greet{font-size:34px}
+}
+</style>
+
+<div class="viewport" id="viewport">
+ <div class="stage" id="stage">
+  <div class="stage-grid">
+    <header class="topbar">
+      <div class="tb-brand">부루마블 <em>세계여행</em></div>
+      <div class="tb-teams" id="tbTeams"></div>
+      <div class="tb-actions" id="tbActions"></div>
+    </header>
+    <div class="board" id="board"></div>
+  </div>
+ </div>
+</div>
+
+<div class="scrim" id="setupScrim">
+  <div class="sheet" id="setupBox"></div>
+</div>
+
+<div class="scrim" id="resultScrim">
+  <div class="sheet wide" id="resultBox"></div>
+</div>
+
+<div class="scrim" id="cardScrim">
+  <div class="flipzone">
+    <div class="card3d" id="card3d">
+      <div class="face front" id="cardFront"></div>
+      <div class="face back">
+        <div class="back-head" id="cardHead"></div>
+        <div class="pager" id="pager"></div>
+        <div class="pgnav" id="pgnav"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="eventScrim"><div class="eventcard" id="eventCard"></div></div>
+
+<script>
+/* ============================================================
+   1. 그림 라이브러리 — 나라마다 한 장면씩 직접 그린 SVG
+   ============================================================ */
+const S_ = (sky,ground,inner,gy)=>
+ '<svg viewBox="0 0 200 130" role="img" aria-hidden="true">'+
+ '<rect width="200" height="130" fill="'+sky+'"/>'+
+ '<rect y="'+(gy||102)+'" width="200" height="'+(130-(gy||102))+'" fill="'+ground+'"/>'+inner+'</svg>';
+
+const sun=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+(c||'#F7C948')+'"/>';
+const cloud=(x,y,s,c)=>'<g transform="translate('+x+','+y+') scale('+s+')" fill="'+(c||'#FFFFFF')+'">'+
+  '<ellipse cx="0" cy="0" rx="15" ry="8"/><ellipse cx="-10" cy="3" rx="9" ry="6"/><ellipse cx="11" cy="3" rx="10" ry="6"/></g>';
+const pine=(x,y,s,c)=>'<g transform="translate('+x+','+y+') scale('+s+')">'+
+  '<rect x="-2" y="-6" width="4" height="10" fill="#6B4A2F"/>'+
+  '<polygon points="0,-40 -12,-14 12,-14" fill="'+(c||'#2F6B4F')+'"/>'+
+  '<polygon points="0,-52 -9,-28 9,-28" fill="'+(c||'#2F6B4F')+'"/></g>';
+const palm=(x,y,s)=>'<g transform="translate('+x+','+y+') scale('+s+')">'+
+  '<path d="M0 0 C-2 -14 -3 -26 -7 -38 L-1 -38 C1 -26 2 -14 3 0Z" fill="#7A5A3A"/>'+
+  '<g fill="#2E8B57"><path d="M-5 -38 C-20 -46 -30 -40 -34 -33 C-24 -38 -14 -37 -5 -33Z"/>'+
+  '<path d="M-4 -39 C-14 -54 -6 -62 2 -64 C-4 -56 -3 -47 -1 -39Z"/>'+
+  '<path d="M-3 -39 C8 -54 20 -52 26 -46 C16 -48 6 -44 0 -37Z"/>'+
+  '<path d="M-3 -37 C10 -34 18 -27 20 -20 C14 -28 4 -32 -2 -32Z"/></g>'+
+  '<circle cx="-4" cy="-34" r="2.5" fill="#B5651D"/><circle cx="2" cy="-33" r="2.5" fill="#B5651D"/></g>';
+const wave=(y,c,o)=>'<path d="M0 '+y+' q12 -5 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 V130 H0Z" fill="'+c+'" opacity="'+(o||1)+'"/>';
+const hill=(cx,cy,rx,ry,c)=>'<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="'+c+'"/>';
+const bird=(x,y,s)=>'<path d="M'+x+' '+y+' q'+(3*s)+' '+(-2.5*s)+' '+(6*s)+' 0 q'+(3*s)+' '+(-2.5*s)+' '+(6*s)+' 0" stroke="#41566E" stroke-width="'+(1.3*s)+'" fill="none" stroke-linecap="round"/>';
+
+const ART = {
+ taipei: S_('#BCE0F0','#5E9B62',
+  hill(30,108,46,20,'#4E8A56')+hill(172,108,44,18,'#4E8A56')+
+  '<rect x="78" y="88" width="44" height="16" fill="#9FB3BF"/>'+
+  '<rect x="88" y="30" width="24" height="60" fill="#8CA6B4"/>'+
+  '<g fill="#7E9AAA">'+[0,1,2,3,4,5].map(i=>'<polygon points="'+(86-1)+','+(84-i*10)+' '+(114+1)+','+(84-i*10)+' '+(111)+','+(76-i*10)+' '+(89)+','+(76-i*10)+'"/>').join('')+'</g>'+
+  '<rect x="97" y="10" width="6" height="20" fill="#6B8796"/>'+
+  '<rect x="20" y="86" width="16" height="18" fill="#C9D6DE"/><rect x="164" y="90" width="18" height="14" fill="#C9D6DE"/>'+
+  cloud(40,26,.8)+cloud(160,20,.7)),
+
+ beijing: S_('#CDE7F2','#8FA86B',
+  hill(24,106,58,26,'#7C9A5E')+hill(150,104,66,30,'#87A366')+
+  '<path d="M-4 96 L36 78 L74 88 L118 64 L158 74 L204 52" stroke="#BFB08E" stroke-width="13" fill="none" stroke-linejoin="round"/>'+
+  '<g fill="#A79878">'+[8,34,60,86,112,138,164,190].map(x=>'<rect x="'+x+'" y="'+(92-x*0.22)+'" width="6" height="7"/>').join('')+'</g>'+
+  '<rect x="108" y="46" width="24" height="24" fill="#9C8C6C"/>'+
+  '<polygon points="104,46 136,46 130,36 110,36" fill="#7E5B3C"/>'+
+  sun(172,26,13,'#F4B740')+cloud(52,24,.7)),
+
+ manila: S_('#BFE8F3','#F0DCB0',
+  sun(168,26,15)+cloud(44,24,.8)+
+  wave(96,'#57B6C9')+wave(104,'#3E9DB4',.9)+
+  hill(30,100,40,16,'#EBD4A4')+
+  palm(42,100,1.05)+palm(66,102,.8)+
+  '<g transform="translate(130,96)"><path d="M-26 0 q26 12 52 0 q-26 6 -52 0Z" fill="#B9793F"/>'+
+  '<rect x="-2" y="-24" width="3" height="24" fill="#8A5A2B"/>'+
+  '<polygon points="1,-24 22,-6 1,-6" fill="#FFFFFF"/>'+
+  '<path d="M-30 -2 L-30 4 M30 -2 L30 4" stroke="#8A5A2B" stroke-width="2"/></g>'),
+
+ singapore: S_('#C9E6F5','#3E8FB0',
+  cloud(36,22,.8)+cloud(164,28,.7)+
+  '<rect x="56" y="40" width="17" height="62" fill="#D7E3EA"/>'+
+  '<rect x="90" y="40" width="17" height="62" fill="#C9D8E1"/>'+
+  '<rect x="124" y="40" width="17" height="62" fill="#D7E3EA"/>'+
+  '<path d="M46 40 q54 -16 108 0 q-54 -6 -108 0Z" fill="#8FA8B6"/>'+
+  '<rect x="46" y="30" width="108" height="11" rx="5" fill="#A8BECC"/>'+
+  '<g fill="#4FA64F"><circle cx="52" cy="26" r="4"/><circle cx="146" cy="26" r="4"/></g>'+
+  wave(104,'#2F7C9B',.9)+
+  '<g fill="#F4F8FA" opacity=".5">'+[60,95,128].map(x=>'<rect x="'+x+'" y="108" width="9" height="16"/>').join('')+'</g>'),
+
+ cairo: S_('#F6D68C','#E8C77E',
+  sun(40,30,18,'#F79D3C')+
+  '<polygon points="118,100 156,30 194,100" fill="#D9B472"/><polygon points="156,30 194,100 156,100" fill="#C69E5C"/>'+
+  '<polygon points="72,100 100,50 128,100" fill="#D9B472"/><polygon points="100,50 128,100 100,100" fill="#C69E5C"/>'+
+  '<polygon points="30,100 50,64 70,100" fill="#CFA966"/>'+
+  '<g transform="translate(46,86)"><path d="M0 16 q6 -14 30 -14 L38 16Z" fill="#C99C57"/>'+
+  '<rect x="26" y="-8" width="13" height="14" rx="4" fill="#C99C57"/>'+
+  '<rect x="24" y="-11" width="17" height="6" rx="2" fill="#9C7A42"/>'+
+  '<circle cx="35" cy="-2" r="1.4" fill="#5C452A"/></g>'+
+  '<ellipse cx="100" cy="104" rx="100" ry="7" fill="#DCBA72"/>'),
+
+ istanbul: S_('#F3D9E6','#D9B98C',
+  sun(30,96,22,'#F9C46B')+
+  '<g fill="#C9A87C">'+[[30,102,16,34],[52,104,11,26],[168,102,15,32]].map(p=>'<polygon points="'+p[0]+','+p[1]+' '+(p[0]-p[2]/2)+','+(p[1])+' '+p[0]+','+(p[1]-p[3])+' '+(p[0]+p[2]/2)+','+p[1]+'"/>').join('')+'</g>'+
+  '<g transform="translate(96,40)"><ellipse cx="0" cy="0" rx="26" ry="24" fill="#E0584A"/>'+
+  '<path d="M-26 0 a26 24 0 0 1 52 0Z" fill="#C7453A"/>'+
+  '<rect x="-16" y="22" width="32" height="12" rx="3" fill="#8A5A3C"/>'+
+  '<g stroke="#F4E3C8" stroke-width="2" fill="none"><path d="M-18 -10 q18 -12 36 0"/></g></g>'+
+  '<g transform="translate(150,52)"><ellipse cx="0" cy="0" rx="17" ry="15" fill="#4E9DBE"/><rect x="-10" y="14" width="20" height="8" rx="2" fill="#8A5A3C"/></g>'+
+  '<g transform="translate(50,44)"><ellipse cx="0" cy="0" rx="14" ry="12" fill="#7BAE5C"/><rect x="-8" y="11" width="16" height="7" rx="2" fill="#8A5A3C"/></g>'),
+
+ athens: S_('#BFE2F2','#CFC3A6',
+  sun(166,26,14)+cloud(40,24,.7)+
+  '<rect x="40" y="94" width="122" height="8" fill="#DCD3BC"/><rect x="46" y="86" width="110" height="8" fill="#E8E0CB"/>'+
+  '<g fill="#F1EAD8">'+[54,68,82,96,110,124,138].map(x=>'<rect x="'+x+'" y="46" width="9" height="40"/>').join('')+'</g>'+
+  '<rect x="44" y="38" width="114" height="9" fill="#E8E0CB"/>'+
+  '<polygon points="101,14 158,38 44,38" fill="#F1EAD8"/><polygon points="101,20 150,38 52,38" fill="#DCD3BC"/>'+
+  '<g fill="#3C6B45"><ellipse cx="16" cy="82" rx="7" ry="22"/><ellipse cx="186" cy="84" rx="6" ry="19"/></g>'),
+
+ copenhagen: S_('#D3E9F3','#5FA3C4',
+  cloud(36,22,.8)+cloud(158,26,.7)+
+  '<g>'+[['#E05B4E',36],['#F0B94A',66],['#4E8FBF',96],['#5FA86B',126],['#E28FA8',156]].map(h=>
+   '<g><rect x="'+h[1]+'" y="52" width="26" height="50" fill="'+h[0]+'"/>'+
+   '<polygon points="'+(h[1]-3)+',52 '+(h[1]+13)+',34 '+(h[1]+29)+',52" fill="#7B5C48"/>'+
+   '<rect x="'+(h[1]+5)+'" y="60" width="7" height="9" fill="#FFF8E8"/>'+
+   '<rect x="'+(h[1]+15)+'" y="60" width="7" height="9" fill="#FFF8E8"/>'+
+   '<rect x="'+(h[1]+9)+'" y="80" width="9" height="22" fill="#FFF8E8"/></g>').join('')+'</g>'+
+  wave(104,'#4A8FB2',.95)+
+  '<g transform="translate(30,92)" stroke="#2A3F55" stroke-width="2.4" fill="none">'+
+  '<circle cx="0" cy="6" r="7"/><circle cx="22" cy="6" r="7"/>'+
+  '<path d="M0 6 L9 -4 L22 6 M9 -4 L14 -4 M9 -4 L4 6"/></g>'),
+
+ stockholm: S_('#1B2F52','#E9F1F7',
+  '<g fill="none" stroke-width="7" stroke-linecap="round" opacity=".8">'+
+  '<path d="M6 40 q50 -24 96 -6 t92 -12" stroke="#5FE0A8"/>'+
+  '<path d="M6 54 q50 -22 96 -4 t92 -10" stroke="#8FE8D0" opacity=".7"/>'+
+  '<path d="M6 68 q50 -20 96 -2 t92 -8" stroke="#C6A8F0" opacity=".55"/></g>'+
+  '<g fill="#F6FAFF">'+[[24,18],[60,12],[96,22],[132,14],[168,20],[44,34],[150,36],[112,40]].map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="1.5"/>').join('')+'</g>'+
+  pine(34,104,1.05,'#1E4A38')+pine(60,106,.8,'#235741')+pine(160,104,1,'#1E4A38')+pine(182,107,.72,'#235741')+
+  '<g transform="translate(104,86)"><rect x="-20" y="-2" width="40" height="20" fill="#B2453C"/>'+
+  '<polygon points="-24,-2 0,-20 24,-2" fill="#EDF3F8"/>'+
+  '<rect x="-6" y="6" width="11" height="12" fill="#F6D46A"/></g>'),
+
+ bern: S_('#CFE7F5','#7FA86A',
+  '<polygon points="100,12 156,102 44,102" fill="#8FA3B4"/>'+
+  '<polygon points="100,12 126,54 100,46 78,58" fill="#F4F9FC"/>'+
+  '<polygon points="40,52 78,102 8,102" fill="#A3B5C4"/><polygon points="40,52 56,74 40,68 28,78" fill="#F4F9FC"/>'+
+  pine(24,104,.9,'#2F6B4F')+pine(178,104,1,'#2F6B4F')+pine(160,106,.7,'#35755A')+
+  '<g transform="translate(112,92)"><rect x="-14" y="-8" width="28" height="14" rx="5" fill="#FFFDF6"/>'+
+  '<circle cx="-17" cy="-9" r="6" fill="#FFFDF6"/><circle cx="-20" cy="-12" r="2" fill="#3A3A3A"/>'+
+  '<g fill="#4A3B32"><rect x="-9" y="5" width="3" height="7"/><rect x="6" y="5" width="3" height="7"/></g>'+
+  '<ellipse cx="4" cy="-4" rx="5" ry="4" fill="#6B5B52"/><rect x="-19" y="-4" width="4" height="3" fill="#C9A227"/></g>'+
+  cloud(44,24,.75)),
+
+ berlin: S_('#D6E7F2','#4F7A4A',
+  cloud(36,22,.7)+cloud(168,28,.6)+
+  hill(100,110,70,26,'#5C8A52')+
+  '<g><rect x="78" y="52" width="46" height="50" fill="#F2EFE6"/>'+
+  '<rect x="62" y="68" width="18" height="34" fill="#E6E2D6"/><rect x="122" y="72" width="16" height="30" fill="#E6E2D6"/>'+
+  '<rect x="86" y="26" width="13" height="30" fill="#F7F4EC"/><rect x="104" y="32" width="11" height="24" fill="#F7F4EC"/>'+
+  '<polygon points="92,10 100,26 85,26" fill="#4A6E8C"/><polygon points="109,18 116,32 103,32" fill="#4A6E8C"/>'+
+  '<polygon points="60,58 71,68 53,68" fill="#4A6E8C"/><polygon points="130,62 139,72 121,72" fill="#4A6E8C"/>'+
+  '<g fill="#4A6E8C">'+[[84,64],[96,64],[108,64],[84,82],[96,82],[108,82]].map(p=>'<rect x="'+p[0]+'" y="'+p[1]+'" width="7" height="11" rx="3.5"/>').join('')+'</g></g>'+
+  pine(24,106,.85,'#2F5E3E')+pine(178,108,.75,'#2F5E3E')),
+
+ ottawa: S_('#CFE6F2','#4A7F9E',
+  '<g transform="translate(168,26)" fill="#D0453B"><path d="M0 -14 L4 -6 L11 -9 L8 -1 L15 1 L8 5 L10 12 L2 9 L0 16 L-2 9 L-10 12 L-8 5 L-15 1 L-8 -1 L-11 -9 L-4 -6Z"/><rect x="-1" y="12" width="2" height="8"/></g>'+
+  '<rect x="0" y="46" width="86" height="22" fill="#6B8F5C"/><rect x="118" y="42" width="82" height="26" fill="#6B8F5C"/>'+
+  '<rect x="0" y="62" width="86" height="10" fill="#5A7A4C"/><rect x="118" y="62" width="82" height="10" fill="#5A7A4C"/>'+
+  '<g fill="#EAF6FB">'+[0,1,2,3,4,5,6].map(i=>'<rect x="'+(86-0)+'" y="68" width="0" height="0"/>').join('')+'</g>'+
+  '<rect x="82" y="60" width="40" height="46" fill="#E9F7FC"/>'+
+  '<g fill="#FFFFFF" opacity=".85">'+[84,92,100,108,116].map(x=>'<rect x="'+x+'" y="60" width="4" height="46" rx="2"/>').join('')+'</g>'+
+  wave(100,'#5FA3C4')+
+  '<g fill="#FFFFFF" opacity=".75"><ellipse cx="102" cy="104" rx="26" ry="8"/><ellipse cx="78" cy="108" rx="16" ry="6"/><ellipse cx="128" cy="108" rx="16" ry="6"/></g>'),
+
+ buenos: S_('#CFE9F5','#8FBF63',
+  '<g transform="translate(150,34)"><circle r="17" fill="#F6C445"/>'+
+  '<g stroke="#F6C445" stroke-width="3" stroke-linecap="round">'+[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;return '<line x1="'+(19*Math.cos(r)).toFixed(1)+'" y1="'+(19*Math.sin(r)).toFixed(1)+'" x2="'+(27*Math.cos(r)).toFixed(1)+'" y2="'+(27*Math.sin(r)).toFixed(1)+'"/>';}).join('')+'</g></g>'+
+  hill(40,104,60,16,'#7FB35A')+
+  '<g stroke="#8A6A46" stroke-width="2.4"><line x1="0" y1="92" x2="200" y2="92"/><line x1="0" y1="99" x2="200" y2="99"/>'+
+  [14,54,94,134,174].map(x=>'<line x1="'+x+'" y1="84" x2="'+x+'" y2="106"/>').join('')+'</g>'+
+  '<g transform="translate(70,92)"><rect x="-16" y="-9" width="32" height="15" rx="5" fill="#8B5A3C"/>'+
+  '<circle cx="-19" cy="-10" r="6" fill="#8B5A3C"/><circle cx="-22" cy="-13" r="2" fill="#2E2220"/>'+
+  '<g fill="#5E3A26"><rect x="-10" y="5" width="3" height="8"/><rect x="7" y="5" width="3" height="8"/></g>'+
+  '<ellipse cx="4" cy="-5" rx="6" ry="4" fill="#FFFFFF" opacity=".8"/></g>'+
+  '<g transform="translate(122,96) scale(.72)"><rect x="-16" y="-9" width="32" height="15" rx="5" fill="#F0E4D2"/>'+
+  '<circle cx="-19" cy="-10" r="6" fill="#F0E4D2"/><circle cx="-22" cy="-13" r="2" fill="#2E2220"/>'+
+  '<g fill="#C9B79C"><rect x="-10" y="5" width="3" height="8"/><rect x="7" y="5" width="3" height="8"/></g></g>'),
+
+ saopaulo: S_('#BCDDF0','#5C8A52',
+  cloud(38,24,.8)+cloud(164,32,.7)+
+  hill(100,116,86,44,'#4E7A48')+hill(36,118,46,26,'#5C8A52')+hill(168,120,44,24,'#5C8A52')+
+  '<g transform="translate(100,54)" fill="#E9E6DC">'+
+  '<rect x="-2.5" y="-16" width="5" height="6" rx="2"/><circle cx="0" cy="-19" r="4.2"/>'+
+  '<rect x="-26" y="-10" width="52" height="6" rx="3"/>'+
+  '<path d="M-6 -12 L6 -12 L9 22 L-9 22Z"/><rect x="-11" y="22" width="22" height="5" rx="2" fill="#CFCBBF"/></g>'+
+  '<rect x="92" y="82" width="16" height="6" fill="#BFBAAD"/>'),
+
+ sydney: S_('#C6E6F5','#3E8FB0',
+  sun(34,26,14)+cloud(158,24,.7)+
+  '<path d="M46 100 q6 -46 40 -52 q-14 22 -10 52Z" fill="#F4F7F9"/>'+
+  '<path d="M70 100 q6 -52 44 -58 q-16 26 -12 58Z" fill="#E6EDF2"/>'+
+  '<path d="M98 100 q6 -46 42 -52 q-16 22 -12 52Z" fill="#F4F7F9"/>'+
+  '<path d="M126 100 q5 -34 34 -38 q-13 16 -10 38Z" fill="#E6EDF2"/>'+
+  '<rect x="40" y="98" width="130" height="6" fill="#C9D4DC"/>'+
+  wave(104,'#2F7C9B',.95)+bird(20,40,1)+bird(176,52,.8)),
+
+ busan: S_('#CDE8F5','#3E8FB0',
+  sun(168,24,13)+bird(28,34,1)+bird(52,44,.7)+
+  '<polygon points="0,102 0,54 30,40 62,52 92,38 122,52 152,42 200,58 200,102" fill="#8FA37F"/>'+
+  '<g>'+[['#E0574B',18,66],['#F0B94A',40,72],['#4E8FBF',62,60],['#5FA86B',86,68],['#E28FA8',110,58],['#6FB3C9',134,66],['#F0A24A',158,56],['#B98FD1',178,64]].map(h=>
+   '<g><rect x="'+h[1]+'" y="'+h[2]+'" width="19" height="'+(102-h[2])+'" fill="'+h[0]+'"/>'+
+   '<rect x="'+(h[1]+2)+'" y="'+(h[2]-4)+'" width="15" height="5" fill="#F4F1E6"/>'+
+   '<rect x="'+(h[1]+5)+'" y="'+(h[2]+8)+'" width="6" height="7" fill="#FFF9EC"/></g>').join('')+'</g>'+
+  wave(106,'#2F7C9B',.95)),
+
+ hawaii: S_('#BEE5F2','#3E9FB0',
+  '<g fill="none" stroke-width="5" opacity=".75">'+
+  ['#E05B4E','#F0A24A','#F4D35E','#5FA86B','#4E8FBF','#9B6FD1'].map((c,i)=>
+   '<path d="M18 '+(96-i*5)+' a70 70 0 0 1 140 0" stroke="'+c+'"/>').join('')+'</g>'+
+  '<polygon points="130,96 164,40 198,96" fill="#6B5A4C"/><polygon points="164,40 178,62 150,62" fill="#4A3E36"/>'+
+  '<path d="M160 40 q4 -12 -4 -20 q12 4 14 20Z" fill="#D9D2C6" opacity=".8"/>'+
+  hill(60,104,54,18,'#E8D9B0')+palm(44,102,1.1)+palm(74,104,.85)+
+  wave(108,'#2F8CA0',.95)),
+
+ lisbon: S_('#D7E9F2','#C9B79C',
+  sun(30,24,13)+
+  '<g>'+[['#F2E3C8',120],['#E8D3B4',152],['#F4EAD6',176]].map(h=>
+   '<g><rect x="'+h[1]+'" y="44" width="24" height="58" fill="'+h[0]+'"/>'+
+   '<rect x="'+(h[1]+4)+'" y="52" width="7" height="10" fill="#6B8FA8"/>'+
+   '<rect x="'+(h[1]+14)+'" y="52" width="7" height="10" fill="#6B8FA8"/></g>').join('')+'</g>'+
+  '<line x1="0" y1="22" x2="200" y2="22" stroke="#5A6B78" stroke-width="1.6"/>'+
+  '<g transform="translate(72,70)">'+
+  '<rect x="-46" y="-34" width="92" height="44" rx="5" fill="#F2C14E"/>'+
+  '<rect x="-46" y="-34" width="92" height="10" rx="5" fill="#E0A93B"/>'+
+  '<g fill="#EAF4F8">'+[-38,-20,-2,16].map(x=>'<rect x="'+x+'" y="-20" width="15" height="15" rx="2"/>').join('')+'</g>'+
+  '<rect x="34" y="-20" width="10" height="22" fill="#D89A2E"/>'+
+  '<line x1="-4" y1="-34" x2="-4" y2="-48" stroke="#5A6B78" stroke-width="2"/>'+
+  '<g fill="#3A3A3A"><circle cx="-28" cy="14" r="7"/><circle cx="28" cy="14" r="7"/></g>'+
+  '<rect x="-46" y="8" width="92" height="5" fill="#C98F2A"/></g>'+
+  '<rect x="0" y="100" width="200" height="4" fill="#A8977E"/>'),
+
+ madrid: S_('#CFE6F5','#9FB58A',
+  sun(32,28,14)+cloud(160,22,.7)+
+  '<rect x="58" y="70" width="84" height="32" fill="#D9C9A8"/>'+
+  '<g>'+[[68,26],[90,16],[112,20],[134,30]].map(t=>
+   '<g><path d="M'+t[0]+' 78 L'+(t[0]+13)+' 78 L'+(t[0]+9)+' '+t[1]+' L'+(t[0]+4)+' '+t[1]+'Z" fill="#E2D2B0"/>'+
+   '<circle cx="'+(t[0]+6.5)+'" cy="'+(t[1]-4)+'" r="4" fill="#C9953F"/>'+
+   '<g fill="#B8A585">'+[0,1,2].map(i=>'<rect x="'+(t[0]+2)+'" y="'+(t[1]+10+i*14)+'" width="9" height="4" rx="2"/>').join('')+'</g></g>').join('')+'</g>'+
+  '<g fill="#B8A585">'+[64,80,96,112,128].map(x=>'<rect x="'+x+'" y="84" width="10" height="18" rx="5"/>').join('')+'</g>'+
+  '<g fill="#3C6B45"><ellipse cx="20" cy="86" rx="8" ry="18"/><ellipse cx="182" cy="88" rx="7" ry="16"/></g>'),
+
+ tokyo: S_('#E8F1F6','#8FA87F',
+  sun(166,26,14,'#F0837A')+
+  '<polygon points="100,20 176,102 24,102" fill="#7E93B0"/>'+
+  '<path d="M100 20 L130 52 Q116 44 100 50 Q84 44 70 52Z" fill="#FBFDFF"/>'+
+  '<path d="M70 52 q10 6 14 -1 q8 8 16 -1 q8 8 16 1 q6 6 14 1 L130 52Z" fill="#FBFDFF"/>'+
+  cloud(38,58,.9,'#F6DCE4')+cloud(158,64,.75,'#F6DCE4')+
+  '<g stroke="#6B4A3A" stroke-width="3" fill="none"><path d="M0 96 q22 -14 40 -30"/><path d="M18 82 q10 -2 16 -10"/></g>'+
+  '<g fill="#F5A9C0">'+[[8,90],[20,80],[30,70],[40,62],[26,86],[38,74],[14,72],[46,68],[34,58]].map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="4.6"/>').join('')+'</g>'+
+  '<g fill="#FCE4EC">'+[[12,84],[32,64],[44,72]].map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="2.6"/>').join('')+'</g>'),
+
+ paris: S_('#D5E7F2','#8FAE7F',
+  cloud(38,22,.8)+cloud(160,28,.7)+
+  '<g fill="#8A7A6A">'+
+  '<path d="M74 102 Q92 60 96 30 L104 30 Q108 60 126 102 L114 102 Q102 66 100 44 Q98 66 86 102Z"/>'+
+  '<rect x="84" y="70" width="32" height="5"/><rect x="90" y="46" width="20" height="4"/>'+
+  '<rect x="78" y="92" width="44" height="5"/>'+
+  '<rect x="96" y="16" width="8" height="14"/><rect x="98" y="8" width="4" height="9"/></g>'+
+  '<path d="M78 96 q22 -8 44 0" stroke="#8A7A6A" stroke-width="3" fill="none"/>'+
+  '<g fill="#3C6B45"><ellipse cx="24" cy="88" rx="14" ry="16"/><rect x="22" y="96" width="4" height="8" fill="#6B4A2F"/>'+
+  '<ellipse cx="172" cy="90" rx="12" ry="14"/><rect x="170" y="98" width="4" height="6" fill="#6B4A2F"/></g>'),
+
+ newyork: S_('#CFE0EE','#4A7F9E',
+  '<g fill="#8FA3B4">'+[[8,58,18],[30,44,16],[50,66,14],[128,50,20],[152,38,16],[174,60,18]].map(b=>
+   '<rect x="'+b[0]+'" y="'+b[1]+'" width="'+b[2]+'" height="'+(102-b[1])+'"/>').join('')+'</g>'+
+  '<g fill="#D6E2EA" opacity=".75">'+[[12,64],[34,52],[54,72],[132,58],[156,46],[178,68]].map(p=>'<rect x="'+p[0]+'" y="'+p[1]+'" width="4" height="5"/>').join('')+'</g>'+
+  '<g transform="translate(100,0)">'+
+  '<rect x="-16" y="88" width="32" height="14" fill="#9C8F7E"/><rect x="-11" y="76" width="22" height="13" fill="#B0A392"/>'+
+  '<g fill="#6FBFA8"><path d="M-7 34 L7 34 L11 77 L-11 77Z"/><circle cx="0" cy="27" r="7"/>'+
+  '<rect x="5" y="10" width="4" height="20" transform="rotate(12 7 20)"/>'+
+  '<path d="M4 12 q5 -9 10 -1 q-5 -3 -10 1Z"/>'+
+  '<g>'+[-10,-5,0,5,10].map((d,i)=>'<polygon points="'+d+',20 '+(d-2)+',26 '+(d+2)+',26" transform="rotate('+(d*2)+' 0 27)"/>').join('')+'</g></g></g>'+
+  wave(102,'#3E8FB0',.95)),
+
+ london: S_('#D2DDE6','#7A8E6E',
+  cloud(40,24,.9,'#EDF2F6')+cloud(150,20,.8,'#EDF2F6')+
+  '<g transform="translate(58,0)">'+
+  '<rect x="-16" y="34" width="32" height="68" fill="#CBB894"/>'+
+  '<rect x="-19" y="30" width="38" height="6" fill="#B8A47E"/>'+
+  '<circle cx="0" cy="50" r="11" fill="#FBF6E6" stroke="#8A7A5C" stroke-width="2"/>'+
+  '<line x1="0" y1="50" x2="0" y2="44" stroke="#4A4034" stroke-width="1.6"/>'+
+  '<line x1="0" y1="50" x2="5" y2="53" stroke="#4A4034" stroke-width="1.6"/>'+
+  '<polygon points="0,8 16,30 -16,30" fill="#8A7A5C"/><rect x="-1.5" y="0" width="3" height="9" fill="#8A7A5C"/>'+
+  '<g fill="#B8A47E">'+[68,80,92].map(y=>'<rect x="-12" y="'+y+'" width="24" height="4"/>').join('')+'</g></g>'+
+  '<g transform="translate(146,74)">'+
+  '<rect x="-34" y="-28" width="68" height="34" rx="4" fill="#D0453B"/>'+
+  '<rect x="-34" y="-28" width="68" height="4" rx="2" fill="#B23A31"/>'+
+  '<g fill="#EAF2F6">'+[-29,-15,-1,13].map(x=>'<rect x="'+x+'" y="-22" width="12" height="10" rx="2"/>').join('')+
+  [-29,-15,-1,13].map(x=>'<rect x="'+x+'" y="-8" width="12" height="8" rx="2"/>').join('')+'</g>'+
+  '<rect x="24" y="-8" width="9" height="14" fill="#B23A31"/>'+
+  '<g fill="#33383C"><circle cx="-20" cy="9" r="7"/><circle cx="20" cy="9" r="7"/></g></g>'),
+
+ rome: S_('#D8E7F0','#B8A87E',
+  sun(30,26,13)+cloud(160,24,.7)+
+  '<g transform="translate(104,0)">'+
+  '<rect x="-54" y="44" width="108" height="58" rx="6" fill="#E0CFA8"/>'+
+  '<rect x="-54" y="44" width="108" height="10" rx="4" fill="#CFBC93"/>'+
+  '<g fill="#B09C74">'+[-48,-32,-16,0,16,32].map(x=>'<rect x="'+x+'" y="58" width="12" height="17" rx="6"/>').join('')+
+  [-48,-32,-16,0,16,32].map(x=>'<rect x="'+x+'" y="80" width="12" height="17" rx="6"/>').join('')+'</g>'+
+  '<path d="M14 44 L54 44 L54 102 L40 102Z" fill="#D2BF96" opacity=".6"/></g>'+
+  '<g transform="translate(24,84)"><rect x="-2" y="-6" width="5" height="22" fill="#6B4A2F"/>'+
+  '<ellipse cx="0" cy="-10" rx="19" ry="9" fill="#3F6B47"/><ellipse cx="0" cy="-16" rx="12" ry="7" fill="#4A7A52"/></g>'+
+  '<g transform="translate(182,90) scale(.75)"><rect x="-2" y="-6" width="5" height="22" fill="#6B4A2F"/>'+
+  '<ellipse cx="0" cy="-10" rx="19" ry="9" fill="#3F6B47"/></g>'),
+
+ delhi: S_('#F4E2C8','#9FB58A',
+  sun(30,26,15,'#F4A93C')+
+  '<rect x="20" y="96" width="160" height="10" fill="#8FB6C9"/>'+
+  '<g transform="translate(100,0)">'+
+  '<rect x="-44" y="72" width="88" height="24" fill="#F7F3EA"/>'+
+  '<ellipse cx="0" cy="70" rx="26" ry="24" fill="#FBF8F1"/>'+
+  '<path d="M-26 70 a26 24 0 0 1 52 0Z" fill="#FBF8F1"/>'+
+  '<rect x="-2" y="36" width="4" height="12" fill="#E0D6C2"/><circle cx="0" cy="34" r="3" fill="#D9C48A"/>'+
+  '<ellipse cx="-22" cy="76" rx="10" ry="9" fill="#F2EDE2"/><ellipse cx="22" cy="76" rx="10" ry="9" fill="#F2EDE2"/>'+
+  '<g fill="#EDE6D8"><rect x="-58" y="52" width="9" height="44"/><rect x="49" y="52" width="9" height="44"/>'+
+  '<circle cx="-53.5" cy="50" r="5.5"/><circle cx="53.5" cy="50" r="5.5"/></g>'+
+  '<path d="M-9 96 L9 96 L7 76 Q0 68 -7 76Z" fill="#C9B79C"/></g>'+
+  '<g fill="#3C6B45"><ellipse cx="16" cy="92" rx="9" ry="12"/><ellipse cx="186" cy="94" rx="8" ry="10"/></g>'),
+
+ nairobi: S_('#F6D98C','#D9B86A',
+  sun(160,28,20,'#F79D3C')+
+  hill(40,104,56,16,'#C9A860')+
+  '<g transform="translate(58,96)"><rect x="-2.5" y="-26" width="6" height="26" fill="#7A5A3A"/>'+
+  '<path d="M-30 -28 q30 -14 60 0 q-30 -6 -60 0Z" fill="#5C7A42"/>'+
+  '<path d="M-24 -34 q24 -12 48 0 q-24 -5 -48 0Z" fill="#6B8A4C"/></g>'+
+  '<g transform="translate(136,98)"><path d="M-16 0 q-2 -14 4 -18 q2 -12 8 -12 q3 -8 8 -2 q4 6 2 14 q4 8 2 18Z" fill="#C98F4A"/>'+
+  '<rect x="-13" y="-2" width="4" height="10" fill="#C98F4A"/><rect x="6" y="-2" width="4" height="10" fill="#C98F4A"/>'+
+  '<path d="M4 -40 q7 -3 9 3 q-5 3 -9 -3Z" fill="#C98F4A"/>'+
+  '<circle cx="9" cy="-40" r="1.4" fill="#4A3526"/>'+
+  '<g fill="#8A5A2E"><circle cx="-8" cy="-8" r="3"/><circle cx="2" cy="-14" r="3"/><circle cx="-2" cy="-2" r="3"/></g></g>'+
+  '<g transform="translate(180,100) scale(.6)"><path d="M-16 0 q-2 -14 4 -18 q2 -12 8 -12 q3 -8 8 -2 q4 6 2 14 q4 8 2 18Z" fill="#C98F4A"/>'+
+  '<path d="M4 -40 q7 -3 9 3 q-5 3 -9 -3Z" fill="#C98F4A"/></g>'+
+  '<g fill="#A88A5A"><ellipse cx="100" cy="106" rx="30" ry="5"/></g>'),
+
+ mexico: S_('#BFE0F0','#D9B86A',
+  sun(34,28,16,'#F4A93C')+cloud(160,24,.7)+
+  '<g transform="translate(112,0)">'+
+  [0,1,2,3].map(i=>'<rect x="'+(-44+i*6)+'" y="'+(96-i*14)+'" width="'+(88-i*12)+'" height="14" fill="'+(i%2?'#C9AE82':'#D6BC90')+'"/>').join('')+
+  '<rect x="-8" y="40" width="16" height="12" fill="#B89C70"/>'+
+  '<g fill="#A8845C">'+[0,1,2,3,4,5].map(i=>'<rect x="-5" y="'+(96-i*8)+'" width="10" height="3"/>').join('')+'</g></g>'+
+  '<g transform="translate(34,96)" fill="#4F8A4A"><rect x="-5" y="-30" width="10" height="30" rx="5"/>'+
+  '<rect x="-16" y="-24" width="7" height="16" rx="3.5"/><rect x="-16" y="-24" width="16" height="6" rx="3"/>'+
+  '<rect x="10" y="-20" width="7" height="13" rx="3.5"/><rect x="1" y="-20" width="16" height="6" rx="3"/></g>'+
+  '<g fill="#E05B4E"><circle cx="24" cy="72" r="2.6"/><circle cx="46" cy="78" r="2.6"/></g>'),
+
+ seoul: S_('#D9EAF3','#8FA87F',
+  '<polygon points="0,86 0,56 34,36 70,54 104,32 140,52 172,38 200,54 200,86" fill="#9FB0A0" opacity=".85"/>'+
+  '<g transform="translate(156,0)"><rect x="-3" y="34" width="6" height="52" fill="#B8C2C9"/>'+
+  '<ellipse cx="0" cy="34" rx="11" ry="8" fill="#D0453B"/><rect x="-1.5" y="16" width="3" height="12" fill="#B8C2C9"/></g>'+
+  '<g transform="translate(84,0)">'+
+  '<rect x="-46" y="76" width="92" height="26" fill="#C9B79C"/>'+
+  '<g fill="#8A5A3C">'+[-40,-24,-8,8,24].map(x=>'<rect x="'+x+'" y="62" width="9" height="24"/>').join('')+'</g>'+
+  '<path d="M-62 62 Q-40 44 0 42 Q40 44 62 62 Q40 54 0 52 Q-40 54 -62 62Z" fill="#4A5F72"/>'+
+  '<path d="M-56 48 Q-34 34 0 32 Q34 34 56 48 Q34 40 0 38 Q-34 40 -56 48Z" fill="#5A7288"/>'+
+  '<rect x="-14" y="66" width="28" height="20" fill="#B23A31" opacity=".85"/></g>'+
+  '<g fill="#F5A9C0"><circle cx="20" cy="80" r="4"/><circle cx="30" cy="74" r="4"/><circle cx="14" cy="72" r="3.4"/></g>')
+};
+/* ============================================================
+   1-b. 국기 — 직접 그려서 어느 컴퓨터에서나 보이게
+   ============================================================ */
+const FG = (inner)=>'<svg viewBox="0 0 60 40" role="img" aria-hidden="true" class="fsvg">'+inner+
+  '<rect x=".5" y=".5" width="59" height="39" fill="none" stroke="#00000033"/></svg>';
+const star5=(cx,cy,r,c,rot)=>{let p="";for(let i=0;i<5;i++){const a=(rot||-90)+i*72,b=a+36;
+  p+=(cx+r*Math.cos(a*Math.PI/180)).toFixed(1)+","+(cy+r*Math.sin(a*Math.PI/180)).toFixed(1)+" "+
+     (cx+r*.42*Math.cos(b*Math.PI/180)).toFixed(1)+","+(cy+r*.42*Math.sin(b*Math.PI/180)).toFixed(1)+" ";}
+  return '<polygon points="'+p+'" fill="'+c+'"/>';};
+const hband=(cols)=>cols.map((c,i)=>'<rect y="'+(i*40/cols.length)+'" width="60" height="'+(40/cols.length+.3)+'" fill="'+c+'"/>').join('');
+const vband=(cols)=>cols.map((c,i)=>'<rect x="'+(i*60/cols.length)+'" width="'+(60/cols.length+.3)+'" height="40" fill="'+c+'"/>').join('');
+const cross=(bg,c,ox)=>'<rect width="60" height="40" fill="'+bg+'"/>'+
+  '<rect x="'+(ox-4)+'" width="8" height="40" fill="'+c+'"/><rect y="16" width="60" height="8" fill="'+c+'"/>';
+const UJ = '<rect width="60" height="40" fill="#012169"/>'+
+  '<path d="M0 0 L60 40 M60 0 L0 40" stroke="#FFFFFF" stroke-width="9"/>'+
+  '<path d="M0 0 L60 40 M60 0 L0 40" stroke="#C8102E" stroke-width="4"/>'+
+  '<path d="M30 0 V40 M0 20 H60" stroke="#FFFFFF" stroke-width="14"/>'+
+  '<path d="M30 0 V40 M0 20 H60" stroke="#C8102E" stroke-width="8"/>';
+
+const FLAG = {
+ kr: FG('<rect width="60" height="40" fill="#FFFFFF"/>'+
+   '<path d="M21 20 a4.5 4.5 0 0 1 9 0 a4.5 4.5 0 0 0 9 0 a9 9 0 0 0 -18 0Z" fill="#CD2E3A"/>'+
+   '<path d="M21 20 a4.5 4.5 0 0 0 9 0 a4.5 4.5 0 0 1 9 0 a9 9 0 0 1 -18 0Z" fill="#0047A0"/>'+
+   '<g fill="#000000">'+
+   [[10,8,-27],[10,32,27],[50,8,27],[50,32,-27]].map(t=>
+     '<g transform="translate('+t[0]+','+t[1]+') rotate('+t[2]+')">'+
+     '<rect x="-5" y="-3.2" width="10" height="1.7"/><rect x="-5" y="-.85" width="10" height="1.7"/>'+
+     '<rect x="-5" y="1.5" width="10" height="1.7"/></g>').join('')+'</g>'),
+ jp: FG('<rect width="60" height="40" fill="#FFFFFF"/><circle cx="30" cy="20" r="10" fill="#BC002D"/>'),
+ cn: FG('<rect width="60" height="40" fill="#DE2910"/>'+star5(11,11,6.5,"#FFDE00")+
+   star5(21,5,2.4,"#FFDE00")+star5(25,10,2.4,"#FFDE00")+star5(25,16,2.4,"#FFDE00")+star5(21,21,2.4,"#FFDE00")),
+ tw: FG('<rect width="60" height="40" fill="#FE0000"/><rect width="30" height="20" fill="#000095"/>'+
+   '<g stroke="#FFFFFF" stroke-width="2.6">'+[0,30,60,90,120,150].map(a=>{const r=a*Math.PI/180;
+   return '<line x1="'+(15-7*Math.cos(r)).toFixed(1)+'" y1="'+(10-7*Math.sin(r)).toFixed(1)+
+   '" x2="'+(15+7*Math.cos(r)).toFixed(1)+'" y2="'+(10+7*Math.sin(r)).toFixed(1)+'"/>';}).join('')+'</g>'+
+   '<circle cx="15" cy="10" r="4" fill="#FFFFFF"/><circle cx="15" cy="10" r="2.6" fill="#000095"/>'),
+ ph: FG('<rect width="60" height="20" fill="#0038A8"/><rect y="20" width="60" height="20" fill="#CE1126"/>'+
+   '<polygon points="0,0 26,20 0,40" fill="#FFFFFF"/>'+
+   '<circle cx="9" cy="20" r="3.4" fill="#FCD116"/>'+
+   '<g stroke="#FCD116" stroke-width="1.4">'+[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;
+   return '<line x1="'+(9+4*Math.cos(r)).toFixed(1)+'" y1="'+(20+4*Math.sin(r)).toFixed(1)+
+   '" x2="'+(9+7*Math.cos(r)).toFixed(1)+'" y2="'+(20+7*Math.sin(r)).toFixed(1)+'"/>';}).join('')+'</g>'+
+   star5(3,5,1.8,"#FCD116")+star5(3,35,1.8,"#FCD116")+star5(21,20,1.8,"#FCD116")),
+ sg: FG('<rect width="60" height="20" fill="#ED2939"/><rect y="20" width="60" height="20" fill="#FFFFFF"/>'+
+   '<circle cx="14" cy="10" r="7" fill="#FFFFFF"/><circle cx="17.5" cy="10" r="6" fill="#ED2939"/>'+
+   '<g fill="#FFFFFF">'+[[24,5.5],[28.5,9],[27,14],[21,14],[19.5,9]].map(p=>star5(p[0],p[1],1.7,"#FFFFFF")).join('')+'</g>'),
+ in: FG(hband(["#FF9933","#FFFFFF","#138808"])+
+   '<circle cx="30" cy="20" r="5.6" fill="none" stroke="#000088" stroke-width="1.2"/>'+
+   '<g stroke="#000088" stroke-width=".7">'+[0,30,60,90,120,150].map(a=>{const r=a*Math.PI/180;
+   return '<line x1="'+(30-5.6*Math.cos(r)).toFixed(1)+'" y1="'+(20-5.6*Math.sin(r)).toFixed(1)+
+   '" x2="'+(30+5.6*Math.cos(r)).toFixed(1)+'" y2="'+(20+5.6*Math.sin(r)).toFixed(1)+'"/>';}).join('')+'</g>'),
+ eg: FG(hband(["#CE1126","#FFFFFF","#000000"])+
+   '<g fill="#C09300"><path d="M30 14 l3 4 -3 3 -3 -3Z"/><path d="M24 20 h12 v3 h-12Z"/>'+
+   '<path d="M27 23 l3 4 3 -4Z"/></g>'),
+ tr: FG('<rect width="60" height="40" fill="#E30A17"/>'+
+   '<circle cx="24" cy="20" r="9" fill="#FFFFFF"/><circle cx="28" cy="20" r="7.2" fill="#E30A17"/>'+
+   star5(38,20,4.2,"#FFFFFF",-90)),
+ gr: FG('<rect width="60" height="40" fill="#FFFFFF"/>'+
+   '<g fill="#0D5EAF">'+[0,2,4,6,8].map(i=>'<rect y="'+(i*40/9)+'" width="60" height="'+(40/9+.3)+'"/>').join('')+'</g>'+
+   '<rect width="22.2" height="22.2" fill="#0D5EAF"/>'+
+   '<rect x="8.9" width="4.4" height="22.2" fill="#FFFFFF"/><rect y="8.9" width="22.2" height="4.4" fill="#FFFFFF"/>'),
+ dk: FG(cross("#C8102E","#FFFFFF",22)),
+ se: FG(cross("#006AA7","#FECC02",22)),
+ ch: FG('<rect width="60" height="40" fill="#D52B1E"/><rect x="26.5" y="10" width="7" height="20" fill="#FFFFFF"/>'+
+   '<rect x="20" y="16.5" width="20" height="7" fill="#FFFFFF"/>'),
+ de: FG(hband(["#000000","#DD0000","#FFCE00"])),
+ ca: FG('<rect width="60" height="40" fill="#FFFFFF"/><rect width="15" height="40" fill="#D80621"/>'+
+   '<rect x="45" width="15" height="40" fill="#D80621"/>'+
+   '<g fill="#D80621" transform="translate(30,20) scale(.62)"><path d="M0 -16 L3.4 -8 L10 -11 L7 -3 L13 0 L6 4 L8 11 L1.5 8.5 L0 16 L-1.5 8.5 L-8 11 L-6 4 L-13 0 L-7 -3 L-10 -11 L-3.4 -8Z"/>'+
+   '<rect x="-1" y="10" width="2" height="7"/></g>'),
+ ar: FG(hband(["#74ACDF","#FFFFFF","#74ACDF"])+'<circle cx="30" cy="20" r="4.4" fill="#F6B40E"/>'+
+   '<g stroke="#F6B40E" stroke-width="1.1">'+[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;
+   return '<line x1="'+(30+5*Math.cos(r)).toFixed(1)+'" y1="'+(20+5*Math.sin(r)).toFixed(1)+
+   '" x2="'+(30+7.6*Math.cos(r)).toFixed(1)+'" y2="'+(20+7.6*Math.sin(r)).toFixed(1)+'"/>';}).join('')+'</g>'),
+ br: FG('<rect width="60" height="40" fill="#009C3B"/>'+
+   '<polygon points="30,5 55,20 30,35 5,20" fill="#FFDF00"/>'+
+   '<circle cx="30" cy="20" r="8" fill="#002776"/>'+
+   '<path d="M22.6 17 q7.4 4 14.8 0 q-7.4 6 -14.8 0Z" fill="#FFFFFF"/>'),
+ au: FG('<rect width="60" height="40" fill="#012169"/>'+
+   '<g transform="scale(.5)">'+UJ+'</g>'+
+   star5(15,31,3.6,"#FFFFFF")+star5(44,9,2.6,"#FFFFFF")+star5(50,19,2.6,"#FFFFFF")+
+   star5(44,29,2.6,"#FFFFFF")+star5(38,22,2,"#FFFFFF")+star5(47,24,1.6,"#FFFFFF")),
+ us: FG('<rect width="60" height="40" fill="#FFFFFF"/>'+
+   '<g fill="#B22234">'+[0,2,4,6,8,10,12].map(i=>'<rect y="'+(i*40/13)+'" width="60" height="'+(40/13+.2)+'"/>').join('')+'</g>'+
+   '<rect width="26" height="21.5" fill="#3C3B6E"/>'+
+   '<g fill="#FFFFFF">'+[3,8,13,18,23].map(x=>[3,7.5,12,16.5].map(y=>'<circle cx="'+x+'" cy="'+y+'" r="1.1"/>').join('')).join('')+'</g>'),
+ pt: FG('<rect width="60" height="40" fill="#FF0000"/><rect width="24" height="40" fill="#006600"/>'+
+   '<circle cx="24" cy="20" r="7" fill="#FFFF00" stroke="#D4A017"/>'+
+   '<path d="M20 15 h8 v10 h-8Z" fill="#FFFFFF"/><rect x="22.5" y="17.5" width="3" height="5" fill="#FF0000"/>'),
+ es: FG('<rect width="60" height="40" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/>'+
+   '<rect x="12" y="14" width="10" height="13" rx="2" fill="#AA151B" stroke="#8A1015"/>'+
+   '<rect x="14.5" y="17" width="5" height="7" fill="#F1BF00"/>'),
+ fr: FG(vband(["#002395","#FFFFFF","#ED2939"])),
+ gb: FG(UJ),
+ it: FG(vband(["#009246","#F1F2F1","#CE2B37"])),
+ ke: FG('<rect width="60" height="40" fill="#000000"/><rect y="14" width="60" height="12" fill="#FFFFFF"/>'+
+   '<rect y="15.5" width="60" height="9" fill="#BB0000"/><rect y="28" width="60" height="12" fill="#006600"/>'+
+   '<rect y="12" width="60" height="2" fill="#FFFFFF"/><rect y="26" width="60" height="2" fill="#FFFFFF"/>'+
+   '<g transform="translate(30,20)"><path d="M0 -11 L5 0 L0 11 L-5 0Z" fill="#BB0000" stroke="#000000"/>'+
+   '<path d="M0 -7 L2.4 0 L0 7 L-2.4 0Z" fill="#FFFFFF"/>'+
+   '<line x1="-9" y1="-9" x2="9" y2="9" stroke="#FFFFFF" stroke-width="1.4"/>'+
+   '<line x1="9" y1="-9" x2="-9" y2="9" stroke="#FFFFFF" stroke-width="1.4"/></g>'),
+ mx: FG(vband(["#006847","#FFFFFF","#CE1126"])+
+   '<circle cx="30" cy="20" r="6" fill="none" stroke="#7A5C2E" stroke-width="1.1"/>'+
+   '<path d="M26 22 q4 -7 8 -2 q-4 1 -8 2Z" fill="#6B4A2F"/>'+
+   '<path d="M30 14 q3 3 1 6 q-3 -2 -1 -6Z" fill="#2F7C3E"/>')
+};
+const FC = {taipei:"tw",beijing:"cn",manila:"ph",singapore:"sg",delhi:"in",cairo:"eg",istanbul:"tr",
+ nairobi:"ke",athens:"gr",copenhagen:"dk",stockholm:"se",bern:"ch",berlin:"de",ottawa:"ca",buenos:"ar",
+ saopaulo:"br",sydney:"au",busan:"kr",hawaii:"us",lisbon:"pt",madrid:"es",tokyo:"jp",paris:"fr",
+ newyork:"us",london:"gb",rome:"it",seoul:"kr",mexico:"mx"};
+const flagOf=(key,w)=>'<span class="flag-img" style="width:'+w+'px">'+FLAG[FC[key]]+'</span>';
+
+/* ============================================================
+   1-c. 세계지도 — 가운데 판
+   ============================================================ */
+const MX_=(lon)=>((lon+180)*2.778).toFixed(1);
+const MY_=(lat)=>((85-lat)*2.759).toFixed(1);
+const poly=(pts,fill)=>'<polygon points="'+pts.map(p=>MX_(p[0])+","+MY_(p[1])).join(" ")+'" fill="'+fill+'"/>';
+
+const LAND="#CFDCC4", LAND2="#C2D2B6";
+const EURASIA=[[-9,37],[-9,43],[-1,43],[-4,48],[2,51],[4,53],[8,54],[8,57],[11,59],[5,62],[12,65],[18,69],[26,71],[33,70],[44,68],[55,69],[68,73],[80,73],[95,78],[110,76],[125,73],[140,72],[155,70],[170,68],[180,66],[180,62],[165,60],[160,54],[150,59],[143,53],[135,45],[130,42],[127,35],[122,30],[118,24],[110,20],[105,10],[100,5],[103,1],[98,8],[94,16],[89,22],[80,8],[72,20],[68,24],[61,25],[57,22],[50,28],[48,30],[56,17],[52,13],[45,12],[43,17],[39,21],[35,28],[36,36],[28,36],[23,38],[15,38],[18,42],[13,45],[12,38],[9,44],[3,43],[-2,36]];
+const AFRICA=[[-17,21],[-13,28],[-6,36],[10,37],[20,33],[32,31],[35,23],[38,18],[43,12],[51,12],[43,2],[41,-5],[40,-15],[35,-22],[32,-29],[25,-34],[18,-34],[12,-17],[9,-1],[9,4],[3,6],[-8,5],[-13,9],[-17,15]];
+const NAMERICA=[[-168,66],[-160,71],[-140,70],[-125,70],[-110,68],[-95,70],[-85,73],[-75,78],[-62,70],[-55,52],[-66,45],[-70,42],[-75,36],[-81,25],[-90,29],[-97,26],[-105,23],[-110,24],[-115,32],[-122,37],[-125,48],[-133,55],[-145,60],[-155,58],[-165,62]];
+const CAMERICA=[[-92,18],[-88,21],[-84,15],[-79,9],[-77,8],[-83,8],[-88,14],[-94,16]];
+const SAMERICA=[[-81,8],[-72,12],[-60,10],[-50,2],[-44,-3],[-35,-6],[-38,-13],[-48,-25],[-54,-34],[-58,-39],[-63,-42],[-66,-50],[-68,-55],[-73,-52],[-75,-45],[-73,-37],[-71,-30],[-70,-20],[-77,-7],[-81,-5],[-80,0],[-78,6]];
+const AUSTRALIA=[[113,-22],[114,-27],[118,-35],[126,-33],[135,-35],[141,-38],[147,-38],[153,-30],[153,-25],[146,-19],[142,-11],[136,-12],[130,-11],[125,-14],[121,-20]];
+const GREENLAND=[[-52,60],[-45,60],[-38,66],[-22,70],[-20,76],[-30,82],[-45,83],[-58,82],[-62,76],[-55,68]];
+const ISL=[
+ [[-8,50],[-6,55],[-3,58],[-1,57],[0,53],[-5,50]],
+ [[-10,52],[-10,55],[-6,55],[-6,52]],
+ [[130,31],[134,34],[139,35],[141,41],[145,44],[142,45],[138,37],[132,33]],
+ [[95,-5],[105,-6],[115,-8],[119,-3],[112,-4],[100,0]],
+ [[117,7],[122,12],[125,8],[123,6],[119,5]],
+ [[43,-13],[47,-16],[49,-24],[45,-25],[43,-20]],
+ [[166,-35],[174,-37],[178,-38],[172,-44],[167,-46],[166,-41]],
+ [[-158,20],[-155,20],[-155,19],[-158,19]],
+ [[-75,20],[-78,22],[-84,22],[-80,23]]
+];
+function worldMap(){
+  const grat='<g stroke="#B9CBD6" stroke-width="1" opacity=".55">'+
+    [-120,-60,0,60,120].map(l=>'<line x1="'+MX_(l)+'" y1="0" x2="'+MX_(l)+'" y2="400"/>').join('')+
+    [60,30,-30].map(l=>'<line x1="0" y1="'+MY_(l)+'" x2="1000" y2="'+MY_(l)+'"/>').join('')+'</g>';
+  return '<svg viewBox="0 0 1000 400" id="wmap" role="img" aria-label="세계지도">'+
+    '<rect width="1000" height="400" fill="#DCEAF1"/>'+grat+
+    '<line x1="0" y1="'+MY_(0)+'" x2="1000" y2="'+MY_(0)+'" stroke="#E4572E" stroke-width="1.6" stroke-dasharray="7 5" opacity=".8"/>'+
+    '<text x="14" y="'+(+MY_(0)-7)+'" font-size="13" font-family="sans-serif" fill="#C25131">적도</text>'+
+    poly(GREENLAND,LAND2)+poly(NAMERICA,LAND)+poly(CAMERICA,LAND)+poly(SAMERICA,LAND)+
+    poly(EURASIA,LAND)+poly(AFRICA,LAND)+poly(AUSTRALIA,LAND)+
+    ISL.map(p=>poly(p,LAND)).join('')+
+    '<g id="mapdots"></g><g id="maplabel"></g></svg>';
+}
+const GEO = {
+ seoul:[127,37.5],busan:[129,35.1],tokyo:[139.7,35.7],taipei:[121.5,25],beijing:[116.4,39.9],
+ manila:[121,14.6],singapore:[103.8,1.3],delhi:[77.2,28.6],istanbul:[29,41],cairo:[31.2,30],
+ nairobi:[36.8,-1.3],sydney:[151.2,-33.9],hawaii:[-157.8,21.3],saopaulo:[-46.6,-23.5],
+ buenos:[-58.4,-34.6],mexico:[-99.1,19.4],newyork:[-74,40.7],ottawa:[-75.7,45.4],
+ lisbon:[-9.1,38.7],madrid:[-3.7,40.4],rome:[12.5,41.9],athens:[23.7,38],paris:[2.3,48.9],
+ london:[-0.1,51.5],bern:[7.4,46.9],berlin:[13.4,52.5],copenhagen:[12.6,55.7],stockholm:[18.1,59.3]
+};
+
+/* ===== 날씨 그림 ===== */
+const raindrop=(x,y)=>'<path d="M'+x+' '+y+' l0 7" stroke="#4E8FBF" stroke-width="2.6" stroke-linecap="round"/>';
+const snowflake=(x,y,r)=>'<g stroke="#7FB3D5" stroke-width="1.8" stroke-linecap="round" transform="translate('+x+','+y+')">'+
+  '<line x1="'+(-r)+'" y1="0" x2="'+r+'" y2="0"/><line x1="0" y1="'+(-r)+'" x2="0" y2="'+r+'"/>'+
+  '<line x1="'+(-r*.7)+'" y1="'+(-r*.7)+'" x2="'+(r*.7)+'" y2="'+(r*.7)+'"/>'+
+  '<line x1="'+(-r*.7)+'" y1="'+(r*.7)+'" x2="'+(r*.7)+'" y2="'+(-r*.7)+'"/></g>';
+
+const CLIMATE = {
+ tropical: S_('#BFE8F3','#5FA86B',
+  sun(40,30,17)+cloud(132,30,1,'#C9D9E4')+
+  [120,134,148,162].map(x=>raindrop(x,46)).join('')+[126,140,154].map(x=>raindrop(x,58)).join('')+
+  palm(46,102,1.15)+palm(76,104,.85)+
+  '<g fill="#E8D9B0"><ellipse cx="150" cy="104" rx="46" ry="10"/></g>'+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#FFFFFF">더워요 ☀ 비도 많아요 ☂</text>'),
+
+ desert: S_('#F7D98C','#E8C77E',
+  sun(100,32,22,'#F79D3C')+
+  '<g stroke="#F79D3C" stroke-width="3" stroke-linecap="round">'+[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;return '<line x1="'+(100+26*Math.cos(r)).toFixed(1)+'" y1="'+(32+26*Math.sin(r)).toFixed(1)+'" x2="'+(100+34*Math.cos(r)).toFixed(1)+'" y2="'+(32+34*Math.sin(r)).toFixed(1)+'"/>';}).join('')+'</g>'+
+  hill(40,110,54,22,'#DFB96C')+hill(150,112,58,24,'#DFB96C')+
+  '<g transform="translate(100,92)"><ellipse cx="0" cy="0" rx="18" ry="10" fill="#C99C57"/>'+
+  '<path d="M-10 -4 q5 -12 10 0 q5 -12 10 0Z" fill="#C99C57"/>'+
+  '<rect x="14" y="-14" width="7" height="12" rx="3" fill="#C99C57"/><rect x="17" y="-17" width="9" height="5" rx="2" fill="#B0863F"/>'+
+  '<g fill="#A8813F"><rect x="-12" y="8" width="3" height="12"/><rect x="9" y="8" width="3" height="12"/></g></g>'+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#7A5A2A">비가 거의 안 와요 · 밤엔 추워요</text>'),
+
+ four: S_('#EDF4F8','#EDF4F8',
+  [['#BFE8F3','#F5A9C0','봄'],['#CFF0D8','#3F8B4F','여름'],['#F8E0B0','#D9803C','가을'],['#E4EFF6','#FFFFFF','겨울']].map((s,i)=>{
+   const x=i*50;
+   return '<rect x="'+x+'" y="0" width="50" height="102" fill="'+s[0]+'"/>'+
+    '<rect x="'+x+'" y="94" width="50" height="8" fill="'+(i===3?'#F4FAFD':'#8FA87F')+'"/>'+
+    '<rect x="'+(x+23)+'" y="70" width="5" height="26" fill="#7A5A3A"/>'+
+    (i===3
+      ? '<circle cx="'+(x+25)+'" cy="62" r="13" fill="#DCE9F2"/>'+snowflake(x+12,30,4)+snowflake(x+38,44,4)+snowflake(x+25,20,3)
+      : '<circle cx="'+(x+25)+'" cy="62" r="14" fill="'+s[1]+'"/>')+
+    (i===0?'<g fill="#F27FA5"><circle cx="'+(x+14)+'" cy="56" r="3"/><circle cx="'+(x+36)+'" cy="66" r="3"/></g>':'')+
+    (i===2?'<g fill="#C4622A"><circle cx="'+(x+13)+'" cy="80" r="3"/><circle cx="'+(x+37)+'" cy="86" r="3"/></g>':'')+
+    '<line x1="'+(x+50)+'" y1="0" x2="'+(x+50)+'" y2="102" stroke="#FFFFFF" stroke-width="2"/>'+
+    '<text x="'+(x+25)+'" y="118" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#33465F">'+s[2]+'</text>';
+  }).join('')),
+
+ med: S_('#8FD3F0','#C9B79C',
+  sun(150,30,19)+cloud(46,26,.65)+
+  '<g transform="translate(56,86)"><rect x="-3" y="-4" width="7" height="20" fill="#6B4A2F"/>'+
+  '<ellipse cx="0" cy="-12" rx="24" ry="14" fill="#6E9B5C"/><ellipse cx="-8" cy="-18" rx="13" ry="9" fill="#7EAD68"/>'+
+  '<g fill="#3C4A2E"><circle cx="-10" cy="-10" r="2.6"/><circle cx="6" cy="-14" r="2.6"/><circle cx="10" cy="-6" r="2.6"/></g></g>'+
+  hill(160,104,52,14,'#D9C9A8')+
+  '<g fill="#FFFFFF"><rect x="128" y="82" width="22" height="20"/><rect x="156" y="86" width="20" height="16"/></g>'+
+  '<g fill="#3E8FB0"><path d="M128 82 l11 -9 l11 9Z"/><path d="M156 86 l10 -8 l10 8Z"/></g>'+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#5A4A33">여름은 쨍쨍 · 겨울에 비가 와요</text>'),
+
+ cold: S_('#CBE3F2','#F4FAFD',
+  '<g>'+[[24,22,4],[60,36,3],[96,18,4],[132,40,3],[168,26,4],[44,58,3],[150,62,3],[112,52,3]].map(p=>snowflake(p[0],p[1],p[2])).join('')+'</g>'+
+  pine(36,104,1,'#2C5E46')+pine(172,104,.9,'#2C5E46')+
+  '<g transform="translate(104,0)"><circle cx="0" cy="88" r="18" fill="#FFFFFF"/><circle cx="0" cy="62" r="13" fill="#FFFFFF"/>'+
+  '<g fill="#33465F"><circle cx="-5" cy="60" r="1.8"/><circle cx="5" cy="60" r="1.8"/></g>'+
+  '<polygon points="0,64 8,66 0,68" fill="#E4572E"/>'+
+  '<rect x="-14" y="46" width="28" height="5" fill="#33465F"/><rect x="-9" y="34" width="18" height="14" fill="#33465F"/>'+
+  '<g stroke="#7A5A3A" stroke-width="2.6" stroke-linecap="round"><line x1="-17" y1="84" x2="-30" y2="74"/><line x1="17" y1="84" x2="30" y2="74"/></g></g>'+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#33465F">겨울이 아주 길고 눈이 많아요</text>'),
+
+ rainy: S_('#B9C9D6','#6E8F5E',
+  cloud(56,30,1.15,'#E9EFF4')+cloud(140,26,1,'#E9EFF4')+
+  '<g>'+[34,50,66,82,120,136,152,168].map(x=>raindrop(x,48)).join('')+[42,58,74,128,144,160].map(x=>raindrop(x,62)).join('')+'</g>'+
+  '<g transform="translate(100,88)">'+
+  '<path d="M-26 -8 a26 22 0 0 1 52 0Z" fill="#E4572E"/>'+
+  '<path d="M-26 -8 q6 6 13 0 q6 6 13 0 q6 6 13 0 q6 6 13 0" fill="#C9492A"/>'+
+  '<rect x="-1.5" y="-8" width="3" height="24" fill="#5A4A3A"/>'+
+  '<path d="M1.5 16 q6 0 6 -5" stroke="#5A4A3A" stroke-width="3" fill="none"/></g>'+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#FFFFFF">흐리고 비가 자주 와요 ☂</text>'),
+
+ mountain: S_('#CDE8F7','#EAF4FA',
+  '<polygon points="62,20 124,100 0,100" fill="#8FA3B4"/><polygon points="62,20 88,56 62,48 40,60" fill="#FBFDFF"/>'+
+  '<polygon points="146,38 200,100 92,100" fill="#A3B5C4"/><polygon points="146,38 168,68 146,60 126,70" fill="#FBFDFF"/>'+
+  snowflake(28,26,4)+snowflake(174,22,4)+snowflake(104,16,3)+
+  pine(26,108,.8,'#2C5E46')+pine(176,108,.8,'#2C5E46')+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#33465F">높은 산이 많고 눈이 소복소복</text>'),
+
+ savanna: S_('#F6D98C','#D9B86A',
+  sun(150,32,22,'#F79D3C')+
+  '<g transform="translate(52,94)"><rect x="-3" y="-28" width="7" height="28" fill="#7A5A3A"/>'+
+  '<path d="M-34 -30 q34 -16 68 0 q-34 -7 -68 0Z" fill="#5C7A42"/>'+
+  '<path d="M-26 -38 q26 -13 52 0 q-26 -6 -52 0Z" fill="#6B8A4C"/></g>'+
+  '<g stroke="#C9A860" stroke-width="2" stroke-linecap="round">'+
+  [110,124,138,152,166,180,194].map(x=>'<path d="M'+x+' 102 q2 -8 0 -12"/>').join('')+'</g>'+
+  '<ellipse cx="100" cy="108" rx="70" ry="7" fill="#CFA95E"/>'+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#7A5A2A">덥고 마른 초원 · 비 오는 때가 따로 있어요</text>'),
+
+ cactus: S_('#BFE0F0','#D9B86A',
+  sun(100,30,20,'#F4A93C')+cloud(168,26,.6)+
+  '<g transform="translate(64,100)" fill="#4F8A4A"><rect x="-7" y="-42" width="14" height="42" rx="7"/>'+
+  '<rect x="-22" y="-34" width="9" height="22" rx="4.5"/><rect x="-22" y="-34" width="22" height="8" rx="4"/>'+
+  '<rect x="14" y="-28" width="9" height="18" rx="4.5"/><rect x="1" y="-28" width="22" height="8" rx="4"/></g>'+
+  '<g transform="translate(136,102) scale(.66)" fill="#58975A"><rect x="-7" y="-42" width="14" height="42" rx="7"/>'+
+  '<rect x="12" y="-30" width="9" height="20" rx="4.5"/><rect x="-1" y="-30" width="22" height="8" rx="4"/></g>'+
+  hill(178,106,40,14,'#C9A860')+
+  '<text x="100" y="126" text-anchor="middle" font-size="13" font-family="sans-serif" fill="#7A5A2A">햇볕이 강하고 비가 적어요</text>'),
+
+ flip: S_('#EDF4F8','#EDF4F8',
+  '<rect x="0" y="0" width="100" height="102" fill="#DCEAF4"/><rect x="100" y="0" width="100" height="102" fill="#BFE8F3"/>'+
+  '<rect x="0" y="94" width="100" height="8" fill="#F4FAFD"/><rect x="100" y="94" width="100" height="8" fill="#EFD9A8"/>'+
+  snowflake(22,26,4)+snowflake(74,34,4)+snowflake(48,18,3)+
+  '<g transform="translate(50,0)"><circle cx="0" cy="80" r="14" fill="#FFFFFF"/><circle cx="0" cy="60" r="10" fill="#FFFFFF"/>'+
+  '<g fill="#33465F"><circle cx="-4" cy="58" r="1.5"/><circle cx="4" cy="58" r="1.5"/></g>'+
+  '<polygon points="0,62 6,64 0,66" fill="#E4572E"/><rect x="-11" y="48" width="22" height="4" fill="#33465F"/></g>'+
+  sun(168,26,15)+palm(126,96,.85)+
+  '<g transform="translate(160,84)"><path d="M-16 -4 a16 14 0 0 1 32 0Z" fill="#E4572E"/>'+
+  '<rect x="-1" y="-4" width="2" height="14" fill="#5A4A3A"/></g>'+
+  '<line x1="100" y1="0" x2="100" y2="102" stroke="#FFFFFF" stroke-width="3"/>'+
+  '<text x="50" y="118" text-anchor="middle" font-size="12.5" font-family="sans-serif" fill="#33465F">우리나라 12월</text>'+
+  '<text x="150" y="118" text-anchor="middle" font-size="12.5" font-family="sans-serif" fill="#33465F">이 나라 12월</text>')
+};
+
+/* ===== 종이 인형 — 옷 그림 ===== */
+function doll(o){
+  const skin=o.skin||'#F2C9A0', c1=o.c1||'#4E8FBF', c2=o.c2||'#E8E2D4', c3=o.c3||'#33465F';
+  let hat='', body='';
+  const head='<circle cx="60" cy="40" r="19" fill="'+skin+'"/>'+
+    '<path d="M41 36 a19 19 0 0 1 38 0 q-19 -10 -38 0Z" fill="'+(o.hair||'#4A3A2E')+'"/>'+
+    '<g fill="#3A2E26"><circle cx="53" cy="42" r="2.2"/><circle cx="67" cy="42" r="2.2"/></g>'+
+    '<path d="M54 49 q6 5 12 0" stroke="#B5705A" stroke-width="2" fill="none" stroke-linecap="round"/>';
+
+  switch(o.outfit){
+    case 'robe':
+      body='<path d="M42 62 L78 62 L88 144 L32 144Z" fill="'+c1+'"/>'+
+           '<path d="M42 62 L60 78 L78 62 Z" fill="'+c2+'"/>'+
+           '<rect x="36" y="104" width="48" height="7" fill="'+c2+'"/>'; break;
+    case 'kimono':
+      body='<path d="M40 62 L80 62 L90 144 L30 144Z" fill="'+c1+'"/>'+
+           '<path d="M60 62 L44 62 L60 100 L76 62 Z" fill="'+c2+'"/>'+
+           '<rect x="34" y="96" width="52" height="13" fill="'+c3+'"/>'+
+           '<rect x="52" y="96" width="16" height="13" fill="'+c2+'"/>'; break;
+    case 'hanbok':
+      body='<path d="M38 62 L82 62 L85 96 L35 96Z" fill="'+c1+'"/>'+
+           '<path d="M60 62 L48 62 L60 84 L72 62Z" fill="#FFFFFF"/>'+
+           '<path d="M60 80 L64 80 L62 104 L58 104Z" fill="'+c3+'"/>'+
+           '<path d="M35 94 L85 94 L98 144 L22 144Z" fill="'+c2+'"/>'; break;
+    case 'vest':
+      body='<rect x="42" y="62" width="36" height="42" fill="#FBF7EC"/>'+
+           '<path d="M42 62 L52 62 L52 104 L42 104Z" fill="'+c1+'"/>'+
+           '<path d="M78 62 L68 62 L68 104 L78 104Z" fill="'+c1+'"/>'+
+           '<path d="M40 100 L80 100 L88 144 L32 144Z" fill="'+c2+'"/>'+
+           '<rect x="48" y="100" width="24" height="44" fill="#FBF7EC" opacity=".9"/>'; break;
+    case 'dress':
+      body='<path d="M44 62 L76 62 L80 96 L40 96Z" fill="'+c1+'"/>'+
+           '<path d="M40 94 L80 94 L104 144 L16 144Z" fill="'+c1+'"/>'+
+           '<g fill="'+c2+'"><path d="M22 132 q38 14 76 0 q-38 8 -76 0Z"/><path d="M30 114 q30 12 60 0 q-30 7 -60 0Z"/></g>'; break;
+    case 'coat':
+      body='<path d="M40 62 L80 62 L84 138 L36 138Z" fill="'+c1+'"/>'+
+           '<path d="M58 62 L62 62 L62 138 L58 138Z" fill="'+c2+'"/>'+
+           '<rect x="34" y="96" width="52" height="8" fill="'+c3+'"/>'+
+           '<path d="M40 62 L60 76 L80 62 L72 62 L60 70 L48 62Z" fill="'+c2+'"/>'+
+           '<g fill="'+c3+'"><rect x="34" y="130" width="18" height="14"/><rect x="68" y="130" width="18" height="14"/></g>'; break;
+    case 'shirt':
+      body='<rect x="40" y="62" width="40" height="44" rx="4" fill="'+c1+'"/>'+
+           '<path d="M60 62 L50 62 L60 80 L70 62Z" fill="#FBF7EC"/>'+
+           '<g fill="'+c2+'" opacity=".85"><circle cx="48" cy="76" r="3.4"/><circle cx="72" cy="82" r="3.4"/><circle cx="56" cy="94" r="3.4"/><circle cx="70" cy="98" r="3"/></g>'+
+           '<rect x="40" y="104" width="40" height="26" fill="'+c3+'"/>'+
+           '<rect x="58" y="104" width="4" height="26" fill="#FBF7EC" opacity=".5"/>'+
+           '<g fill="'+skin+'"><rect x="42" y="130" width="13" height="14"/><rect x="65" y="130" width="13" height="14"/></g>'; break;
+    default: /* casual */
+      body='<rect x="40" y="62" width="40" height="42" rx="4" fill="'+c1+'"/>'+
+           '<path d="M60 62 L51 62 L60 76 L69 62Z" fill="#FBF7EC"/>'+
+           '<rect x="42" y="102" width="16" height="42" fill="'+c2+'"/>'+
+           '<rect x="62" y="102" width="16" height="42" fill="'+c2+'"/>';
+  }
+  switch(o.hat){
+    case 'wide': hat='<ellipse cx="60" cy="24" rx="34" ry="7" fill="'+(o.hc||'#C9A86A')+'"/>'+
+      '<path d="M46 24 a14 12 0 0 1 28 0Z" fill="'+(o.hc||'#C9A86A')+'"/>'; break;
+    case 'fez': hat='<rect x="49" y="10" width="22" height="16" rx="2" fill="#C0392B"/>'+
+      '<rect x="47" y="24" width="26" height="4" rx="2" fill="#A3312A"/>'+
+      '<line x1="70" y1="11" x2="78" y2="26" stroke="#2E2E2E" stroke-width="2"/>'; break;
+    case 'beret': hat='<ellipse cx="58" cy="22" rx="24" ry="10" fill="'+(o.hc||'#2E4A6B')+'" transform="rotate(-8 58 22)"/>'+
+      '<circle cx="72" cy="14" r="3" fill="'+(o.hc||'#2E4A6B')+'"/>'; break;
+    case 'feather': hat='<rect x="42" y="20" width="36" height="7" rx="3" fill="'+(o.hc||'#C0392B')+'"/>'+
+      '<g><path d="M50 20 q-4 -20 2 -24 q6 8 2 24Z" fill="#4FBF9F"/>'+
+      '<path d="M60 19 q-4 -24 2 -28 q6 10 2 28Z" fill="#F2C14E"/>'+
+      '<path d="M70 20 q-4 -20 2 -24 q6 8 2 24Z" fill="#E4572E"/></g>'; break;
+    case 'flower': hat='<g fill="#F27FA5"><circle cx="44" cy="26" r="5"/><circle cx="60" cy="21" r="5"/><circle cx="76" cy="26" r="5"/></g>'+
+      '<g fill="#F2C14E"><circle cx="44" cy="26" r="2"/><circle cx="60" cy="21" r="2"/><circle cx="76" cy="26" r="2"/></g>'; break;
+    case 'fur': hat='<path d="M40 30 a20 20 0 0 1 40 0Z" fill="'+(o.hc||'#3E5B7A')+'"/>'+
+      '<rect x="37" y="28" width="46" height="9" rx="4.5" fill="#EFE7DA"/>'; break;
+    case 'cap': hat='<path d="M42 28 a18 18 0 0 1 36 0Z" fill="'+(o.hc||'#2E4A6B')+'"/>'+
+      '<rect x="74" y="26" width="16" height="5" rx="2.5" fill="'+(o.hc||'#2E4A6B')+'"/>'; break;
+    case 'scarf': hat='<path d="M38 40 a22 22 0 0 1 44 0 l0 8 q-22 -10 -44 0Z" fill="'+(o.hc||'#D9B48F')+'"/>'; break;
+  }
+  return '<svg viewBox="0 0 120 152" role="img" aria-hidden="true">'+
+    '<ellipse cx="60" cy="146" rx="40" ry="5" fill="#00000012"/>'+
+    body+head+hat+(o.extra||'')+'</svg>';
+}
+/* ============================================================
+   2. 나라 자료 — 1학년 눈높이
+   ============================================================ */
+const YT = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
+
+const C = {
+ taipei:{city:"타이페이",nation:"대만",en:"TAIWAN",flag:"🇹🇼",code:"TPE",
+  greet:"니 하오!",rom:"你好 · 중국어",capital:"타이베이",
+  where:"우리나라에서 비행기로 두 시간 반. 고구마처럼 생긴 <b>섬나라</b>예요.",
+  climate:{type:"tropical",t:"일 년 내내 따뜻해요. 여름엔 아주 덥고 <b>비바람(태풍)</b>이 자주 와요."},
+  food:{name:"우육면",emos:["🍜","🧋","🥟"],t:"소고기를 푹 끓인 국수 <b>우육면</b>을 먹어요. 쫄깃한 알갱이가 들어간 <b>버블티</b>가 여기서 태어났어요."},
+  wear:{d:{outfit:"casual",hat:"cap",c1:"#E4572E",c2:"#3A4A5C",hc:"#1F7A73"},t:"보통은 우리처럼 입어요. 산에 사는 <b>원주민</b>들은 축제 때 빨간 실로 수놓은 옷을 입어요."},
+  fun:{emos:["🏮","🌃","🍢"],t:"밤이 되면 <b>야시장</b>이 열려요. 길거리에 먹을 것이 가득해요. 소원을 적은 <b>등불</b>을 하늘로 날리기도 해요."},
+  who:{name:"주걸륜",icon:"🎹",t:"피아노를 치며 노래하는 <b>가수</b>예요. 대만에서 가장 유명해요."},
+  spots:[["🏢","타이베이 101"],["🏮","지우펀 옛거리"],["🏞️","타로코 협곡"]],
+  site:"https://eng.taiwan.net.tw",siteName:"대만 관광청"},
+
+ beijing:{city:"베이징",nation:"중국",en:"CHINA",flag:"🇨🇳",code:"PEK",
+  greet:"니 하오!",rom:"你好",capital:"베이징",
+  where:"우리나라 <b>바로 옆</b>에 있어요. 세계에서 사람이 가장 많은 나라예요.",
+  climate:{type:"four",t:"우리처럼 <b>봄·여름·가을·겨울</b>이 있어요. 베이징의 겨울은 우리보다 더 추워요."},
+  food:{name:"베이징 오리구이",emos:["🦆","🥟","🍲"],t:"바삭하게 구운 <b>오리고기</b>를 얇은 빵에 싸 먹어요. 뜨거운 국물에 재료를 넣어 먹는 <b>훠궈</b>도 있어요."},
+  wear:{d:{outfit:"robe",hat:"none",c1:"#C0392B",c2:"#F2C14E",hair:"#2B2118"},t:"몸에 딱 맞는 빨간 옷 <b>치파오</b>를 입어요. 빨간색은 좋은 일이 생기는 색이래요."},
+  fun:{emos:["🐉","🧧","🎭"],t:"설날에는 <b>용춤</b>을 추고 폭죽을 터뜨려요. 어른들이 <b>빨간 봉투</b>에 세뱃돈을 넣어 줘요."},
+  who:{name:"성룡",icon:"🥋",t:"영화에서 직접 뛰고 날아다니는 <b>배우</b>예요. 무술을 아주 잘해요."},
+  spots:[["🧱","만리장성"],["🏯","자금성"],["🐼","판다 마을"]],
+  site:"https://english.visitbeijing.com.cn",siteName:"베이징 관광청"},
+
+ manila:{city:"마닐라",nation:"필리핀",en:"PHILIPPINES",flag:"🇵🇭",code:"MNL",
+  greet:"쿠무스타!",rom:"Kumusta",capital:"마닐라",
+  where:"바다 위에 섬이 <b>7천 개</b>도 넘게 모여 있는 나라예요.",
+  climate:{type:"tropical",t:"일 년 내내 더워요. 겨울이 없어요! 비가 쏟아지는 때와 안 오는 때로 나뉘어요."},
+  food:{name:"할로할로",emos:["🍧","🍗","🥥"],t:"얼음에 과일과 아이스크림을 잔뜩 올린 <b>할로할로</b>는 '섞고 섞어'라는 뜻이에요."},
+  wear:{d:{outfit:"shirt",hat:"none",c1:"#FBF7EC",c2:"#E0D6C0",c3:"#4A5568"},t:"비치는 얇은 흰 셔츠 <b>바롱</b>을 입어요. 더운 나라라 시원하게 입어요."},
+  fun:{emos:["🎋","💃","🏝️"],t:"대나무 막대를 딱딱 부딪치면 그 사이를 뛰어넘는 춤 <b>티니클링</b>을 춰요. 노래를 아주 좋아하는 나라예요."},
+  who:{name:"매니 파퀴아오",icon:"🥊",t:"세계에서 제일 유명한 <b>권투 선수</b>였어요."},
+  spots:[["🏖️","보라카이 해변"],["🍫","초콜릿 힐"],["🌾","계단식 논"]],
+  site:"https://philippines.travel",siteName:"필리핀 관광부"},
+
+ singapore:{city:"싱가포르",nation:"싱가포르",en:"SINGAPORE",flag:"🇸🇬",code:"SIN",
+  greet:"헬로!",rom:"Hello · 영어",capital:"싱가포르 (나라가 곧 도시)",
+  where:"<b>서울보다 조금 큰</b> 아주 작은 나라예요. 나라 전체가 도시 하나예요.",
+  climate:{type:"tropical",t:"적도 바로 옆이라 <b>매일매일 더워요</b>. 오후엔 소나기가 쏟아져요."},
+  food:{name:"치킨라이스",emos:["🍗","🦀","🍜"],t:"닭 삶은 국물로 지은 밥에 닭고기를 얹은 <b>치킨라이스</b>를 먹어요. 매운 <b>칠리크랩</b>도 유명해요."},
+  wear:{d:{outfit:"dress",hat:"none",c1:"#1F7A73",c2:"#F2C14E",hair:"#2B2118"},t:"여러 나라 사람이 함께 살아서 <b>옷도 여러 가지</b>예요. 인도 옷, 말레이 옷, 중국 옷을 다 볼 수 있어요."},
+  fun:{emos:["🦁","🌳","🎆"],t:"입에서 물을 뿜는 사자 <b>머라이언</b>이 이 나라의 상징이에요. 길에 쓰레기를 버리면 안 되는 <b>깨끗한 나라</b>예요."},
+  who:{name:"리콴유",icon:"🏛️",t:"작고 가난했던 이 나라를 부자 나라로 만든 <b>첫 번째 대통령(총리)</b>이에요."},
+  spots:[["🦁","머라이언 상"],["🌳","가든스 바이 더 베이"],["🍜","호커 센터"]],
+  site:"https://www.visitsingapore.com",siteName:"싱가포르 관광청"},
+
+ cairo:{city:"카이로",nation:"이집트",en:"EGYPT",flag:"🇪🇬",code:"CAI",
+  greet:"살람!",rom:"السلام · 아랍어",capital:"카이로",
+  where:"아프리카 북쪽에 있어요. 온통 <b>모래 사막</b>인데 강 하나가 쭉 흘러요.",
+  climate:{type:"desert",t:"비가 <b>거의 오지 않아요</b>. 낮에는 펄펄 끓고 밤에는 오들오들 추워요."},
+  food:{name:"코샤리",emos:["🍚","🫓","🥘"],t:"밥, 국수, 콩을 한 그릇에 섞고 소스를 뿌린 <b>코샤리</b>를 먹어요."},
+  wear:{d:{outfit:"robe",hat:"scarf",c1:"#E8DCC0",c2:"#C9A86A",hc:"#D9C9A8"},t:"발끝까지 오는 헐렁한 옷 <b>갈라비야</b>를 입어요. 뜨거운 햇빛과 모래를 막아 줘요."},
+  fun:{emos:["🔺","🐫","📜"],t:"<b>피라미드</b>는 아주 옛날 왕의 무덤이에요. 글자 대신 <b>그림 글자</b>를 썼어요."},
+  who:{name:"투탕카멘",icon:"👑",t:"아홉 살에 왕이 된 <b>어린이 파라오</b>예요. 황금 가면이 아주 유명해요."},
+  spots:[["🔺","피라미드와 스핑크스"],["⛵","나일강"],["🏛️","아부심벨"]],
+  site:"https://egypt.travel",siteName:"이집트 관광청"},
+
+ istanbul:{city:"이스탄불",nation:"튀르키예",en:"TÜRKIYE",flag:"🇹🇷",code:"IST",
+  greet:"메르하바!",rom:"Merhaba",capital:"앙카라 (제일 큰 도시는 이스탄불)",
+  where:"<b>다리 하나를 건너면 아시아에서 유럽</b>이 되는 신기한 나라예요.",
+  climate:{type:"med",t:"바닷가는 따뜻하고 햇볕이 쨍쨍해요. 산이 있는 안쪽은 겨울에 눈이 많이 와요."},
+  food:{name:"케밥",emos:["🥙","🍮","🫖"],t:"고기를 빙글빙글 돌려 구워 얇게 썰어 주는 <b>케밥</b>을 먹어요. 아주 단 과자 <b>바클라바</b>도 있어요."},
+  wear:{d:{outfit:"vest",hat:"fez",c1:"#C0392B",c2:"#2E4A6B"},t:"빨갛고 동그란 모자 <b>페즈</b>를 쓰고, 수를 촘촘히 놓은 조끼를 입어요."},
+  fun:{emos:["🎈","💫","🛁"],t:"바위산 위로 <b>열기구</b>가 두둥실 떠올라요. 흰 치마를 입고 제자리에서 빙글빙글 도는 춤도 있어요."},
+  who:{name:"아타튀르크",icon:"🏛️",t:"지금의 튀르키예를 만든 <b>첫 번째 대통령</b>이에요. 온 국민이 존경해요."},
+  spots:[["🕌","아야 소피아"],["🎈","카파도키아"],["💧","파묵칼레"]],
+  site:"https://goturkiye.com",siteName:"튀르키예 문화관광부",
+  extraNote:"6·25 전쟁 때 우리를 도와준 <b>형제의 나라</b>예요."},
+
+ athens:{city:"아테네",nation:"그리스",en:"GREECE",flag:"🇬🇷",code:"ATH",
+  greet:"야 수!",rom:"Γεια σου",capital:"아테네",
+  where:"유럽 남쪽 바닷가예요. <b>올림픽이 처음 시작된</b> 나라예요.",
+  climate:{type:"med",t:"여름엔 해가 쨍쨍하고 비가 거의 안 와요. 겨울은 따뜻한데 비가 와요."},
+  food:{name:"수블라키",emos:["🍢","🥗","🫒"],t:"고기를 꼬치에 꽂아 구운 <b>수블라키</b>를 먹어요. <b>올리브</b> 열매를 아주 많이 먹어요."},
+  wear:{d:{outfit:"robe",hat:"none",c1:"#FBF7EC",c2:"#2E6FA8",hair:"#3A2E22"},t:"아주 옛날에는 흰 천을 몸에 둘러 입었어요. 남자가 <b>흰 주름치마</b>를 입기도 해요."},
+  fun:{emos:["🏛️","🤸","🏺"],t:"<b>그리스 신화</b>에 나오는 신들의 이야기가 여기서 태어났어요. 손을 잡고 둥글게 도는 춤을 춰요."},
+  who:{name:"소크라테스",icon:"🤔",t:"자꾸자꾸 <b>왜 그럴까</b> 물어본 아주 유명한 어른이에요."},
+  spots:[["🏛️","파르테논 신전"],["🏝️","산토리니"],["🏅","올림피아"]],
+  site:"https://www.visitgreece.gr",siteName:"그리스 관광청"},
+
+ copenhagen:{city:"코펜하겐",nation:"덴마크",en:"DENMARK",flag:"🇩🇰",code:"CPH",
+  greet:"할로!",rom:"Hallo",capital:"코펜하겐",
+  where:"유럽 북쪽, 바다에 둘러싸인 <b>작고 평평한</b> 나라예요.",
+  climate:{type:"rainy",t:"<b>흐린 날</b>이 많고 비가 자주 와요. 겨울은 길지만 아주 춥지는 않아요."},
+  food:{name:"스뫼레브뢰드",emos:["🥪","🥐","🍞"],t:"빵 위에 생선과 채소를 예쁘게 올린 <b>뚜껑 없는 샌드위치</b>를 먹어요."},
+  wear:{d:{outfit:"casual",hat:"none",c1:"#3A6EA5",c2:"#D8D3C8"},t:"단순하고 편한 옷을 좋아해요. <b>자전거</b>를 많이 타서 활동하기 좋은 옷을 입어요."},
+  fun:{emos:["🧱","🕯️","🚲"],t:"<b>레고</b>가 이 나라에서 태어났어요! 촛불을 켜고 가족과 도란도란 있는 시간을 가장 좋아해요."},
+  who:{name:"안데르센",icon:"📖",t:"『인어공주』, 『미운 오리 새끼』, 『성냥팔이 소녀』를 쓴 <b>동화 작가</b>예요."},
+  spots:[["🧜","인어공주 동상"],["🎡","티볼리 공원"],["🏘️","뉘하운 항구"]],
+  site:"https://www.visitdenmark.com",siteName:"덴마크 관광청"},
+
+ stockholm:{city:"스톡홀름",nation:"스웨덴",en:"SWEDEN",flag:"🇸🇪",code:"ARN",
+  greet:"헤이!",rom:"Hej",capital:"스톡홀름",
+  where:"유럽 <b>맨 위쪽</b>에 있어요. 숲과 호수가 아주아주 많아요.",
+  climate:{type:"cold",t:"겨울이 <b>길고 아주 추워요</b>. 여름에는 밤에도 해가 안 지는 날이 있어요!"},
+  food:{name:"미트볼",emos:["🍖","🥧","🫐"],t:"동그란 고기완자 <b>미트볼</b>에 달콤한 잼을 곁들여 먹어요. 계피 빵도 아주 좋아해요."},
+  wear:{d:{outfit:"vest",hat:"none",c1:"#2E6FA8",c2:"#F2C14E",hair:"#C9A86A"},t:"파란 조끼에 <b>노란 앞치마</b>를 둘러요. 국기와 같은 색이에요."},
+  fun:{emos:["🌌","🎄","🏆"],t:"밤하늘에 초록빛 <b>오로라</b>가 춤춰요. 세상에서 가장 훌륭한 사람에게 주는 <b>노벨상</b>을 이 나라가 줘요."},
+  who:{name:"아스트리드 린드그렌",icon:"📕",t:"말괄량이 <b>삐삐</b> 이야기를 쓴 작가예요."},
+  spots:[["🏰","감라스탄 옛 마을"],["🚢","바사 박물관"],["🌌","오로라"]],
+  site:"https://visitsweden.com",siteName:"스웨덴 관광청"},
+
+ bern:{city:"베른",nation:"스위스",en:"SWITZERLAND",flag:"🇨🇭",code:"BRN",
+  greet:"그뤼치!",rom:"Grüezi",capital:"베른",
+  where:"유럽 한가운데예요. 나라 안에 <b>아주 높은 산(알프스)</b>이 가득해요.",
+  climate:{type:"mountain",t:"산이 높아서 <b>눈이 많이</b> 와요. 산 위와 아래의 날씨가 아주 달라요."},
+  food:{name:"퐁뒤",emos:["🧀","🍫","🥖"],t:"녹인 <b>치즈</b>에 빵을 콕 찍어 먹어요. <b>초콜릿</b>이 세상에서 제일 맛있는 나라로 유명해요."},
+  wear:{d:{outfit:"vest",hat:"none",c1:"#8A5A3C",c2:"#C0392B",hair:"#6B4A2F"},t:"멜빵이 달린 바지를 입어요. 산에서 소를 키우는 <b>목동 옷</b>이에요."},
+  fun:{emos:["🐄","📯","⛷️"],t:"소 목에 <b>방울</b>을 달아 줘요. 산과 산 사이로 소리를 보내는 긴 나팔 <b>알프호른</b>을 불어요."},
+  who:{name:"로저 페더러",icon:"🎾",t:"세계에서 가장 유명했던 <b>테니스 선수</b>예요."},
+  spots:[["🏔️","마테호른"],["🚞","융프라우 기차"],["🏞️","루체른 호수"]],
+  site:"https://www.myswitzerland.com",siteName:"스위스 관광청"},
+
+ berlin:{city:"베를린",nation:"독일",en:"GERMANY",flag:"🇩🇪",code:"BER",
+  greet:"구텐 탁!",rom:"Guten Tag",capital:"베를린",
+  where:"유럽 가운데에 있어요. <b>자동차</b>를 잘 만드는 나라로 유명해요.",
+  climate:{type:"four",t:"우리처럼 <b>사계절</b>이 있어요. 겨울은 흐리고 춥고, 여름은 시원한 편이에요."},
+  food:{name:"소시지",emos:["🌭","🥨","🥔"],t:"<b>소시지</b> 종류가 천 가지도 넘어요! 꼬인 빵 <b>프레첼</b>과 감자 요리도 많이 먹어요."},
+  wear:{d:{outfit:"vest",hat:"none",c1:"#5C6B3F",c2:"#8A5A3C",hair:"#C9A86A"},t:"남자는 <b>가죽 반바지</b>, 여자는 앞치마가 달린 원피스를 입어요."},
+  fun:{emos:["🏰","🎄","🎼"],t:"동화에 나올 것 같은 <b>성</b>이 많아요. 12월이면 광장마다 <b>크리스마스 시장</b>이 열려요."},
+  who:{name:"베토벤",icon:"🎼",t:"귀가 들리지 않게 된 뒤에도 음악을 만든 <b>작곡가</b>예요."},
+  spots:[["🏰","노이슈반슈타인 성"],["🚪","브란덴부르크 문"],["🎄","크리스마스 시장"]],
+  site:"https://www.germany.travel",siteName:"독일 관광청"},
+
+ ottawa:{city:"오타와",nation:"캐나다",en:"CANADA",flag:"🇨🇦",code:"YOW",
+  greet:"헬로! 봉주르!",rom:"Hello · Bonjour",capital:"오타와",
+  where:"세계에서 <b>두 번째로 넓은</b> 나라예요. 그런데 사람은 많지 않아요.",
+  climate:{type:"cold",t:"겨울이 <b>아주 길고 눈이 많이</b> 와요. 강이 꽁꽁 얼어 스케이트장이 되기도 해요."},
+  food:{name:"메이플 시럽",emos:["🍁","🍟","🐟"],t:"단풍나무에서 나온 물을 졸인 <b>메이플 시럽</b>을 팬케이크에 뿌려 먹어요."},
+  wear:{d:{outfit:"coat",hat:"fur",c1:"#C0392B",c2:"#EFE7DA",c3:"#3A4A5C",hc:"#3E5B7A"},t:"두꺼운 <b>파카</b>와 털모자를 써요. 북쪽 추운 곳에서는 동물 가죽옷을 입어요."},
+  fun:{emos:["🏒","🍁","🐻"],t:"겨울이면 온 나라가 <b>아이스하키</b>에 푹 빠져요. 국기에도 <b>단풍잎</b>이 그려져 있어요."},
+  who:{name:"제임스 네이스미스",icon:"🏀",t:"<b>농구</b>를 처음 만든 사람이에요."},
+  spots:[["💧","나이아가라 폭포"],["🏔️","로키산맥"],["🏰","퀘벡 옛 마을"]],
+  site:"https://travel.destinationcanada.com",siteName:"캐나다 관광청"},
+
+ buenos:{city:"부에노스아이레스",nation:"아르헨티나",en:"ARGENTINA",flag:"🇦🇷",code:"EZE",
+  greet:"올라!",rom:"Hola · 스페인어",capital:"부에노스아이레스",
+  where:"지구 <b>반대편</b>이에요. 우리나라에서 가장 멀어요.",
+  climate:{type:"flip",t:"우리와 <b>계절이 반대</b>예요. 우리가 겨울일 때 여기는 여름이라 해수욕을 해요!"},
+  food:{name:"아사도",emos:["🥩","🥟","🧉"],t:"숯불에 소고기를 통째로 구워 먹는 <b>아사도</b>를 온 가족이 둘러앉아 먹어요."},
+  wear:{d:{outfit:"casual",hat:"wide",c1:"#F2EDE0",c2:"#5A4A3A",hc:"#4A3A2E"},t:"소를 키우는 <b>가우초</b>는 헐렁한 바지에 챙 넓은 모자를 써요."},
+  fun:{emos:["⚽","💃","🧉"],t:"<b>축구</b>를 세상에서 가장 사랑하는 나라예요. 둘이 꼭 붙어 추는 춤 <b>탱고</b>가 여기서 태어났어요."},
+  who:{name:"리오넬 메시",icon:"⚽",t:"세계에서 가장 축구를 잘하는 <b>선수</b>예요."},
+  spots:[["💦","이과수 폭포"],["🧊","파타고니아 빙하"],["🎨","라 보카 거리"]],
+  site:"https://www.argentina.travel",siteName:"아르헨티나 관광청"},
+ delhi:{city:"뉴델리",nation:"인도",en:"INDIA",flag:"🇮🇳",code:"DEL",
+  greet:"나마스테!",rom:"नमस्ते · 힌디어",capital:"뉴델리",
+  where:"아시아 남쪽에 뾰족하게 튀어나온 나라예요. 사람이 <b>세계에서 가장 많아요</b>.",
+  climate:{type:"tropical",t:"아주 더워요. 여름이 끝날 때쯤 <b>몬순</b>이라는 큰비가 몇 달 동안 쏟아져요."},
+  food:{name:"카레",emos:["🍛","🫓","🥭"],t:"향신료를 넣은 <b>카레</b>를 넓적한 빵 난에 찍어 먹어요. 손으로 먹는 것이 예의랍니다."},
+  wear:{d:{outfit:"dress",hat:"none",c1:"#E0577F",c2:"#F2C14E",hair:"#2B2118",
+    extra:'<path d="M44 62 L92 100 L86 110 L40 74Z" fill="#F2C14E" opacity=".85"/><circle cx="60" cy="34" r="2" fill="#C0392B"/>'},
+   t:"긴 천 한 장을 몸에 둘러 입는 <b>사리</b>를 입어요. 색이 아주 알록달록해요."},
+  fun:{emos:["🎨","🐘","🕌"],t:"봄에 <b>홀리 축제</b>가 열리면 서로에게 색색의 가루를 뿌리며 놀아요. <b>코끼리</b>를 귀하게 여겨요."},
+  who:{name:"간디",icon:"🕊️",t:"싸우지 않고 <b>평화롭게</b> 나라를 되찾은 분이에요."},
+  spots:[["🕌","타지마할"],["🐅","호랑이 보호구역"],["🏞️","갠지스강"]],
+  site:"https://www.incredibleindia.gov.in",siteName:"인도 관광청"},
+
+ nairobi:{city:"나이로비",nation:"케냐",en:"KENYA",flag:"🇰🇪",code:"NBO",
+  greet:"잠보!",rom:"Jambo · 스와힐리어",capital:"나이로비",
+  where:"아프리카 동쪽, <b>적도</b>가 지나가는 나라예요. 넓은 초원이 펼쳐져 있어요.",
+  climate:{type:"savanna",t:"일 년 내내 따뜻해요. 높은 곳이라 생각보다 시원하고, <b>비가 오는 때</b>가 따로 있어요."},
+  food:{name:"우갈리",emos:["🍚","🌽","🍖"],t:"옥수수 가루를 되직하게 쑨 <b>우갈리</b>를 손으로 떼어 나물과 함께 먹어요."},
+  wear:{d:{outfit:"robe",hat:"none",c1:"#C0392B",c2:"#2E4A6B",skin:"#8A5A3C",hair:"#2B2118",
+    extra:'<g stroke="#1A1A1A" stroke-width="1.6" opacity=".6"><line x1="34" y1="86" x2="86" y2="86"/><line x1="33" y1="112" x2="87" y2="112"/><line x1="52" y1="64" x2="52" y2="144"/><line x1="70" y1="64" x2="70" y2="144"/></g>'+
+    '<g fill="#F2C14E"><circle cx="60" cy="62" r="9" opacity=".9"/><circle cx="60" cy="62" r="5.5" fill="#C0392B"/></g>'},
+   t:"빨간 격자무늬 천 <b>슈카</b>를 어깨에 둘러요. 목에 커다란 구슬 목걸이를 걸어요."},
+  fun:{emos:["🦁","🦒","🥁"],t:"<b>사자·코끼리·기린</b>이 초원에서 자유롭게 살아요. 이걸 보러 오는 것을 <b>사파리</b>라고 해요."},
+  who:{name:"왕가리 마타이",icon:"🌳",t:"나무를 심어 숲을 되살린 분이에요. 아프리카 여성 최초로 <b>노벨평화상</b>을 받았어요."},
+  spots:[["🦁","마사이마라 초원"],["🏔️","케냐산"],["🦩","나쿠루 호수"]],
+  site:"https://magicalkenya.com",siteName:"케냐 관광청"},
+
+ mexico:{city:"멕시코시티",nation:"멕시코",en:"MEXICO",flag:"🇲🇽",code:"MEX",
+  greet:"올라!",rom:"Hola · 스페인어",capital:"멕시코시티",
+  where:"미국 바로 아래에 있어요. 아주 <b>오래된 피라미드</b>가 숲속에 남아 있어요.",
+  climate:{type:"cactus",t:"햇볕이 강하고 비가 적어요. 사막에는 키 큰 <b>선인장</b>이 자라요."},
+  food:{name:"타코",emos:["🌮","🌽","🥑"],t:"옥수수로 만든 얇은 빵에 고기와 채소를 얹어 접어 먹는 <b>타코</b>가 유명해요. <b>초콜릿</b>이 여기서 태어났어요!"},
+  wear:{d:{outfit:"robe",hat:"wide",c1:"#E8574A",c2:"#F2C14E",hc:"#C9A86A",skin:"#E0B088",hair:"#2B2118",
+    extra:'<g><rect x="30" y="96" width="60" height="4" fill="#2E8B7A"/><rect x="31" y="104" width="58" height="4" fill="#F2C14E"/><rect x="32" y="112" width="56" height="4" fill="#2E4A6B"/></g>'},
+   t:"챙이 아주 넓은 모자 <b>솜브레로</b>를 써요. 알록달록한 담요 같은 옷 판초를 걸쳐요."},
+  fun:{emos:["🎺","💀","🪅"],t:"생일에 <b>피냐타</b>를 막대기로 쳐서 안에 든 사탕을 쏟아요. 가을에는 돌아가신 분을 즐겁게 기억하는 축제가 열려요."},
+  who:{name:"프리다 칼로",icon:"🎨",t:"아픈 몸으로도 자기 얼굴을 씩씩하게 그린 <b>화가</b>예요."},
+  spots:[["🔺","치첸이트사 피라미드"],["🏖️","칸쿤 바닷가"],["🎨","프리다 칼로의 집"]],
+  site:"https://www.visitmexico.com",siteName:"멕시코 관광청"},
+
+ saopaulo:{city:"상파울루",nation:"브라질",en:"BRAZIL",flag:"🇧🇷",code:"GRU",
+  greet:"올라!",rom:"Olá · 포르투갈어",capital:"브라질리아 (제일 큰 도시는 상파울루)",
+  where:"남아메리카에서 가장 큰 나라예요. <b>아마존 숲</b>이 여기 있어요.",
+  climate:{type:"tropical",t:"거의 일 년 내내 더워요. <b>아마존</b>에는 비가 아주 많이 와서 나무가 쑥쑥 자라요."},
+  food:{name:"슈하스쿠",emos:["🍖","🫘","🥭"],t:"긴 꼬챙이에 고기를 꽂아 구워서 <b>잘라 주는</b> 슈하스쿠를 먹어요. 과일도 아주 달아요."},
+  wear:{d:{outfit:"dress",hat:"feather",c1:"#F2C14E",c2:"#4FBF9F",hc:"#E4572E"},t:"축제 때는 <b>깃털</b>을 잔뜩 단 반짝반짝한 옷을 입고 거리에서 춤을 춰요."},
+  fun:{emos:["🥁","⚽","🦜"],t:"일 년에 한 번 <b>카니발</b>이 열려요. 온 도시가 삼바 음악에 맞춰 춤을 춰요."},
+  who:{name:"펠레",icon:"⚽",t:"<b>축구 황제</b>라고 불린 선수예요. 브라질은 월드컵을 다섯 번 우승했어요."},
+  spots:[["⛪","거대한 예수상"],["🌳","아마존 숲"],["🏖️","코파카바나 해변"]],
+  site:"https://visitbrasil.com",siteName:"브라질 관광청"},
+
+ sydney:{city:"시드니",nation:"오스트레일리아",en:"AUSTRALIA",flag:"🇦🇺",code:"SYD",
+  greet:"지데이!",rom:"G'day · 영어",capital:"캔버라 (제일 큰 도시는 시드니)",
+  where:"<b>나라 하나가 대륙 하나</b>예요. 커다란 섬나라라고 할 수도 있어요.",
+  climate:{type:"flip",t:"우리와 <b>계절이 반대</b>라 <b>크리스마스가 한여름</b>이에요! 산타가 반바지를 입어요."},
+  food:{name:"미트파이",emos:["🥧","🍖","🥪"],t:"고기를 넣은 따끈한 <b>미트파이</b>를 한 손에 들고 먹어요. 바닷가에서 <b>바비큐</b>를 자주 해요."},
+  wear:{d:{outfit:"casual",hat:"wide",c1:"#C98F3C",c2:"#5C6B3F",hc:"#A87A3C"},t:"햇빛이 아주 강해서 <b>챙이 넓은 모자</b>를 꼭 써요."},
+  fun:{emos:["🦘","🐨","🪃"],t:"<b>캥거루</b>와 <b>코알라</b>는 이 나라에만 살아요. 원주민은 점을 콕콕 찍어 그림을 그려요."},
+  who:{name:"이언 소프",icon:"🏊",t:"올림픽에서 금메달을 다섯 개나 딴 <b>수영 선수</b>예요."},
+  spots:[["🎭","오페라 하우스"],["🐠","그레이트 배리어 리프"],["🪨","울루루 바위"]],
+  site:"https://www.australia.com",siteName:"호주 관광청"},
+
+ busan:{city:"부산",nation:"대한민국",en:"KOREA · BUSAN",flag:"🇰🇷",code:"PUS",
+  greet:"안녕하세요!",rom:"우리나라예요",capital:"서울 (부산은 가장 큰 항구)",
+  where:"<b>우리나라</b>예요! 부산은 남쪽 끝 바닷가에 있는 큰 도시예요.",
+  climate:{type:"four",t:"사계절이 있어요. 바다 옆이라 <b>서울보다 겨울이 따뜻해요</b>."},
+  food:{name:"돼지국밥",emos:["🍲","🍜","🥞"],t:"뽀얀 국물에 밥을 말아 먹는 <b>돼지국밥</b>이 부산 음식이에요. 씨앗을 넣은 <b>씨앗호떡</b>도 있어요."},
+  wear:{d:{outfit:"hanbok",hat:"none",c1:"#F4E9D8",c2:"#C0392B",c3:"#2E4A6B",hair:"#2B2118"},t:"우리 옷 <b>한복</b>이에요. 저고리를 입고 치마나 바지를 입어요."},
+  fun:{emos:["🎬","🐟","🌊"],t:"해마다 <b>영화제</b>가 열려요. 산비탈에 알록달록한 집이 계단처럼 붙어 있는 마을이 있어요."},
+  who:{name:"이순신",icon:"⚓",t:"거북선을 만들어 <b>부산 앞바다</b>에서 나라를 지킨 장군이에요."},
+  spots:[["🏖️","해운대 바닷가"],["🏘️","감천문화마을"],["🐟","자갈치 시장"]],
+  site:"https://www.visitbusan.net",siteName:"부산 관광포털"},
+
+ hawaii:{city:"하와이",nation:"미국",en:"USA · HAWAII",flag:"🇺🇸",code:"HNL",
+  greet:"알로하!",rom:"Aloha",capital:"워싱턴 D.C. (하와이의 중심은 호놀룰루)",
+  where:"넓은 바다 한가운데에 <b>화산이 솟아서 생긴 섬</b> 여덟 개예요.",
+  climate:{type:"tropical",t:"일 년 내내 따뜻해요. 바람이 시원하게 불고 <b>무지개</b>가 자주 떠요."},
+  food:{name:"포케",emos:["🍣","🍚","🍍"],t:"생선을 깍둑깍둑 썰어 양념에 무친 <b>포케</b>를 밥에 올려 먹어요."},
+  wear:{d:{outfit:"shirt",hat:"flower",c1:"#E8574A",c2:"#F2C14E",c3:"#2E6FA8",extra:'<g fill="#F27FA5"><circle cx="46" cy="64" r="4"/><circle cx="54" cy="68" r="4"/><circle cx="66" cy="68" r="4"/><circle cx="74" cy="64" r="4"/></g>'},t:"꽃무늬 <b>알로하 셔츠</b>를 입고 목에 꽃목걸이 <b>레이</b>를 걸어요."},
+  fun:{emos:["🌺","🏄","🌋"],t:"손짓 하나하나에 뜻이 담긴 춤 <b>훌라</b>를 춰요. <b>서핑</b>이 여기서 시작됐어요."},
+  who:{name:"듀크 카하나모쿠",icon:"🏄",t:"<b>서핑</b>을 온 세계에 알린 사람이에요."},
+  spots:[["🏖️","와이키키 해변"],["🌋","킬라우에아 화산"],["🌈","무지개 폭포"]],
+  site:"https://www.gohawaii.com",siteName:"하와이 관광청"},
+
+ lisbon:{city:"리스본",nation:"포르투갈",en:"PORTUGAL",flag:"🇵🇹",code:"LIS",
+  greet:"올라!",rom:"Olá",capital:"리스본",
+  where:"유럽에서 <b>가장 서쪽</b> 끝이에요. 앞에 커다란 바다가 있어요.",
+  climate:{type:"med",t:"햇볕이 좋고 따뜻해요. 바닷바람이 불어서 여름에도 견딜 만해요."},
+  food:{name:"에그타르트",emos:["🥧","🐟","🍮"],t:"바삭한 껍질에 달콤한 노란 크림이 든 <b>에그타르트</b>가 여기서 태어났어요."},
+  wear:{d:{outfit:"dress",hat:"scarf",c1:"#C0392B",c2:"#F4E9D8",hc:"#F4E9D8"},t:"바닷가 마을에서는 <b>줄무늬 치마</b>에 어깨 숄을 둘렀어요."},
+  fun:{emos:["🚋","🎶","🟦"],t:"언덕길을 노란 <b>트램</b>이 덜컹덜컹 올라가요. 건물 벽에 파란 그림 <b>타일</b>이 붙어 있어요."},
+  who:{name:"바스쿠 다가마",icon:"⛵",t:"배를 타고 <b>인도까지 가는 길</b>을 처음 찾아낸 탐험가예요."},
+  spots:[["🗼","벨렝탑"],["🏰","신트라 성"],["🚋","28번 트램"]],
+  site:"https://www.visitportugal.com",siteName:"포르투갈 관광청"},
+
+ madrid:{city:"마드리드",nation:"스페인",en:"SPAIN",flag:"🇪🇸",code:"MAD",
+  greet:"올라!",rom:"Hola",capital:"마드리드",
+  where:"유럽 남서쪽이에요. <b>해가 아주 오래</b> 떠 있는 나라예요.",
+  climate:{type:"med",t:"여름엔 <b>펄펄 끓게</b> 더워요. 그래서 한낮에는 잠깐 낮잠을 자기도 해요."},
+  food:{name:"파에야",emos:["🥘","🍤","🍫"],t:"넓적한 냄비에 노란 밥과 해산물을 함께 볶은 <b>파에야</b>를 먹어요. <b>츄러스</b>를 초콜릿에 찍어 먹어요."},
+  wear:{d:{outfit:"dress",hat:"none",c1:"#C0392B",c2:"#F2C14E",hair:"#2B2118"},t:"물결처럼 퍼지는 빨간 <b>플라멩코 드레스</b>를 입고 부채를 들어요."},
+  fun:{emos:["💃","🍅","⚽"],t:"발을 구르고 손뼉을 치는 춤 <b>플라멩코</b>를 춰요. 온 마을이 <b>토마토</b>를 던지는 축제도 있어요!"},
+  who:{name:"피카소",icon:"🎨",t:"얼굴을 이상하게 그려서 더 유명해진 <b>화가</b>예요."},
+  spots:[["⛪","사그라다 파밀리아"],["🖼️","프라도 미술관"],["🏰","알함브라 궁전"]],
+  site:"https://www.spain.info",siteName:"스페인 관광청"},
+
+ tokyo:{city:"도쿄",nation:"일본",en:"JAPAN",flag:"🇯🇵",code:"HND",
+  greet:"곤니치와!",rom:"こんにちは",capital:"도쿄",
+  where:"우리나라 <b>동쪽 바다 건너</b>에 있어요. 길쭉한 섬 네 개가 이어져 있어요.",
+  climate:{type:"four",t:"사계절이 있어요. 여름은 덥고 끈끈해요. <b>땅이 흔들리는 지진</b>이 자주 나요."},
+  food:{name:"스시",emos:["🍣","🍜","🍤"],t:"밥 위에 생선을 올린 <b>스시</b>를 먹어요. 국물이 진한 <b>라멘</b>도 아주 유명해요."},
+  wear:{d:{outfit:"kimono",hat:"none",c1:"#E8A0B4",c2:"#FBF7EC",c3:"#C0392B",hair:"#2B2118"},t:"소매가 넓은 <b>기모노</b>를 입고 허리에 넓은 띠를 둘러요. 여름 축제에는 얇은 유카타를 입어요."},
+  fun:{emos:["🌸","🎏","🍡"],t:"봄이면 <b>벚꽃</b> 아래 모여 앉아요. 커다란 두 선수가 씨름하는 <b>스모</b>가 있어요."},
+  who:{name:"미야자키 하야오",icon:"🎬",t:"<b>이웃집 토토로</b>를 만든 애니메이션 감독이에요."},
+  spots:[["🗻","후지산"],["⛩️","아사쿠사 절"],["🌸","벚꽃길"]],
+  site:"https://www.japan.travel",siteName:"일본정부관광국"},
+
+ paris:{city:"파리",nation:"프랑스",en:"FRANCE",flag:"🇫🇷",code:"CDG",
+  greet:"봉주르!",rom:"Bonjour",capital:"파리",
+  where:"유럽 서쪽이에요. 세계에서 <b>여행하러 가장 많이 오는</b> 나라예요.",
+  climate:{type:"four",t:"사계절이 있고 <b>포근한</b> 편이에요. 남쪽 바닷가는 여름에 해가 쨍쨍해요."},
+  food:{name:"크루아상",emos:["🥐","🥖","🧀"],t:"겹겹이 바삭한 <b>크루아상</b>을 아침에 먹어요. 길쭉한 빵 <b>바게트</b>를 옆구리에 끼고 다녀요."},
+  wear:{d:{outfit:"casual",hat:"beret",c1:"#F4F1E8",c2:"#2E4A6B",hc:"#2E4A6B",extra:'<g fill="#2E4A6B"><rect x="40" y="70" width="40" height="3"/><rect x="40" y="80" width="40" height="3"/><rect x="40" y="90" width="40" height="3"/></g>'},t:"<b>옷을 예쁘게</b> 입기로 유명한 나라예요. 동그란 모자 베레모와 줄무늬 옷이 상징이에요."},
+  fun:{emos:["🗼","🎨","🎆"],t:"도시 한가운데 커다란 <b>에펠탑</b>이 있어요. 유명한 그림이 아주 많은 <b>미술관</b>도 있어요."},
+  who:{name:"생텍쥐페리",icon:"🌟",t:"『<b>어린 왕자</b>』를 쓴 작가이자 비행기 조종사예요."},
+  spots:[["🗼","에펠탑"],["🖼️","루브르 박물관"],["🏰","몽생미셸"]],
+  site:"https://www.france.fr",siteName:"프랑스 관광청"},
+
+ newyork:{city:"뉴욕",nation:"미국",en:"USA · NEW YORK",flag:"🇺🇸",code:"JFK",
+  greet:"헬로!",rom:"Hello",capital:"워싱턴 D.C. (뉴욕은 가장 큰 도시)",
+  where:"북아메리카에 있는 아주 큰 나라예요. 뉴욕에는 <b>높은 건물</b>이 숲처럼 서 있어요.",
+  climate:{type:"four",t:"사계절이 있어요. 겨울엔 <b>눈보라</b>가 몰아치고 여름엔 아주 더워요."},
+  food:{name:"햄버거",emos:["🍔","🍕","🥯"],t:"<b>햄버거</b>와 <b>핫도그</b>를 길에서 사 먹어요. 커다란 피자를 반으로 접어서 먹어요."},
+  wear:{d:{outfit:"casual",hat:"cap",c1:"#E8574A",c2:"#3A5A8C",hc:"#2B3A4A"},t:"<b>청바지</b>와 티셔츠! 여기서 시작해서 온 세계가 입게 된 옷이에요."},
+  fun:{emos:["🗽","🎭","🎃"],t:"여러 나라 사람이 모여 살아요. 가을에는 <b>핼러윈</b>, 12월 31일에는 광장에서 새해를 세어요."},
+  who:{name:"에디슨",icon:"💡",t:"<b>전구</b>를 널리 퍼뜨린 발명가예요. 천 가지 넘는 것을 발명했어요."},
+  spots:[["🗽","자유의 여신상"],["🌳","센트럴 파크"],["🏜️","그랜드 캐니언"]],
+  site:"https://www.nycgo.com",siteName:"뉴욕 관광청"},
+
+ london:{city:"런던",nation:"영국",en:"UNITED KINGDOM",flag:"🇬🇧",code:"LHR",
+  greet:"헬로!",rom:"Hello",capital:"런던",
+  where:"유럽 옆 바다에 떠 있는 <b>섬나라</b>예요. <b>축구</b>가 여기서 시작됐어요.",
+  climate:{type:"rainy",t:"<b>비가 자주</b> 와서 우산을 늘 들고 다녀요. 흐린 날이 아주 많아요."},
+  food:{name:"피시 앤 칩스",emos:["🍟","🫖","🧁"],t:"생선튀김과 감자튀김을 종이에 싸 주는 <b>피시 앤 칩스</b>를 먹어요. 오후엔 <b>홍차</b>를 마셔요."},
+  wear:{d:{outfit:"coat",hat:"none",c1:"#C9A86A",c2:"#8A7A5C",c3:"#6B5B44"},t:"비가 자주 와서 <b>긴 코트</b>를 입어요. 궁전 앞 군인은 빨간 옷에 커다란 <b>털모자</b>를 써요."},
+  fun:{emos:["🚌","👑","⚽"],t:"이층으로 된 <b>빨간 버스</b>가 다녀요. 왕과 여왕이 사는 <b>궁전</b>이 있어요."},
+  who:{name:"셰익스피어",icon:"🎭",t:"400년 전에 연극 이야기를 쓴 사람인데 <b>지금도 공연</b>해요."},
+  spots:[["🕰️","빅벤 시계탑"],["👑","버킹엄 궁전"],["🪨","스톤헨지"]],
+  site:"https://www.visitbritain.com",siteName:"영국 관광청"},
+
+ rome:{city:"로마",nation:"이탈리아",en:"ITALY",flag:"🇮🇹",code:"FCO",
+  greet:"차오!",rom:"Ciao",capital:"로마",
+  where:"지도에서 보면 <b>장화 모양</b>이에요! 유럽 남쪽 바다에 쑥 들어가 있어요.",
+  climate:{type:"med",t:"여름은 덥고 건조해요. 겨울은 포근하고 비가 와요. 바다가 가까워요."},
+  food:{name:"피자",emos:["🍕","🍝","🍨"],t:"<b>피자</b>와 <b>파스타</b>가 이 나라에서 태어났어요! 차가운 <b>젤라토</b>도 아주 유명해요."},
+  wear:{d:{outfit:"coat",hat:"none",c1:"#2E4A6B",c2:"#C9A86A",c3:"#8A5A3C"},t:"<b>멋쟁이 나라</b>예요. 가죽으로 만든 가방과 구두를 잘 만들어요."},
+  fun:{emos:["🎭","🛶","🏛️"],t:"2천 년 된 <b>커다란 경기장</b>이 지금도 남아 있어요. 길 대신 <b>물길</b>로 다니는 도시도 있어요."},
+  who:{name:"레오나르도 다빈치",icon:"🎨",t:"그림도 그리고 비행기도 생각해 낸 <b>천재</b>예요. 모나리자를 그렸어요."},
+  spots:[["🏟️","콜로세움"],["🗼","피사의 사탑"],["🛶","베네치아"]],
+  site:"https://www.italia.it",siteName:"이탈리아 관광청"},
+
+ seoul:{city:"서울",nation:"대한민국",en:"KOREA · SEOUL",flag:"🇰🇷",code:"ICN",
+  greet:"안녕하세요!",rom:"우리나라예요",capital:"서울",
+  where:"<b>우리가 사는 나라</b>예요! 서울은 우리나라의 수도예요.",
+  climate:{type:"four",t:"봄·여름·가을·겨울이 뚜렷해요. 여름엔 장마가 오고 겨울엔 눈이 와요."},
+  food:{name:"비빔밥",emos:["🍚","🥘","🌶️"],t:"여러 나물을 밥 위에 올려 쓱쓱 비벼 먹는 <b>비빔밥</b>이 있어요. <b>김치</b>는 우리나라의 자랑이에요."},
+  wear:{d:{outfit:"hanbok",hat:"none",c1:"#F4E9D8",c2:"#2E6FA8",c3:"#C0392B",hair:"#2B2118"},t:"<b>한복</b>은 선이 곱고 색이 또렷해요. 명절에 입으면 참 예뻐요."},
+  fun:{emos:["🥋","🎎","🎤"],t:"<b>태권도</b>가 우리나라에서 시작됐어요. 추석에는 손을 잡고 도는 <b>강강술래</b>를 해요. <b>K-팝</b>도 유명해요."},
+  who:{name:"세종대왕",icon:"📜",t:"우리가 쓰는 <b>한글</b>을 만들어 주신 임금님이에요."},
+  spots:[["🏯","경복궁"],["🏘️","북촌한옥마을"],["🗼","N서울타워"]],
+  site:"https://korean.visitseoul.net",siteName:"서울 관광재단"},
+
+};
+/* 영상 검색어 — 공식 관광청 채널 */
+const OFFICIAL_Q = {
+ taipei:"Taiwan Tourism Administration official promotional film",
+ beijing:"Visit Beijing official tourism promotional video",
+ manila:"Love the Philippines official tourism campaign video",
+ singapore:"Visit Singapore official tourism video",
+ cairo:"Experience Egypt official tourism video",
+ istanbul:"Go Türkiye official tourism video Turkey",
+ athens:"Visit Greece official tourism video",
+ copenhagen:"VisitDenmark official tourism video",
+ stockholm:"Visit Sweden official tourism video",
+ bern:"MySwitzerland official tourism video Switzerland",
+ berlin:"Germany Travel official tourism video",
+ ottawa:"Destination Canada official tourism video",
+ buenos:"Visit Argentina official tourism video",
+ saopaulo:"Visit Brasil official tourism video Brazil",
+ sydney:"Tourism Australia official tourism video",
+ busan:"Visit Busan official promotional video",
+ hawaii:"Go Hawaii official tourism video",
+ lisbon:"Visit Portugal official tourism video",
+ madrid:"Spain info official tourism video visit Spain",
+ tokyo:"Visit Japan JNTO official tourism video",
+ paris:"Explore France official tourism video",
+ newyork:"NYC Go official New York City tourism video",
+ london:"VisitBritain official tourism video Great Britain",
+ rome:"Italia.it official Italy tourism video",
+ seoul:"Visit Seoul official promotional video"
+};
+OFFICIAL_Q.delhi="Incredible India official tourism video";
+OFFICIAL_Q.nairobi="Magical Kenya official tourism video";
+OFFICIAL_Q.mexico="Visit Mexico official tourism video";
+const SW_Q = {busan:"한국", seoul:"한국", hawaii:"하와이", newyork:"미국", sydney:"호주", istanbul:"터키"};
+Object.keys(C).forEach(k=>{
+  const d=C[k];
+  d.vOfficial = YT(OFFICIAL_Q[k]);
+  d.vSuper = YT("슈퍼윙스 " + (SW_Q[k] || d.nation));
+  d.vKid = YT(d.nation + " 나라 소개 어린이 초등");
+});
+
+/* ============================================================
+   3. 보드
+   ============================================================ */
+/* 대륙 색 — 판과 지도가 같은 색을 씁니다 */
+const G = {kr:"#D8A31A", as:"#3F8FA8", af:"#D98C3F", eu:"#5C8F6E", na:"#C0392B", sa:"#2E8B7A", oc:"#8E7CC3"};
+const CONT_NAME = {kr:"우리나라",as:"아시아",af:"서아시아·아프리카",eu:"유럽",na:"북아메리카",sa:"남아메리카",oc:"오세아니아"};
+
+/* 12 × 6 고리 = 32칸 (모서리 4 + 나라 28) */
+const BOARD = [
+ {t:"corner",icon:"✈️",name:"출발",sub:"DEPARTURE"},
+ {t:"city",k:"seoul",g:"kr"},{t:"city",k:"tokyo",g:"as"},{t:"city",k:"taipei",g:"as"},
+ {t:"city",k:"beijing",g:"as"},{t:"city",k:"manila",g:"as"},{t:"city",k:"singapore",g:"as"},
+ {t:"city",k:"delhi",g:"as"},{t:"city",k:"istanbul",g:"af"},{t:"city",k:"cairo",g:"af"},
+ {t:"city",k:"nairobi",g:"af"},
+ {t:"corner",icon:"🏝️",name:"무인도",sub:"CASTAWAY"},
+ {t:"city",k:"sydney",g:"oc"},{t:"city",k:"hawaii",g:"na"},
+ {t:"city",k:"saopaulo",g:"sa"},{t:"city",k:"buenos",g:"sa"},
+ {t:"corner",icon:"🚀",name:"우주여행",sub:"SPACE TRIP"},
+ {t:"city",k:"mexico",g:"na"},{t:"city",k:"newyork",g:"na"},{t:"city",k:"ottawa",g:"na"},
+ {t:"city",k:"lisbon",g:"eu"},{t:"city",k:"madrid",g:"eu"},{t:"city",k:"rome",g:"eu"},
+ {t:"city",k:"athens",g:"eu"},{t:"city",k:"paris",g:"eu"},{t:"city",k:"london",g:"eu"},
+ {t:"city",k:"bern",g:"eu"},
+ {t:"corner",icon:"🤝",name:"사회복지기금",sub:"GOOD DEED"},
+ {t:"city",k:"berlin",g:"eu"},{t:"city",k:"copenhagen",g:"eu"},{t:"city",k:"stockholm",g:"eu"},
+ {t:"city",k:"busan",g:"kr"}
+];
+
+const WELFARE_CARDS = [
+ {tx:"길 잃은 사람을 데려다주었어요. 도장 하나를 받아요!",bonus:1},
+ {tx:"바닷가 쓰레기를 주웠어요. 마을 사람들이 3칸 태워 줬어요.",fwd:3},
+ {tx:"모은 돈을 아이들 학교에 주었어요. 한 번 더 굴려요!",extra:true},
+ {tx:"다친 사람을 병원에 데려다주었어요. 한 번 쉬지만 도장을 받아요.",skip:1,bonus:1},
+ {tx:"그 나라 학교에서 우리나라를 소개했어요. 도장 하나!",bonus:1}
+];
+const PLAYER_SET = [
+ {emoji:"🧳",color:"#E4572E",name:"1번 여행자"},
+ {emoji:"🎒",color:"#1F7A73",name:"2번 여행자"},
+ {emoji:"📷",color:"#3F6FB5",name:"3번 여행자"},
+ {emoji:"🧭",color:"#B8860B",name:"4번 여행자"}
+];
+const PNAME = {sydney:"호주",busan:"부산",seoul:"서울",hawaii:"하와이",newyork:"뉴욕",singapore:"싱가포르"};
+const CITY_KEYS = BOARD.filter(s=>s.t==="city").map(s=>s.k);
+const TOTAL_CITIES = CITY_KEYS.length;
+
+const S = {started:false,players:[],turn:0,goal:8,playerCount:2,awaitingChoice:null,
+  visitedAll:new Set(),bonusLog:[],winner:null,rolling:false,msg:""};
+const $ = id => document.getElementById(id);
+const boardEl = $("board");
+
+/* 12열 × 6행. 0=왼쪽아래에서 시작해 오른쪽 → 위 → 왼쪽 → 아래로 한 바퀴 */
+function gridPos(i){
+  if(i<=11) return [6, 1+i];              // 아래줄 (왼→오)
+  if(i<=15) return [5-(i-12), 12];        // 오른줄 (아래→위)
+  if(i<=27) return [1, 12-(i-16)];        // 윗줄 (오→왼)
+  return [2+(i-28), 1];                   // 왼줄 (위→아래)
+}
+function sideOf(i){
+  if(i===0||i===11||i===16||i===27) return "corner";
+  if(i<11) return "bottom"; if(i<16) return "right"; if(i<27) return "top"; return "left";
+}
+function buildBoard(){
+  boardEl.innerHTML="";
+  BOARD.forEach((sp,i)=>{
+    const [r,c]=gridPos(i), side=sideOf(i);
+    const b=document.createElement("button");
+    b.type="button"; b.className="cell"; b.style.gridRow=r; b.style.gridColumn=c; b.dataset.i=i;
+    if(sp.t==="city"){
+      const d=C[sp.k];
+      b.classList.add("side-"+side); b.style.setProperty("--g",G[sp.g]);
+      b.setAttribute("aria-label",d.nation+" "+d.city+" 그림책 열기");
+      b.innerHTML='<span class="stripe"></span>'+flagOf(sp.k,34)+
+        '<span class="city">'+d.nation+'</span><span class="nation">'+d.city+'</span>';
+    } else if(sp.t==="corner"){
+      b.classList.add("corner"); b.setAttribute("aria-label",sp.name);
+      b.innerHTML='<span class="corner-icon">'+sp.icon+'</span><span class="corner-name">'+sp.name+
+        '</span><span class="corner-sub">'+sp.sub+'</span>';
+    }
+    const tk=document.createElement("span"); tk.className="tokens"; tk.dataset.tokens=i; b.appendChild(tk);
+    b.addEventListener("click",()=>onCellClick(i));
+    boardEl.appendChild(b);
+  });
+  const con=document.createElement("div"); con.className="console";
+  con.innerHTML=worldMap()+
+    '<div class="mdice" id="mdice"><span class="mdie" id="md1">?</span><span class="mdie" id="md2">?</span></div>'+
+    '<button class="rollfab" id="rollFab" type="button">🎲 주사위 굴리기<small>ROLL</small></button>'+
+    '<div class="mapbadge" id="mapBadge"></div>';
+  boardEl.appendChild(con);
+  $("rollFab").onclick=roll;
+  drawMapDots();
+}
+
+/* 지도 위의 점 */
+function drawMapDots(){
+  const dots=document.getElementById("mapdots"), lab=document.getElementById("maplabel");
+  if(!dots) return;
+  dots.innerHTML=BOARD.filter(s=>s.t==="city").map(s=>{
+    const g=GEO[s.k], on=S.visitedAll.has(s.k);
+    return '<circle cx="'+MX_(g[0])+'" cy="'+MY_(g[1])+'" r="'+(on?6:4)+'" fill="'+(on?G[s.g]:"#FFFFFF")+
+      '" stroke="'+(on?"#FFFFFF":"#8FA3B0")+'" stroke-width="'+(on?2:1.6)+'"/>';
+  }).join("");
+  let here="";
+  if(S.started && S.winner===null){
+    const p=S.players[S.turn], sp=BOARD[p.pos];
+    if(sp.t==="city"){
+      const g=GEO[sp.k], x=+MX_(g[0]), y=+MY_(g[1]);
+      const left = x>760, tx = left ? x-16 : x+16;
+      here='<g><circle cx="'+x+'" cy="'+y+'" r="15" fill="none" stroke="'+G[sp.g]+'" stroke-width="3" opacity=".85">'+
+        '<animate attributeName="r" values="10;20;10" dur="1.6s" repeatCount="indefinite"/>'+
+        '<animate attributeName="opacity" values=".9;0;.9" dur="1.6s" repeatCount="indefinite"/></circle>'+
+        '<circle cx="'+x+'" cy="'+y+'" r="8" fill="'+G[sp.g]+'" stroke="#FFFFFF" stroke-width="2.5"/>'+
+        '<text x="'+tx+'" y="'+(y+6)+'" text-anchor="'+(left?"end":"start")+'" font-size="21" '+
+        'font-family="sans-serif" font-weight="700" fill="#17324A" stroke="#FFFFFF" stroke-width="4" '+
+        'paint-order="stroke">'+C[sp.k].nation+'</text></g>';
+    }
+  }
+  lab.innerHTML=here;
+}
+
+function onCellClick(i){
+  const sp=BOARD[i];
+  if(S.awaitingChoice){ if(sp.t==="city") resolveChoice(i); return; }
+  if(sp.t==="city") openCountry(sp.k,false);
+  else if(i===0) showNotice("✈️","출발","DEPARTURE","여기서 여행이 시작돼요. 한 바퀴 돌면 세계 일주를 한 거예요!");
+  else if(i===11) showNotice("🏝️","무인도","CASTAWAY","배를 기다리며 세 번 쉬어요. 더블이 나오면 바로 탈출!");
+  else if(i===16) showNotice("🚀","우주여행","SPACE TRIP","우주에서 지구를 내려다봐요. 가고 싶은 나라로 내려가요!");
+  else showNotice("🤝","사회복지기금","GOOD DEED","착한 일을 하면 기념 도장을 받는 칸이에요.");
+}
+function renderTokens(){
+  document.querySelectorAll("[data-tokens]").forEach(el=>el.innerHTML="");
+  S.players.forEach((p,idx)=>{
+    const host=document.querySelector('[data-tokens="'+p.pos+'"]'); if(!host) return;
+    const t=document.createElement("span");
+    t.className="token"+(idx===S.turn&&S.started?" now":"");
+    t.style.background=p.color; t.textContent=p.emoji; host.appendChild(t);
+  });
+  document.querySelectorAll(".cell").forEach(c=>{
+    const sp=BOARD[+c.dataset.i];
+    c.classList.toggle("visited-any", sp.t==="city"&&S.visitedAll.has(sp.k));
+  });
+  drawMapDots(); updateBadge();
+}
+
+/* ===== 화면 맞춤 (16:9) ===== */
+const stageEl=$("stage"), vpEl=$("viewport");
+function fitStage(){
+  const w=innerWidth, h=innerHeight;
+  const land = (w/h) >= 1.25;
+  const s = land ? Math.min(w/1600, h/900) : w/1600;
+  document.documentElement.classList.toggle("portrait", !land);
+  const tx = land ? (w-1600*s)/2 : 0, ty = land ? (h-900*s)/2 : 0;
+  stageEl.style.transform = "translate("+tx+"px,"+ty+"px) scale("+s+")";
+  vpEl.style.height = land ? "" : (900*s)+"px";
+}
+addEventListener("resize", fitStage);
+
+/* ===== 가운데 상황판 + 오른쪽 조작판 ===== */
+function renderConsole(){ renderTopbar(); drawMapDots(); updateBadge(); updateFab(); }
+
+function updateFab(){
+  const f=$("rollFab"); if(!f) return;
+  const playable = S.started && S.winner===null && !S.awaitingChoice;
+  f.style.display = S.started ? "" : "none";
+  f.disabled = !playable || S.rolling;
+}
+
+function updateBadge(){
+  const b=$("mapBadge"); if(!b) return;
+  if(!S.started){
+    b.innerHTML='<span class="bd-t">어디로 갈까요?</span>'+
+      '<span class="bd-s">28개국 · 눌러서 그림책 보기</span>';
+  } else if(S.winner!==null){
+    const w=S.players[S.winner];
+    b.innerHTML='<span class="bd-t">🏆 '+w.name+' 완주!</span>'+
+      '<span class="bd-s">도장 '+total(w)+'개</span>';
+  } else {
+    const p=S.players[S.turn];
+    b.innerHTML='<span class="bd-t"><i style="background:'+p.color+'"></i>'+p.emoji+' '+p.name+' 차례</span>'+
+      '<span class="bd-s">'+spaceLabel(p.pos)+'</span>'+
+      '<span class="bd-m" id="ticker">'+(S.msg||"주사위를 굴려 출발하세요.")+'</span>';
+  }
+}
+
+function renderTopbar(){
+  const t=$("tbTeams"), a=$("tbActions");
+  if(!S.started){
+    t.innerHTML='<div class="tb-hint">지도 둘레의 <b>나라</b>를 누르면 그림책이 펼쳐져요.</div>';
+    a.innerHTML='<button class="tbtn solid" id="openSetup">여행 시작</button>';
+    $("openSetup").onclick=openSetup;
+    return;
+  }
+  t.innerHTML=S.players.map((p,i)=>{
+    const sp=BOARD[p.pos];
+    const at = sp.t==="city" ? C[sp.k].nation : sp.name;
+    return '<div class="tteam'+(i===S.turn&&S.winner===null?" on":"")+'">'+
+      '<span class="tb-bead" style="background:'+p.color+'">'+p.emoji+'</span>'+
+      '<span class="tb-txt"><span class="tb-nm">'+p.name+'</span>'+
+      '<span class="tb-at">'+at+'</span></span>'+
+      '<span class="tb-ct">'+total(p)+'</span></div>';
+  }).join("");
+  a.innerHTML='<button class="tbtn" id="openResult">여권 보기</button>'+
+    '<button class="tbtn" id="resetBtn">처음으로</button>';
+  $("openResult").onclick=()=>openResult(false);
+  $("resetBtn").onclick=resetAll;
+}
+
+/* ===== 시작 시트 ===== */
+const setupScrim=$("setupScrim");
+function openSetup(){
+  $("setupBox").innerHTML=
+    '<h2>여행 준비</h2><p class="sub">몇 팀이 함께 떠날지 정해 주세요.</p>'+
+    '<div class="setup">'+
+    '<div><div class="field-label">몇 팀이 여행하나요</div><div class="chips">'+
+    [1,2,3,4].map(n=>'<button class="chip" data-pc="'+n+'" aria-pressed="'+(S.playerCount===n)+'">'+n+'팀</button>').join("")+
+    '</div></div>'+
+    '<div><div class="field-label">도장 몇 개를 모으면 끝날까요</div><div class="chips">'+
+    [5,8,12].map(n=>'<button class="chip" data-goal="'+n+'" aria-pressed="'+(S.goal===n)+'">'+n+'개</button>').join("")+
+    '</div></div>'+
+    '<div><div class="field-label">대륙 색</div><div class="legend">'+
+    Object.keys(CONT_NAME).map(k=>'<span class="lg"><i style="background:'+G[k]+'"></i>'+CONT_NAME[k]+'</span>').join("")+
+    '</div></div>'+
+    '<button class="btn" id="startBtn">여행 시작</button>'+
+    '<p class="tiny">시작하지 않고 나라만 눌러 봐도 됩니다. '+
+    '<b>◀ ▶</b> 나 <b>키보드 화살표</b>로 그림책 쪽을 넘겨요.</p>'+
+    '<div class="btnrow"><button class="btn ghost" id="browseBtn">먼저 둘러볼게요</button></div></div>';
+  const box=$("setupBox");
+  box.querySelectorAll("[data-pc]").forEach(b=>b.onclick=()=>{S.playerCount=+b.dataset.pc;openSetup();});
+  box.querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>{S.goal=+b.dataset.goal;openSetup();});
+  $("startBtn").onclick=()=>{closeSetup();startGame();};
+  $("browseBtn").onclick=closeSetup;
+  setupScrim.classList.add("open");
+}
+function closeSetup(){ setupScrim.classList.remove("open"); }
+setupScrim.addEventListener("click",e=>{ if(e.target===setupScrim) closeSetup(); });
+
+/* ===== 팀별 여권 (게임이 끝나면) ===== */
+const resultScrim=$("resultScrim");
+function openResult(ended){
+  const cols=Math.min(S.players.length,4);
+  $("resultBox").innerHTML=
+    '<h2>'+(ended?"세계 여행 끝!":"팀별 여권")+'</h2>'+
+    '<p class="sub">'+(ended
+      ? "각 팀이 다녀온 나라예요. 어떤 나라가 기억에 남는지 이야기해 보세요."
+      : "지금까지 각 팀이 도착해서 도장을 받은 나라예요.")+'</p>'+
+    '<div class="rgrid" style="grid-template-columns:repeat('+cols+',minmax(0,1fr))">'+
+    S.players.map((p,i)=>{
+      const keys=CITY_KEYS.filter(k=>p.stamps.has(k));
+      const stamps=keys.map((k,j)=>
+        '<div class="rstamp" style="--rot:'+((j%5-2)*4)+'deg">'+flagOf(k,30)+
+        '<span class="nmk">'+(PNAME[k]||C[k].nation)+'</span>'+
+        '<span class="dt">'+C[k].code+'</span></div>').join("")+
+        Array.from({length:p.bonus},(_,j)=>
+        '<div class="rstamp bonus" style="--rot:'+((j%4-1)*5)+'deg">'+
+        '<span class="ic">🤝</span><span class="nmk">기념</span></div>').join("");
+      return '<div class="rteam'+(i===S.winner?" win":"")+'">'+
+        '<div class="rhead"><span class="rb" style="background:'+p.color+'">'+p.emoji+'</span>'+
+        '<span class="rn">'+p.name+(i===S.winner?' <span class="crown">🏆</span>':'')+'</span>'+
+        '<span class="rc">'+total(p)+'<span> / '+S.goal+'</span></span></div>'+
+        (keys.length||p.bonus
+          ? '<div class="rflags" style="grid-template-columns:repeat('+(cols>2?5:8)+',minmax(0,1fr))">'+stamps+'</div>'
+          : '<div class="rempty">아직 도착한 나라가 없어요.</div>')+
+        '</div>';
+    }).join("")+'</div>'+
+    '<div class="btnrow" style="margin-top:20px">'+
+    (ended?'<button class="btn" id="againBtn" style="width:auto">다시 여행</button>':'')+
+    '<button class="btn ghost" id="closeResult">닫기</button></div>';
+  if($("againBtn")) $("againBtn").onclick=()=>{closeResult();resetAll();};
+  $("closeResult").onclick=closeResult;
+  resultScrim.classList.add("open");
+}
+function closeResult(){ resultScrim.classList.remove("open"); }
+resultScrim.addEventListener("click",e=>{ if(e.target===resultScrim) closeResult(); });
+function spaceLabel(i){
+  const sp=BOARD[i];
+  return sp.t==="city" ? C[sp.k].city+" · "+C[sp.k].code : (sp.sub||sp.name);
+}
+const total = p => p.stamps.size + p.bonus;
+
+/* ===== 진행 ===== */
+function startGame(){
+  S.players=PLAYER_SET.slice(0,S.playerCount).map(t=>({...t,pos:0,stamps:new Set(),bonus:0,skip:0,island:0,lastA:null,lastB:null}));
+  S.turn=0; S.started=true; S.winner=null;
+  S.msg=S.players[0].name+"부터 시작해요. 주사위를 굴리세요!";
+  renderConsole(); renderTokens();
+}
+function resetAll(){
+  Object.assign(S,{started:false,players:[],turn:0,winner:null,visitedAll:new Set(),
+    bonusLog:[],msg:"",awaitingChoice:null});
+  hideDice(); renderConsole(); renderTokens(); openSetup();
+}
+function say(t){ S.msg=t; const el=$("ticker"); if(el) el.textContent=t; }
+function roll(){
+  if(!S.started||S.rolling||S.awaitingChoice||S.winner!==null) return;
+  const p=S.players[S.turn]; S.rolling=true; updateFab();
+  const a=1+Math.floor(Math.random()*6), b=1+Math.floor(Math.random()*6);
+  const box=$("mdice"), d1=$("md1"), d2=$("md2");
+  box.classList.add("show");
+  d1.classList.remove("rollA"); d2.classList.remove("rollB");
+  void d1.offsetWidth; void d2.offsetWidth;
+  d1.classList.add("rollA"); d2.classList.add("rollB");
+  const spin=setInterval(()=>{
+    d1.textContent=1+Math.floor(Math.random()*6);
+    d2.textContent=1+Math.floor(Math.random()*6);
+  },70);
+
+  setTimeout(()=>{
+    clearInterval(spin);
+    d1.textContent=a; d2.textContent=b; p.lastA=a; p.lastB=b;
+    S.rolling=false; updateFab();
+    const dbl=(a===b);
+    if(p.island>0){
+      if(dbl){ p.island=0; say("더블! 배를 만나 무인도를 빠져나가요. "+(a+b)+"칸 이동!");
+        setTimeout(()=>{hideDice();step(p,a+b,dbl);},900);
+      } else { p.island--;
+        say(p.island>0?"아직 배가 안 왔어요. "+p.island+"번 더 기다려요.":"드디어 배가 왔어요! 다음 차례에 출발해요.");
+        setTimeout(()=>{hideDice();endTurn();},1100); }
+      return;
+    }
+    say(a+" + "+b+" = "+(a+b)+"칸 이동"+(dbl?" · 더블!":""));
+    setTimeout(()=>{hideDice();step(p,a+b,dbl);},900);
+  },1000);
+}
+function hideDice(){ const b=$("mdice"); if(b) b.classList.remove("show"); }
+function step(p,n,dbl){
+  const before=p.pos; p.pos=(p.pos+n)%40;
+  if(before+n>=40) say("세계를 한 바퀴 돌아 출발 칸을 지났어요!");
+  renderTokens(); p.gotDouble=dbl;
+  setTimeout(()=>land(p),350);
+}
+function land(p){
+  const sp=BOARD[p.pos];
+  if(sp.t==="city") return openCountry(sp.k,true);
+  if(p.pos===0) return showEvent("notice","✈️","출발","DEPARTURE","여행이 시작되는 곳으로 돌아왔어요. 다시 떠나 볼까요?",endTurn);
+  if(p.pos===11){ p.island=3; return showEvent("notice","🏝️","무인도","CASTAWAY","배를 놓쳤어요. 세 번 쉬거나 더블이 나오면 탈출!",endTurn); }
+  if(p.pos===16) return showEvent("notice","🚀","우주여행","SPACE TRIP","우주에서 지구를 봤어요. 이제 가고 싶은 나라로 내려가요!",askChoice);
+  drawCard(WELFARE_CARDS,"welfare","🤝","사회복지기금","GOOD DEED");
+}
+function askChoice(){
+  S.awaitingChoice=true;
+  document.querySelectorAll(".cell").forEach(c=>{ if(BOARD[+c.dataset.i].t==="city") c.classList.add("selectable"); });
+  say("판에서 가고 싶은 나라를 누르세요."); renderConsole();
+}
+function resolveChoice(i){
+  S.awaitingChoice=null;
+  document.querySelectorAll(".cell").forEach(c=>c.classList.remove("selectable"));
+  const p=S.players[S.turn]; p.pos=i; renderTokens(); renderConsole();
+  setTimeout(()=>openCountry(BOARD[i].k,true),300);
+}
+function drawCard(deck,kind,icon,title,sub){
+  const card=deck[Math.floor(Math.random()*deck.length)];
+  showEvent(kind,icon,title,sub,card.tx,()=>applyCard(card));
+}
+function applyCard(card){
+  const p=S.players[S.turn];
+  if(card.bonus){ p.bonus+=card.bonus; renderTopbar(); if(checkWin(p)) return; }
+  if(card.island){ p.pos=10; p.island=3; renderTokens(); return endTurn(); }
+  if(card.to!==undefined){ p.pos=card.to; renderTokens(); return setTimeout(()=>land(p),350); }
+  if(card.fwd){ p.pos=(p.pos+card.fwd+40)%40; renderTokens(); return setTimeout(()=>land(p),350); }
+  if(card.choose) return askChoice();
+  if(card.extra){ p.gotDouble=true; return endTurn(); }
+  if(card.skip){ p.skip=card.skip; return endTurn(); }
+  endTurn();
+}
+function endTurn(){
+  if(S.winner!==null) return;
+  const p=S.players[S.turn];
+  if(p.gotDouble&&p.island===0&&!p.skip){
+    p.gotDouble=false; say("더블! "+p.name+"이(가) 한 번 더 굴려요.");
+    renderConsole(); renderTokens(); return;
+  }
+  p.gotDouble=false;
+  let guard=0;
+  do{
+    S.turn=(S.turn+1)%S.players.length; guard++;
+    const q=S.players[S.turn];
+    if(q.skip>0){ q.skip--; say(q.name+"은(는) 쉬는 차례예요."); } else break;
+  } while(guard<20);
+  const nxt=S.players[S.turn];
+  if(nxt.island>0) say(nxt.name+" — 무인도에서 배를 기다려요. 더블이 나오면 탈출!");
+  else if(!S.msg.includes("쉬는 차례")) say(nxt.name+" 차례예요.");
+  renderConsole(); renderTokens();
+}
+function checkWin(p){
+  if(total(p)>=S.goal){
+    S.winner=S.players.indexOf(p);
+    renderConsole();
+    setTimeout(()=>openResult(true),450);
+    return true;
+  }
+  return false;
+}
+
+/* ============================================================
+   4. 그림책 카드 — 일곱 쪽
+   ============================================================ */
+const cardScrim=$("cardScrim"), card3d=$("card3d"), pagerEl=$("pager"), pgnavEl=$("pgnav");
+let PAGES=[], curPage=0, closeCardAction=null;
+
+const today=()=>{const t=new Date();return String(t.getFullYear()).slice(2)+"."+String(t.getMonth()+1).padStart(2,"0")+"."+String(t.getDate()).padStart(2,"0");};
+const CONF=["#E4572E","#F2C14E","#1F7A73","#3F6FB5","#C56A8E","#5FA86B"];
+
+const PHOTO = {"ARN-1": "ARN-1_Gamla-Stan-Stockholm.jpg","ARN-2": "ARN-2_northern-lights-Sweden.jpg","ARN-3": "ARN-3_swedish-meatballs-kanelbulle.jpg","ARN-4": "ARN-4_Swedish-folk-costume.jpg","ARN-5": "ARN-5_Midsummer-maypole-Sweden.jpg","ARN-6": "ARN-6_Stockholm-City-Hall.jpg","ATH-1": "ATH-1_Parthenon-Acropolis-Athens.jpg","ATH-2": "ATH-2_Santorini-blue-dome.jpg","ATH-3": "ATH-3_souvlaki-greek-salad.jpg","ATH-4": "ATH-4_Evzone-guard-fustanella.jpg","ATH-5": "ATH-5_ancient-Olympia-stadium.jpg","ATH-6": "ATH-6_Socrates-bust.jpg","BER-1": "BER-1_Neuschwanstein-Castle.jpg","BER-2": "BER-2_German-Christmas-market-snow.jpg","BER-3": "BER-3_bratwurst-pretzel.jpg","BER-4": "BER-4_lederhosen-dirndl.jpg","BER-5": "BER-5_Oktoberfest-Munich.jpg","BER-6": "BER-6_Beethoven-monument-Bonn.jpg","BRN-1": "BRN-1_Matterhorn-Switzerland.jpg","BRN-2": "BRN-2_Swiss-Alps-winter-village.jpg","BRN-3": "BRN-3_cheese-fondue-swiss-chocolate.jpg","BRN-4": "BRN-4_Swiss-traditional-costume-alpine.jpg","BRN-5": "BRN-5_alphorn-Switzerland.jpg","BRN-6": "BRN-6_Pestalozzi-statue.jpg","CAI-1": "CAI-1_Giza-pyramids-sphinx.jpg","CAI-2": "CAI-2_Sahara-desert-dunes.jpg","CAI-3": "CAI-3_koshari-egyptian-food.jpg","CAI-4": "CAI-4_Egyptian-jellabiya.jpg","CAI-5": "CAI-5_Nile-felucca-sailboat.jpg","CAI-6": "CAI-6_Tutankhamun-gold-mask.jpg","CDG-1": "CDG-1_Eiffel-Tower-spring-daytime.jpg","CDG-2": "CDG-2_Paris-autumn-street.jpg","CDG-3": "CDG-3_croissant-baguette.jpg","CDG-4": "CDG-4_Breton-mariniere-stripes.jpg","CDG-5": "CDG-5_Louvre-Pyramid-Paris.jpg","CDG-6": "CDG-6_Saint-Exupery-monument.jpg","CPH-1": "CPH-1_Nyhavn-Copenhagen.jpg","CPH-2": "CPH-2_Copenhagen-bicycles-rain.jpg","CPH-3": "CPH-3_smorrebrod-danish-pastry.jpg","CPH-4": "CPH-4_Nordic-knitted-sweater.jpg","CPH-5": "CPH-5_LEGO-bricks.jpg","CPH-6": "CPH-6_Andersen-statue-Odense.jpg","DEL-1": "DEL-1_Taj-Mahal.jpg","DEL-2": "DEL-2_India-monsoon-street.jpg","DEL-3": "DEL-3_Indian-curry-naan-thali.jpg","DEL-4": "DEL-4_Indian-sari-woman.jpg","DEL-5": "DEL-5_Holi-festival-colors.jpg","DEL-6": "DEL-6_Mahatma-Gandhi-statue.jpg","EZE-1": "EZE-1_Iguazu-Falls.jpg","EZE-2": "EZE-2_Perito-Moreno-glacier.jpg","EZE-3": "EZE-3_asado-argentina-mate.jpg","EZE-4": "EZE-4_gaucho-argentina.jpg","EZE-5": "EZE-5_La-Boca-Caminito-tango.jpg","EZE-6": "EZE-6_La-Bombonera-Boca-Juniors-stadium.jpg","FCO-1": "FCO-1_Colosseum-Rome.jpg","FCO-2": "FCO-2_Amalfi-coast-Italy-summer.jpg","FCO-3": "FCO-3_neapolitan-pizza-gelato.jpg","FCO-4": "FCO-4_Italian-folk-costume.jpg","FCO-5": "FCO-5_Venice-carnival-mask.jpg","FCO-6": "FCO-6_Vitruvian-Man-Leonardo.jpg","GRU-1": "GRU-1_Christ-the-Redeemer-Rio.jpg","GRU-2": "GRU-2_Amazon-rainforest.jpg","GRU-3": "GRU-3_churrasco-brazilian-barbecue.jpg","GRU-4": "GRU-4_Rio-carnival-costume.jpg","GRU-5": "GRU-5_samba-parade-capoeira.jpg","GRU-6": "GRU-6_Maracana-stadium-Rio.jpg","HND-1": "HND-1_Mount-Fuji-cherry-blossom.jpg","HND-2": "HND-2_Japan-autumn-leaves.jpg","HND-3": "HND-3_sushi-platter.jpg","HND-4": "HND-4_kimono-woman.jpg","HND-5": "HND-5_Japanese-matsuri-festival.jpg","HND-6": "HND-6_Ghibli-Museum-Mitaka.jpg","HNL-1": "HNL-1_Waikiki-Diamond-Head.jpg","HNL-2": "HNL-2_Hawaii-rainbow-palm.jpg","HNL-3": "HNL-3_poke-bowl-Hawaii.jpg","HNL-4": "HNL-4_aloha-shirt-lei.jpg","HNL-5": "HNL-5_hula-dance-Hawaii.jpg","HNL-6": "HNL-6_Duke-Kahanamoku-statue.jpg","ICN-1": "ICN-1_Gyeongbokgung-GeunJeongJeon.jpg","ICN-2": "ICN-2_Cherry-blossom-path.jpg","ICN-3": "ICN-3_Bibimbap.jpg","ICN-4": "ICN-4_Hanbok.jpg","ICN-5": "ICN-5_Taekwondo.jpg","ICN-6": "ICN-6_King-Sejong-statue.jpg","IST-1": "IST-1_Cappadocia-hot-air-balloons.jpg","IST-2": "IST-2_Turkey-Mediterranean-coast.jpg","IST-3": "IST-3_Turkish-baklava.jpg","IST-4": "IST-4_Turkish-traditional-costume-fez.jpg","IST-5": "IST-5_whirling-dervishes.jpg","IST-6": "IST-6_Ataturk-statue.jpg","JFK-1": "JFK-1_Statue-of-Liberty.jpg","JFK-2": "JFK-2_Central-Park-snow.jpg","JFK-3": "JFK-3_New-York-pizza-slice.jpg","JFK-4": "JFK-4_denim-jeans-t-shirt-casual.jpg","JFK-5": "JFK-5_Times-Square-New-York.jpg","JFK-6": "JFK-6_Thomas-Edison-portrait.jpg","LHR-1": "LHR-1_Big-Ben-Westminster.jpg","LHR-2": "LHR-2_London-rain-umbrella-street.jpg","LHR-3": "LHR-3_fish-and-chips.jpg","LHR-4": "LHR-4_Queens-Guard-bearskin.jpg","LHR-5": "LHR-5_London-double-decker-bus.jpg","LHR-6": "LHR-6_Shakespeare-Globe-Theatre.jpg","LIS-1": "LIS-1_Belem-Tower-Lisbon.jpg","LIS-2": "LIS-2_Portugal-atlantic-coast.jpg","LIS-3": "LIS-3_pastel-de-nata.jpg","LIS-4": "LIS-4_Portuguese-traditional-costume.jpg","LIS-5": "LIS-5_Lisbon-tram-28-azulejo.jpg","LIS-6": "LIS-6_Padrao-dos-Descobrimentos.jpg","MAD-1": "MAD-1_Sagrada-Familia-Barcelona.jpg","MAD-2": "MAD-2_Spain-olive-grove-summer.jpg","MAD-3": "MAD-3_paella-valenciana.jpg","MAD-4": "MAD-4_flamenco-dress.jpg","MAD-5": "MAD-5_flamenco-dance-La-Tomatina.jpg","MAD-6": "MAD-6_Gaudi-Park-Guell.jpg","MEX-1": "MEX-1_Chichen-Itza-pyramid.jpg","MEX-2": "MEX-2_Mexico-desert-cactus.jpg","MEX-3": "MEX-3_tacos-al-pastor.jpg","MEX-4": "MEX-4_sombrero-charro.jpg","MEX-5": "MEX-5_Day-of-the-Dead-Mexico.jpg","MEX-6": "MEX-6_Casa-Azul-Frida-Kahlo.jpg","MNL-1": "MNL-1_Boracay-beach-Philippines.jpg","MNL-2": "MNL-2_Philippines-tropical-storm.jpg","MNL-3": "MNL-3_halo-halo-dessert.jpg","MNL-4": "MNL-4_barong-tagalog.jpg","MNL-5": "MNL-5_tinikling-dance.jpg","MNL-6": "MNL-6_Jose-Rizal-monument.jpg","NBO-1": "NBO-1_acacia-giraffe-Kenya.jpg","NBO-2": "NBO-2_African-savanna-dry-season.jpg","NBO-3": "NBO-3_ugali-sukuma-wiki.jpg","NBO-4": "NBO-4_Maasai-red-shuka.jpg","NBO-5": "NBO-5_Kenya-safari-elephants.jpg","NBO-6": "NBO-6_Wangari-Maathai-tree-planting.jpg","PEK-1": "PEK-1_Great-Wall-of-China.jpg","PEK-2": "PEK-2_Forbidden-City-snow.jpg","PEK-3": "PEK-3_Peking-duck.jpg","PEK-4": "PEK-4_qipao-cheongsam.jpg","PEK-5": "PEK-5_Chinese-New-Year-dragon-dance.jpg","PEK-6": "PEK-6_Confucius-statue.jpg","PUS-1": "PUS-1_Gamcheon-Culture-Village-Busan.jpg","PUS-2": "PUS-2_Busan-Haeundae-beach-summer.jpg","PUS-3": "PUS-3_dwaeji-gukbap.jpg","PUS-4": "PUS-4_hanbok-Korea-market.jpg","PUS-5": "PUS-5_Jagalchi-fish-market-Busan.jpg","PUS-6": "PUS-6_Yi-Sun-sin-statue-Busan.jpg","SIN-1": "SIN-1_Merlion-Marina-Bay-Sands.jpg","SIN-2": "SIN-2_Singapore-rain-city.jpg","SIN-3": "SIN-3_Hainanese-chicken-rice.jpg","SIN-4": "SIN-4_Chingay-parade-costumes.jpg","SIN-5": "SIN-5_Gardens-by-the-Bay-night.jpg","SIN-6": "SIN-6_Singapore-Parliament-House.jpg","SYD-1": "SYD-1_Sydney-Opera-House.jpg","SYD-2": "SYD-2_Bondi-Beach-summer.jpg","SYD-3": "SYD-3_Australian-meat-pie.jpg","SYD-4": "SYD-4_Akubra-outback-hat.jpg","SYD-5": "SYD-5_koala-eucalyptus.jpg","SYD-6": "SYD-6_Uluru-distant-view.jpg","TPE-1": "TPE-1_Taipei-101.jpg","TPE-2": "TPE-2_Kenting-subtropical-coast.jpg","TPE-3": "TPE-3_Taiwanese-beef-noodle-soup.jpg","TPE-4": "TPE-4_Taiwan-indigenous-attire.jpg","TPE-5": "TPE-5_Pingxi-sky-lantern-festival.jpg","TPE-6": "TPE-6_Jiufen-old-street-lantern.jpg","YOW-1": "YOW-1_Niagara-Falls-Canada.jpg","YOW-2": "YOW-2_Rideau-Canal-skating.jpg","YOW-3": "YOW-3_maple-syrup-pancake-poutine.jpg","YOW-4": "YOW-4_Canada-winter-parka.jpg","YOW-5": "YOW-5_totem-pole-Canada.jpg","YOW-6": "YOW-6_James-Naismith-basketball.jpg"};
+function artOf(key,page,fb){
+  const f = PHOTO[C[key].code+'-'+page];
+  if(!f) return fb;
+  const src = encodeURI(f);
+  return '<img class="photobg" src="'+src+'" alt="" aria-hidden="true" loading="lazy">'+
+         '<img class="photo" src="'+src+'" alt="" loading="lazy" onload="fitPhoto(this)" onerror="swapArt(this)">'+
+         '<div class="artfb" hidden>'+fb+'</div>';
+}
+/* 가로 사진이면 사진 칸을 넓힌다 */
+function fitPhoto(img){
+  if(!img.naturalWidth || !img.naturalHeight) return;
+  const pg = img.closest('.pg');
+  if(pg) pg.classList.toggle('wide', img.naturalWidth/img.naturalHeight > 1.02);
+}
+function swapArt(img){
+  const col = img.parentNode;
+  const bg = col.querySelector('.photobg');
+  if(bg) bg.remove();
+  img.remove();
+  const fb = col.querySelector('.artfb');
+  if(fb) fb.hidden = false;
+}
+function buildPages(d,key,stampNow){
+  const stamp = stampNow
+    ? '<div class="inkstamp"><div><div class="s1">입국</div><div class="s2">'+d.code+'</div><div class="s2">'+today()+'</div></div></div>'
+    : '';
+  const conf = Array.from({length:14},(_,i)=>
+    '<span class="conf" style="left:'+(5+i*6.8)+'%;top:'+((i*37)%70)+'%;background:'+CONF[i%6]+';transform:rotate('+(i*37%90)+'deg)"></span>').join("");
+
+  return [
+  {t:"안녕! 여기는 "+d.nation,
+   art:stamp+artOf(key,1,'<div class="artfill">'+ART[key]+'</div>')+'<span class="tapehint">'+d.en+'</span>',
+   body:'<div class="greet">'+d.greet+'<small>'+d.rom+'</small></div>'+
+        '<p class="pg-text">'+d.where+'</p>'+
+        (d.extraNote?'<p class="pg-text">'+d.extraNote+'</p>':'')+
+        '<div class="chiprow"><span class="factchip"><i>수도</i>'+d.capital+'</span>'+
+        '<span class="factchip"><i>국기</i>'+flagOf(key,26)+d.nation+'</span></div>'},
+
+  {t:"날씨는 어때요?",
+   art:artOf(key,2,'<div class="artfill">'+CLIMATE[d.climate.type]+'</div>'),
+   body:'<p class="pg-text">'+d.climate.t+'</p>'},
+
+  {t:"무엇을 먹어요?",
+   art:artOf(key,3,'<div class="plate">'+d.food.emos[0]+'</div>'+
+       '<div class="side-emo">'+d.food.emos[1]+d.food.emos[2]+'</div>'),
+   body:'<div class="chiprow"><span class="factchip"><i>대표 음식</i>'+d.food.name+'</span></div>'+
+        '<p class="pg-text">'+d.food.t+'</p>'},
+
+  {t:"무슨 옷을 입어요?",
+   art:artOf(key,4,'<div style="width:205px">'+doll(d.wear.d)+'</div>'),
+   body:'<p class="pg-text">'+d.wear.t+'</p>'},
+
+  {t:"무엇이 재미있어요?",
+   art:artOf(key,5,'<div class="party">'+conf+d.fun.emos.map(e=>'<span>'+e+'</span>').join("")+'</div>'),
+   body:'<p class="pg-text">'+d.fun.t+'</p>'},
+
+  {t:"누가 유명해요?",
+   art:artOf(key,6,'<div class="frame">'+d.who.icon+'</div><div class="nameplate">'+d.who.name+'</div>'),
+   body:'<p class="pg-text">'+d.who.t+'</p>'+
+        '<div class="chiprow">'+d.spots.map(s=>'<span class="factchip">'+s[0]+' '+s[1]+'</span>').join("")+'</div>'},
+
+  {t:"영상으로 만나요",
+   art:'<div class="vidflag">'+flagOf(key,180)+'</div><div class="vidcap">'+d.nation+'<small>VIDEO · 3</small></div>',
+   body:'<p class="pg-text" style="font-size:22px">세 가지가 있어요. 위에서부터 보면 좋아요.</p>'+
+     '<div class="links">'+
+     '<a class="link kid" href="'+d.vSuper+'" target="_blank" rel="noopener"><span class="ic">🛩️</span>'+
+     '<span class="tx"><span class="t1">출동! 슈퍼윙스 — '+(SW_Q[key]||d.nation)+' 편</span>'+
+     '<span class="t2">한국에서 만든 만화 · 호기가 이 나라로 택배를 가요</span></span><span class="ar">→</span></a>'+
+     '<a class="link kid" href="'+d.vKid+'" target="_blank" rel="noopener"><span class="ic">🧒</span>'+
+     '<span class="tx"><span class="t1">어린이 눈높이 '+d.nation+' 소개</span>'+
+     '<span class="t2">우리말로 쉽게 설명해 주는 영상</span></span><span class="ar">→</span></a>'+
+     '<a class="link official" href="'+d.vOfficial+'" target="_blank" rel="noopener"><span class="ic">🎬</span>'+
+     '<span class="tx"><span class="t1">'+d.nation+' 공식 홍보 영상</span>'+
+     '<span class="t2">'+d.siteName+' 공식 채널 · 진짜 풍경</span></span><span class="ar">→</span></a>'+
+     '<a class="link" href="'+d.site+'" target="_blank" rel="noopener"><span class="ic">🔗</span>'+
+     '<span class="tx"><span class="t1">'+d.siteName+' 누리집</span>'+
+     '<span class="t2">'+d.site.replace(/^https?:\/\//,"")+'</span></span><span class="ar">→</span></a></div>'}
+  ];
+}
+
+function showPage(n,dir){
+  curPage=Math.max(0,Math.min(PAGES.length-1,n));
+  const p=PAGES[curPage];
+  pagerEl.innerHTML='<div class="pg '+(dir==="l"?"enter-l":dir==="r"?"enter-r":"")+'">'+
+    '<div class="artcol">'+p.art+'</div>'+
+    '<div class="pg-body"><h3 class="pg-title">'+p.t+'</h3>'+p.body+'</div></div>';
+  pgnavEl.innerHTML=
+    '<button class="navbtn" id="prevBtn" '+(curPage===0?"disabled":"")+'>◀</button>'+
+    '<div class="dots">'+PAGES.map((_,i)=>
+      '<button class="dot-pg" data-p="'+i+'" aria-current="'+(i===curPage)+'" aria-label="'+(i+1)+'쪽"></button>').join("")+'</div>'+
+    '<button class="navbtn '+(curPage<PAGES.length-1?"go":"")+'" id="nextBtn" '+(curPage===PAGES.length-1?"disabled":"")+'>'+
+      (curPage<PAGES.length-1?"다음 ▶":"▶")+'</button>';
+  $("prevBtn").onclick=()=>showPage(curPage-1,"l");
+  $("nextBtn").onclick=()=>showPage(curPage+1,"r");
+  pgnavEl.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{
+    const n2=+b.dataset.p; showPage(n2, n2>curPage?"r":"l");
+  });
+}
+
+function openCountry(key,isLanding){
+  const d=C[key];
+  const p=S.started?S.players[S.turn]:null;
+  const newStamp=!!(isLanding&&p&&!p.stamps.has(key));
+
+  $("cardFront").innerHTML='<div class="airline">Boarding Pass · 부루마블 항공</div>'+
+    '<div class="bigflag">'+flagOf(key,150)+'</div><div class="route">'+d.city+'</div>'+
+    '<div class="sub">'+d.en+' · '+d.code+'</div><div class="barcode"></div>'+
+    '<div class="hint">그림책이 펼쳐지는 중…</div>';
+  $("cardHead").innerHTML='<span class="fl">'+flagOf(key,48)+'</span>'+
+    '<span class="names"><span class="cn">'+d.nation+'</span><br>'+
+    '<span class="en">'+d.en+' · '+d.city+'</span></span>'+
+    '<button class="close" id="closeCard" aria-label="닫기">✕</button>';
+
+  PAGES=buildPages(d,key,newStamp);
+  showPage(0);
+  card3d.classList.remove("flipped");
+  cardScrim.classList.add("open");
+  document.body.style.overflow="hidden";
+  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  setTimeout(()=>card3d.classList.add("flipped"), reduce?20:620);
+
+  closeCardAction=()=>{
+    if(isLanding){
+      S.visitedAll.add(key);
+      if(newStamp&&p) p.stamps.add(key);
+      renderTopbar(); renderTokens();
+      if(newStamp&&p&&checkWin(p)) return;
+      if(S.started) endTurn();
+    }
+  };
+  $("closeCard").onclick=closeCard;
+  setTimeout(()=>{const cb=$("closeCard"); if(cb) cb.focus();}, reduce?40:700);
+}
+function closeCard(){
+  cardScrim.classList.remove("open");
+  document.body.style.overflow="";
+  const act=closeCardAction; closeCardAction=null; if(act) act();
+}
+cardScrim.addEventListener("click",e=>{ if(e.target===cardScrim) closeCard(); });
+
+/* 넘기기 — 키보드와 손가락 */
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){
+    if(eventScrim.classList.contains("open")) closeEvent();
+    else if(cardScrim.classList.contains("open")) closeCard();
+    else if(resultScrim.classList.contains("open")) closeResult();
+    else if(setupScrim.classList.contains("open")) closeSetup();
+    return;
+  }
+  if(!cardScrim.classList.contains("open")) return;
+  if(e.key==="ArrowRight") showPage(curPage+1,"r");
+  if(e.key==="ArrowLeft") showPage(curPage-1,"l");
+});
+let tx0=null;
+pagerEl.addEventListener("touchstart",e=>{tx0=e.changedTouches[0].clientX;},{passive:true});
+pagerEl.addEventListener("touchend",e=>{
+  if(tx0===null) return;
+  const dx=e.changedTouches[0].clientX-tx0; tx0=null;
+  if(Math.abs(dx)<55) return;
+  showPage(curPage+(dx<0?1:-1), dx<0?"r":"l");
+},{passive:true});
+
+/* ===== 이벤트 카드 ===== */
+const eventScrim=$("eventScrim"), eventCard=$("eventCard");
+let eventAction=null;
+function showEvent(kind,icon,title,sub,text,after){
+  eventCard.className="eventcard "+kind;
+  eventCard.innerHTML='<div class="ehead"><span class="ei">'+icon+'</span>'+
+    '<span><span class="et">'+title+'</span><br><span class="es">'+sub+'</span></span></div>'+
+    '<div class="ebody">'+text+'</div>'+
+    '<div class="efoot"><button class="ebtn" id="evOk">확인</button></div>';
+  eventScrim.classList.add("open"); document.body.style.overflow="hidden";
+  eventAction=after||null;
+  const ok=$("evOk"); ok.onclick=closeEvent; setTimeout(()=>ok.focus(),60);
+}
+function showNotice(i,t,s,x){ showEvent("notice",i,t,s,x,null); }
+function closeEvent(){
+  eventScrim.classList.remove("open"); document.body.style.overflow="";
+  const act=eventAction; eventAction=null; if(act) act();
+}
+eventScrim.addEventListener("click",e=>{ if(e.target===eventScrim) closeEvent(); });
+
+buildBoard(); renderConsole(); renderTokens(); fitStage(); openSetup();
+document.fonts && document.fonts.ready.then(fitStage);
+
+
+
+</script>

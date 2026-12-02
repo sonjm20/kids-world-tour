@@ -1,0 +1,424 @@
+<title>세계여행 사진 목록</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+
+<style>
+:root{
+  --ink:#0E2038; --ink-soft:#33465F; --ink-faint:#7A8798;
+  --paper:#E8EDEF; --paper-2:#F4F7F8; --paper-3:#DCE4E7;
+  --line:#BFCBD1; --line-strong:#8F9FA8;
+  --orange:#E4572E; --teal:#1F7A73; --done:#2E7D5B;
+  --shadow:0 1px 2px rgba(14,32,56,.10), 0 8px 24px rgba(14,32,56,.08);
+  --font-display:'Black Han Sans','IBM Plex Sans KR',system-ui,sans-serif;
+  --font-body:'IBM Plex Sans KR',system-ui,-apple-system,'Malgun Gothic',sans-serif;
+  --font-mono:'IBM Plex Mono','IBM Plex Sans KR',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ink:#E4EBF1; --ink-soft:#AEBECD; --ink-faint:#7D8FA1;
+    --paper:#0B1524; --paper-2:#132133; --paper-3:#1C2E44;
+    --line:#2C4159; --line-strong:#46607E;
+    --orange:#FF7A52; --teal:#4FB3A8; --done:#57C596;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#E4EBF1; --ink-soft:#AEBECD; --ink-faint:#7D8FA1;
+  --paper:#0B1524; --paper-2:#132133; --paper-3:#1C2E44;
+  --line:#2C4159; --line-strong:#46607E;
+  --orange:#FF7A52; --teal:#4FB3A8; --done:#57C596;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.6}
+:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 18px 70px}
+
+header.top{border-bottom:3px solid var(--ink);padding-bottom:14px}
+h1{font-family:var(--font-display);font-size:clamp(28px,4.6vw,42px);line-height:1.05;margin:0 0 6px}
+.kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.lede{margin:12px 0 0;max-width:66ch;color:var(--ink-soft)}
+.lede b{color:var(--ink);font-weight:600}
+
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px 26px;margin:24px 0 10px}
+.guide section{border-top:2px solid var(--line);padding-top:11px}
+.guide h2{font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 7px}
+.guide p{margin:0 0 7px;font-size:13.5px;line-height:1.65;color:var(--ink-soft)}
+.guide p:last-child{margin-bottom:0}
+.guide b{color:var(--ink)}
+code{font-family:var(--font-mono);font-size:.92em;background:var(--paper-3);padding:1px 6px;border-radius:3px}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink);
+  padding:11px 0 10px;margin:22px 0 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.bar .n{font-family:var(--font-mono);font-size:21px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .n span{color:var(--ink-faint);font-size:.62em}
+.track{flex:1;min-width:160px;height:11px;background:var(--paper-3);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--done);width:0;transition:width .25s}
+.sync{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;color:var(--ink-faint);white-space:nowrap}
+.clearbtn{font-family:var(--font-body);font-weight:600;font-size:12.5px;background:transparent;border:1.5px solid var(--line);
+  color:var(--ink-faint);padding:6px 12px;border-radius:4px;cursor:pointer}
+.clearbtn:hover{border-color:var(--orange);color:var(--orange)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));gap:18px;margin-top:20px}
+.country{border:2px solid var(--ink);background:var(--paper-2);box-shadow:var(--shadow)}
+.chead{display:flex;align-items:center;gap:11px;padding:11px 15px;background:var(--ink);color:#F0F5F8}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chead{background:#060D18}}
+:root[data-theme="dark"] .chead{background:#060D18}
+.chead .nm{font-family:var(--font-display);font-size:21px;line-height:1.1;color:#fff;flex:1;min-width:0}
+.chead .nm small{font-family:var(--font-body);font-weight:500;font-size:12.5px;color:#93A8BE;margin-left:7px}
+.chead .cd{font-family:var(--font-mono);font-size:13px;font-weight:600;letter-spacing:.1em;color:var(--orange);
+  border:1.5px solid #3B5673;padding:2px 9px;border-radius:3px}
+.chead .pg{font-family:var(--font-mono);font-size:12px;color:#93A8BE;font-variant-numeric:tabular-nums}
+
+.row{display:grid;grid-template-columns:26px 30px 1fr 118px;gap:10px;align-items:start;
+  padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer;text-align:left;
+  width:100%;background:transparent;border-left:0;border-right:0;border-top:0;font:inherit;color:inherit}
+.row:last-child{border-bottom:0}
+.row:hover{background:var(--paper-3)}
+.tick{width:22px;height:22px;border:2px solid var(--line-strong);border-radius:5px;display:grid;place-items:center;
+  font-size:14px;color:transparent;margin-top:1px}
+.row.done .tick{background:var(--done);border-color:var(--done);color:#fff}
+.pgno{font-family:var(--font-display);font-size:15px;color:var(--orange);line-height:1.35}
+.row.done .pgno{color:var(--ink-faint)}
+.txt{min-width:0}
+.subj{font-size:14.5px;line-height:1.45;font-weight:500}
+.row.done .subj{text-decoration:line-through;color:var(--ink-faint);text-decoration-color:var(--done)}
+.kw{font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);margin-top:2px;word-break:break-word}
+.fn{font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--teal);text-align:right;
+  white-space:nowrap;margin-top:1px}
+.row.done .fn{color:var(--ink-faint)}
+.pgtag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;color:var(--ink-faint);text-transform:uppercase;display:block}
+
+footer{margin-top:34px;padding-top:14px;border-top:2px solid var(--ink);font-size:13px;color:var(--ink-faint);line-height:1.7}
+footer b{color:var(--ink-soft)}
+@media (max-width:560px){
+  .row{grid-template-columns:24px 26px 1fr;gap:8px}
+  .fn{grid-column:2/4;text-align:left;margin-top:4px}
+}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <div class="kicker">부루마블 세계여행 · 그림책 카드</div>
+  <h1>세계여행 사진 목록</h1>
+  <p class="lede">
+    나라마다 그림책이 <b>일곱 쪽</b>이고, 그중 <b>여섯 쪽</b>의 왼쪽 칸에 사진이 들어갑니다.
+    28개국 × 6쪽 = <b>168장</b>. 아래에서 쪽마다 어떤 사진이 맞는지와
+    <b>저장할 파일 이름</b>을 확인하세요. 모은 것은 눌러서 체크해 두면 됩니다.
+  </p>
+</header>
+
+<div class="guide">
+  <section>
+    <h2>사진 규격</h2>
+    <p>왼쪽 칸은 <b>세로로 긴 모양</b>(약 450×520)입니다. <b>세로형 3:4</b> 사진이 가장 잘 맞고, 가로 사진은 위아래가 잘립니다.</p>
+    <p>짧은 변 <b>900px 이상</b>, JPG, 한 장 <b>250KB 안팎</b>으로 줄여 주세요. 168장이 모두 커지면 전체가 무거워집니다.</p>
+  </section>
+  <section>
+    <h2>파일 이름</h2>
+    <p>규칙은 <code>공항코드-쪽번호.jpg</code> 하나뿐입니다. 일본 음식 사진이면 <code>HND-3.jpg</code>, 케냐 옷 사진이면 <code>NBO-4.jpg</code>.</p>
+    <p>이름만 맞춰 한 폴더에 담아 주시면 제가 그대로 연결합니다. <b>순서나 목록을 따로 적어 주실 필요 없습니다.</b></p>
+  </section>
+  <section>
+    <h2>저작권</h2>
+    <p>수업에서 쓰고 링크로 공유하게 되므로 <b>자유 이용 사진</b>을 권합니다 — 위키미디어 공용, Unsplash, Pexels, Pixabay, 공공누리(한국관광공사 포토코리아).</p>
+    <p><b>인물 사진은 특히 까다롭습니다.</b> 그래서 6쪽은 대부분 <b>동상·기념물·유물</b>로 골라 두었습니다.</p>
+  </section>
+  <section>
+    <h2>한꺼번에 안 하셔도 됩니다</h2>
+    <p>사진이 없는 쪽은 <b>지금 그림이 그대로</b> 나옵니다. 1쪽(28장)만 먼저 넣어도 되고, 나라 하나씩 채워 가도 됩니다.</p>
+    <p>7쪽(영상)은 국기가 크게 들어가 있어 <b>사진이 필요 없습니다.</b></p>
+  </section>
+</div>
+
+<div class="bar">
+  <span class="n" id="count">0 <span>/ 168</span></span>
+  <span class="track"><i id="fill"></i></span>
+  <span class="sync" id="sync">기기에 저장 중</span>
+  <button class="clearbtn" id="clearBtn" type="button">체크 모두 지우기</button>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<footer>
+  쪽 구성 — <b>1 안녕</b>(나라 첫인상) · <b>2 날씨</b> · <b>3 음식</b> · <b>4 옷</b> · <b>5 재미</b>(문화·전통) · <b>6 사람</b> · 7 영상(사진 없음)<br>
+  검색어는 영어로 적어 두었습니다. 위키미디어 공용과 Unsplash에서는 영어로 찾아야 결과가 잘 나옵니다.
+</footer>
+</div>
+
+<script>
+const PG = ["안녕","날씨","음식","옷","재미","사람"];
+
+const LIST = [
+["대한민국","서울","ICN",[
+ ["경복궁 근정전 — 기와지붕과 넓은 마당","Gyeongbokgung Geunjeongjeon"],
+ ["봄 벚꽃길, 또는 눈 덮인 한옥 (계절이 드러나게)","Korea cherry blossom spring"],
+ ["비빔밥 — 위에서 내려다본 한 그릇","bibimbap"],
+ ["한복 입은 아이들 전신","hanbok children"],
+ ["태권도 시범 또는 강강술래","taekwondo demonstration"],
+ ["광화문 세종대왕 동상","King Sejong statue Gwanghwamun"]]],
+["일본","도쿄","HND",[
+ ["후지산과 벚꽃","Mount Fuji cherry blossom"],
+ ["가을 단풍 또는 장마 — 계절이 드러나는 풍경","Japan autumn leaves"],
+ ["스시 모둠 접시","sushi platter"],
+ ["기모노 또는 유카타 입은 사람","kimono woman"],
+ ["마쓰리 축제 행렬 또는 스모 경기","Japanese matsuri festival"],
+ ["지브리 미술관 외관 (인물 대신 대표 장소)","Ghibli Museum Mitaka"]]],
+["대만","타이페이","TPE",[
+ ["타이베이 101 전경 — 야경이면 더 좋습니다","Taipei 101"],
+ ["야자수와 소나기 구름 — 아열대 날씨","Taiwan tropical rain palm"],
+ ["우육면 또는 버블티","Taiwanese beef noodle soup"],
+ ["원주민 전통 의상 — 붉은 자수","Taiwan indigenous costume"],
+ ["핑시 천등 축제 또는 야시장 골목","Pingxi sky lantern festival"],
+ ["지우펀 홍등 골목 (인물 대신 대표 장소)","Jiufen old street lantern"]]],
+["중국","베이징","PEK",[
+ ["만리장성 — 능선을 따라 이어지는 성벽","Great Wall of China"],
+ ["눈 덮인 자금성 — 겨울이 드러나게","Forbidden City snow"],
+ ["베이징 오리구이","Peking duck"],
+ ["치파오 입은 사람","qipao cheongsam"],
+ ["춘절 용춤과 붉은 등","Chinese New Year dragon dance"],
+ ["공자 석상","Confucius statue"]]],
+["필리핀","마닐라","MNL",[
+ ["보라카이 해변 또는 초콜릿 힐","Boracay beach Philippines"],
+ ["야자수와 열대 소나기","Philippines tropical storm"],
+ ["할로할로 — 색색의 빙수","halo-halo dessert"],
+ ["바롱 타갈로그 — 비치는 흰 셔츠","barong tagalog"],
+ ["티니클링 — 대나무 막대 춤","tinikling dance"],
+ ["호세 리살 동상 (리살 공원)","Jose Rizal monument"]]],
+["싱가포르","싱가포르","SIN",[
+ ["머라이언 상과 마리나베이샌즈","Merlion Marina Bay Sands"],
+ ["도심에 쏟아지는 스콜","Singapore rain city"],
+ ["하이난 치킨라이스 또는 칠리크랩","Hainanese chicken rice"],
+ ["여러 민족의 전통 의상이 함께 있는 사진","Singapore ethnic costumes"],
+ ["호커센터 또는 가든스 바이 더 베이 야경","Gardens by the Bay night"],
+ ["국회의사당 (리콴유 관련 장소)","Singapore Parliament House"]]],
+["인도","뉴델리","DEL",[
+ ["타지마할 — 물에 비친 모습","Taj Mahal"],
+ ["몬순 비가 쏟아지는 거리","India monsoon rain"],
+ ["카레와 난 또는 탈리 한 상","Indian curry naan thali"],
+ ["사리 입은 여성","Indian sari woman"],
+ ["홀리 축제 — 색가루 날리는 장면","Holi festival colors"],
+ ["간디 동상 또는 라지가트","Mahatma Gandhi statue"]]],
+["튀르키예","이스탄불","IST",[
+ ["아야 소피아 또는 카파도키아 열기구","Cappadocia hot air balloons"],
+ ["지중해 바닷가의 맑은 햇살","Turkey Mediterranean coast"],
+ ["케밥 또는 바클라바","doner kebab baklava"],
+ ["페즈 모자와 자수 조끼","Turkish traditional costume fez"],
+ ["세마 — 흰 치마를 입고 도는 춤","whirling dervishes"],
+ ["아타튀르크 동상","Ataturk statue"]]],
+["이집트","카이로","CAI",[
+ ["기자 피라미드와 스핑크스","Giza pyramids sphinx"],
+ ["사막 모래언덕","Sahara desert dunes"],
+ ["코샤리 — 한 그릇 음식","koshari egyptian food"],
+ ["갈라비야 입은 사람","galabeya egyptian dress"],
+ ["나일강 펠루카 돛배 또는 상형문자 벽","hieroglyphs wall Egypt"],
+ ["투탕카멘 황금 가면","Tutankhamun gold mask"]]],
+["케냐","나이로비","NBO",[
+ ["마사이마라 초원의 아카시아와 기린","Maasai Mara acacia giraffe"],
+ ["건기의 마른 초원","African savanna dry season"],
+ ["우갈리와 나물","ugali sukuma wiki"],
+ ["마사이족의 붉은 슈카와 구슬 목걸이","Maasai shuka beads"],
+ ["사파리 — 코끼리나 사자 무리","Kenya safari elephants"],
+ ["나무 심는 장면 (왕가리 마타이)","Wangari Maathai tree planting"]]],
+["오스트레일리아","시드니","SYD",[
+ ["시드니 오페라 하우스","Sydney Opera House"],
+ ["한여름 크리스마스 해변 또는 붉은 아웃백","Australia summer beach Christmas"],
+ ["미트파이 또는 바닷가 바비큐","Australian meat pie"],
+ ["챙 넓은 아웃백 모자","Australian akubra hat outback"],
+ ["캥거루·코알라 또는 애버리지니 점묘화","Aboriginal dot painting"],
+ ["울루루 바위","Uluru Ayers Rock"]]],
+["미국","하와이","HNL",[
+ ["와이키키 해변과 다이아몬드 헤드","Waikiki Diamond Head"],
+ ["무지개와 야자수","Hawaii rainbow palm"],
+ ["포케 덮밥","poke bowl Hawaii"],
+ ["알로하 셔츠와 꽃목걸이 레이","aloha shirt lei"],
+ ["훌라 춤","hula dance Hawaii"],
+ ["듀크 카하나모쿠 동상 (와이키키)","Duke Kahanamoku statue"]]],
+["브라질","상파울루","GRU",[
+ ["리우 예수상","Christ the Redeemer Rio"],
+ ["아마존 열대우림","Amazon rainforest"],
+ ["슈하스쿠 — 꼬챙이 고기구이","churrasco brazilian barbecue"],
+ ["카니발 깃털 의상","Rio carnival costume"],
+ ["삼바 퍼레이드 또는 카포에이라","samba parade capoeira"],
+ ["마라카낭 경기장 또는 거리에서 축구하는 아이들","Maracana stadium"]]],
+["아르헨티나","부에노스아이레스","EZE",[
+ ["이과수 폭포","Iguazu Falls"],
+ ["파타고니아 빙하 — 계절이 반대인 남쪽","Perito Moreno glacier"],
+ ["아사도 숯불구이 또는 마테차","asado argentina mate"],
+ ["가우초 복장 — 헐렁한 바지와 챙 모자","gaucho argentina"],
+ ["탱고 추는 장면 또는 라 보카 거리","La Boca Caminito tango"],
+ ["축구 벽화 또는 거리 축구","Buenos Aires football mural"]]],
+["멕시코","멕시코시티","MEX",[
+ ["치첸이트사 피라미드","Chichen Itza pyramid"],
+ ["선인장이 있는 마른 풍경","Mexico desert cactus"],
+ ["타코","tacos mexican street food"],
+ ["솜브레로와 판초","sombrero poncho mexican"],
+ ["죽은 자의 날 축제 또는 피냐타","Day of the Dead Mexico"],
+ ["라 카사 아술 — 프리다 칼로의 파란 집","Casa Azul Frida Kahlo"]]],
+["미국","뉴욕","JFK",[
+ ["자유의 여신상","Statue of Liberty"],
+ ["눈 내린 센트럴파크","Central Park snow"],
+ ["뉴욕식 피자 한 조각 또는 핫도그","New York pizza slice"],
+ ["청바지와 티셔츠 차림","denim jeans t-shirt casual"],
+ ["타임스스퀘어 또는 추수감사절 퍼레이드","Times Square New York"],
+ ["에디슨과 전구 (옛 사진)","Thomas Edison light bulb"]]],
+["캐나다","오타와","YOW",[
+ ["나이아가라 폭포 또는 로키산맥","Niagara Falls Canada"],
+ ["얼어붙은 리도 운하에서 스케이트","Rideau Canal skating"],
+ ["메이플 시럽 팬케이크 또는 푸틴","maple syrup pancake poutine"],
+ ["두꺼운 파카와 털모자","Canada winter parka"],
+ ["아이스하키 또는 토템 기둥","totem pole Canada"],
+ ["농구 골대 (네이스미스)","James Naismith basketball"]]],
+["포르투갈","리스본","LIS",[
+ ["벨렝탑","Belem Tower Lisbon"],
+ ["대서양 바닷가의 햇살","Portugal atlantic coast"],
+ ["에그타르트","pastel de nata"],
+ ["어촌의 줄무늬 치마와 숄","Portuguese traditional costume"],
+ ["노란 28번 트램 또는 아줄레주 파란 타일","Lisbon tram 28 azulejo"],
+ ["발견기념비 (바스쿠 다가마)","Padrao dos Descobrimentos"]]],
+["스페인","마드리드","MAD",[
+ ["사그라다 파밀리아","Sagrada Familia Barcelona"],
+ ["올리브 밭과 뜨거운 햇살","Spain olive grove summer"],
+ ["파에야","paella valenciana"],
+ ["플라멩코 드레스","flamenco dress"],
+ ["플라멩코 공연 또는 라 토마티나","flamenco dance La Tomatina"],
+ ["게르니카 또는 가우디 건축","Gaudi Park Guell"]]],
+["이탈리아","로마","FCO",[
+ ["콜로세움","Colosseum Rome"],
+ ["지중해 여름 해변","Amalfi coast Italy summer"],
+ ["피자 또는 젤라토","neapolitan pizza gelato"],
+ ["가죽 공방 또는 밀라노 패션","Italian leather workshop"],
+ ["베네치아 가면 축제","Venice carnival mask"],
+ ["비트루비우스 인간 또는 다빈치 동상","Vitruvian Man Leonardo"]]],
+["그리스","아테네","ATH",[
+ ["파르테논 신전","Parthenon Acropolis Athens"],
+ ["산토리니 파란 지붕과 쨍한 하늘","Santorini blue dome"],
+ ["수블라키 또는 그리스 샐러드","souvlaki greek salad"],
+ ["에브조네 근위병의 흰 주름치마","Evzone guard fustanella"],
+ ["그리스 원무 또는 고대 올림피아 경기장","ancient Olympia stadium"],
+ ["소크라테스 흉상","Socrates bust"]]],
+["프랑스","파리","CDG",[
+ ["에펠탑","Eiffel Tower Paris"],
+ ["가을 파리 거리 — 계절이 드러나게","Paris autumn street"],
+ ["크루아상과 바게트","croissant baguette"],
+ ["베레모와 줄무늬 셔츠","beret striped shirt french"],
+ ["바스티유 데이 불꽃놀이 또는 루브르","Bastille Day fireworks Louvre"],
+ ["『어린 왕자』 책 또는 생텍쥐페리","Le Petit Prince book"]]],
+["영국","런던","LHR",[
+ ["빅벤과 국회의사당","Big Ben Westminster"],
+ ["비 오는 런던 거리와 우산","London rain umbrella street"],
+ ["피시 앤 칩스 또는 애프터눈 티","fish and chips afternoon tea"],
+ ["근위병의 붉은 제복과 곰털 모자","Queen's Guard bearskin"],
+ ["근위병 교대식 또는 빨간 이층 버스","London double decker bus"],
+ ["셰익스피어 글로브 극장","Shakespeare Globe Theatre"]]],
+["스위스","베른","BRN",[
+ ["마테호른","Matterhorn Switzerland"],
+ ["눈 덮인 알프스 마을","Swiss Alps winter village"],
+ ["퐁뒤 또는 스위스 초콜릿","cheese fondue swiss chocolate"],
+ ["알프스 목동 옷 — 멜빵바지와 자수 조끼","Swiss traditional costume alpine"],
+ ["알프호른 연주 또는 소몰이 축제","alphorn Switzerland"],
+ ["페스탈로치 동상","Pestalozzi statue"]]],
+["독일","베를린","BER",[
+ ["노이슈반슈타인 성 또는 브란덴부르크 문","Neuschwanstein Castle"],
+ ["눈 내린 크리스마스 마켓","German Christmas market snow"],
+ ["소시지와 프레첼","bratwurst pretzel"],
+ ["레더호젠과 디른들","lederhosen dirndl"],
+ ["옥토버페스트","Oktoberfest Munich"],
+ ["베토벤 동상 (본)","Beethoven monument Bonn"]]],
+["덴마크","코펜하겐","CPH",[
+ ["뉘하운 — 색색 건물과 배","Nyhavn Copenhagen"],
+ ["흐린 하늘 아래 자전거 행렬","Copenhagen bicycles rain"],
+ ["스뫼레브뢰드 또는 데니시 페이스트리","smorrebrod danish pastry"],
+ ["단순하고 편한 북유럽 옷차림","scandinavian minimal clothing"],
+ ["레고 블록 또는 촛불 켠 아늑한 실내(휘게)","LEGO bricks hygge candles"],
+ ["안데르센 동상 또는 인어공주 상","Hans Christian Andersen statue"]]],
+["스웨덴","스톡홀름","ARN",[
+ ["감라스탄 구시가지","Gamla Stan Stockholm"],
+ ["오로라 또는 눈 덮인 숲","northern lights Sweden"],
+ ["미트볼 또는 계피빵","swedish meatballs kanelbulle"],
+ ["폴크드렉트 — 파란 조끼와 노란 앞치마","Swedish folk costume"],
+ ["미드솜마르 기둥 춤 또는 성 루시아 촛불 행렬","Midsummer maypole Sweden"],
+ ["노벨상 메달 또는 시상식","Nobel Prize medal ceremony"]]],
+["대한민국","부산","PUS",[
+ ["감천문화마을 또는 해운대 해수욕장","Gamcheon Culture Village Busan"],
+ ["여름 바닷가와 장마 구름","Busan Haeundae beach summer"],
+ ["돼지국밥 또는 씨앗호떡","dwaeji gukbap ssiat hotteok"],
+ ["한복 — 시장이나 바닷가를 배경으로","hanbok Korea market"],
+ ["자갈치 시장 새벽 경매 또는 부산국제영화제","Jagalchi fish market Busan"],
+ ["용두산공원 이순신 장군 동상","Yi Sun-sin statue Busan"]]]
+];
+
+const TOTAL = LIST.length * 6;
+let state = {};
+let store = null;
+
+function loadLocal(){ try{ return JSON.parse(localStorage.getItem("bm-photos-v1")||"{}"); }catch(e){ return {}; } }
+function saveLocal(){ try{ localStorage.setItem("bm-photos-v1", JSON.stringify(state)); }catch(e){} }
+
+function render(){
+  const grid = document.getElementById("grid");
+  grid.innerHTML = LIST.map(c=>{
+    const [nation, city, code, rows] = c;
+    const doneN = rows.filter((_,i)=>state[code+"-"+(i+1)]).length;
+    return '<section class="country">'+
+      '<div class="chead"><span class="nm">'+nation+
+        (city!==nation?'<small>'+city+'</small>':'')+'</span>'+
+        '<span class="pg">'+doneN+'/6</span>'+
+        '<span class="cd">'+code+'</span></div>'+
+      rows.map((r,i)=>{
+        const id = code+"-"+(i+1);
+        return '<button type="button" class="row'+(state[id]?" done":"")+'" data-id="'+id+'">'+
+          '<span class="tick">✓</span>'+
+          '<span class="pgno">'+(i+1)+'<span class="pgtag">'+PG[i]+'</span></span>'+
+          '<span class="txt"><span class="subj">'+r[0]+'</span>'+
+            '<span class="kw">🔍 '+r[1]+'</span></span>'+
+          '<span class="fn">'+id+'.jpg</span></button>';
+      }).join("")+
+    '</section>';
+  }).join("");
+
+  grid.querySelectorAll(".row").forEach(b=>b.onclick=()=>toggle(b.dataset.id));
+
+  const n = Object.keys(state).filter(k=>state[k]).length;
+  document.getElementById("count").innerHTML = n+' <span>/ '+TOTAL+'</span>';
+  document.getElementById("fill").style.width = (n/TOTAL*100)+"%";
+}
+
+function toggle(id){
+  if(state[id]) delete state[id]; else state[id] = true;
+  saveLocal(); render(); push();
+}
+
+function push(){
+  if(!store) return;
+  store.set({ids: state}).catch(()=>{
+    document.getElementById("sync").textContent = "기기에 저장 중";
+  });
+}
+
+document.getElementById("clearBtn").onclick = ()=>{
+  state = {}; saveLocal(); render(); push();
+};
+
+state = loadLocal();
+render();
+
+if(window.claude && typeof claude.use === "function"){
+  claude.use("db").then(db=>{
+    if(!db) return;
+    const ref = db.doc("photos/checked");
+    ref.onSnapshot(snap=>{
+      const d = snap.exists ? snap.data() : null;
+      if(d && d.ids && typeof d.ids === "object"){
+        state = Object.assign({}, d.ids);
+        saveLocal(); render();
+      }
+      document.getElementById("sync").textContent = "함께 저장됨 · 어느 기기에서나";
+    }, ()=>{
+      document.getElementById("sync").textContent = "기기에 저장 중";
+    });
+    store = ref;
+  }).catch(()=>{});
+}
+</script>
