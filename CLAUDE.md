@@ -336,7 +336,22 @@ YOW P1P2P3P6
 
 # 깃허브 (2026-12-02부터)
 
-이 폴더는 **git 저장소**다. `git init` 을 2026-12-02에 했다.
+이 폴더는 **git 저장소**다. `git init` 을 2026-12-02에 했고,
+**2026-12-03에 깃허브로 처음 푸시했다.**
+
+- 저장소: **https://github.com/sonjm20/kids-world-tour** (**비공개**)
+- 원격 이름 `origin`, 브랜치 `main`
+
+새 PC에서 받을 때:
+
+```powershell
+git clone https://github.com/sonjm20/kids-world-tour.git
+```
+
+**단, OneDrive 폴더 안에 clone 하지 말 것.** 같은 폴더가 OneDrive로도
+동기화되면 `.git` 이 양쪽에서 바뀌어 깨진다. 지금 이 폴더는 OneDrive 안에 있으니
+**다른 PC에서는 OneDrive 동기화본을 그대로 쓰고, clone 은 받지 않는다.**
+깃허브는 백업·클라우드 세션용이다.
 
 ## 올라가는 것 / 안 올라가는 것
 
