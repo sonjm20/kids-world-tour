@@ -4,6 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>부루마블 세계여행</title>
+<meta name="description" content="주사위를 굴려 28개 여행지를 탐험하는 초등 수업용 세계여행 게임. 지도에서 위치를 찾고 사진으로 나라의 문화를 알아보세요.">
+<meta name="theme-color" content="#102d40">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://sonjm20.github.io/kids-world-tour/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="부루마블 세계여행 · 교실에서 떠나는 세계여행">
+<meta property="og:description" content="로그인 없이 시작하는 초등 수업용 게임. 28개 여행지의 위치와 문화를 함께 알아봐요.">
+<meta property="og:url" content="https://sonjm20.github.io/kids-world-tour/">
+<meta property="og:image" content="https://sonjm20.github.io/kids-world-tour/share-preview.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="나라별 여행지와 세계지도가 있는 부루마블 세계여행 게임판">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gaegu:wght@400;700&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
@@ -1707,7 +1722,7 @@ function openSetup(){
     '<button class="btn" id="startBtn">여행 시작</button>'+
     '<p class="tiny">시작하지 않고 나라만 눌러 봐도 됩니다. '+
     '<b>◀ ▶</b> 나 <b>키보드 화살표</b>로 그림책 쪽을 넘겨요.</p>'+
-    '<div class="btnrow"><button class="btn ghost" id="browseBtn">먼저 둘러볼게요</button></div></div>';
+    '<div class="btnrow"><button class="btn ghost" id="browseBtn">먼저 둘러볼게요</button><a class="btn ghost" href="guide.html" target="_blank" rel="noopener noreferrer" style="text-decoration:none">사용 안내</a></div></div>';
   const box=$("setupBox");
   box.querySelectorAll("[data-pc]").forEach(b=>b.onclick=()=>{S.playerCount=+b.dataset.pc;openSetup();});
   box.querySelectorAll("[data-goal]").forEach(b=>b.onclick=()=>{S.goal=+b.dataset.goal;openSetup();});

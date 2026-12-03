@@ -21,3 +21,6 @@ desktop.ini
 .DS_Store
 *.tmp
 ~$*
+
+# Generated GitHub Pages publication
+/dist/

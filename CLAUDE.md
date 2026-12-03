@@ -1,3 +1,17 @@
+# 공개 배포 인계 — GitHub Pages
+
+사용자가 사람들에게 공유할 수 있도록 발행을 요청했습니다. 현재 공개 게임 주소는 `https://sonjm20.github.io/kids-world-tour/`이며, 사용 안내는 `/guide.html`, 사진 목록은 `/photos.html`입니다. 이 절을 아래 과거 작업 기록보다 우선 적용하세요.
+
+- 배포: `.github/workflows/deploy-pages.yml`이 main 푸시 때 실행됩니다. GitHub Pages의 게시 소스는 GitHub Actions입니다.
+- 원본: `부루마블 세계여행.html`과 사진 JPG. `python tools/build_site.py`가 원본 게임을 dist/index.html로 복사하고 필요한 파일만 배포합니다.
+- dist는 자동 생성·Git 제외 폴더입니다. 개인 파일·tools/work·옛 XLSX·개발 문서는 공개 사이트에 넣지 않습니다.
+- build_site.py는 168개 사진의 존재, 원본 코드와 출처 JSON의 일치, SHA-256을 검사합니다. 사진을 교체하면 PHOTO_META와 사진 정보.json도 함께 맞추고 출처표·목록을 갱신하세요.
+- 게임 시작 화면에 사용 안내 링크, 공유 미리보기 정보와 파비콘을 추가했습니다. 안내 파일 guide.html과 공유 이미지 share-preview.png도 배포 대상입니다.
+- 사이트 수정은 OneDrive 폴더에서 진행하고 main으로 푸시합니다. Actions가 성공하면 공개 게임도 갱신되므로 GitHub Pages 공유를 위해 Claude 아티팩트를 재게시할 필요는 없습니다.
+- 기존 Claude 아티팩트를 병행 운영하려는 경우에만 별도로 갱신합니다. 웹 게시본의 기본 공유 주소를 임의로 바꾸지 마세요.
+
+---
+
 # 최신 수정 상태 — GPT/Codex 로컬 수정본
 
 사용자가 OneDrive 폴더의 코드·사진 수정을 요청한 뒤, GitHub 반영도 요청했습니다. **GitHub 커밋·푸시까지 작업 범위에 포함되며, 기존 Claude 아티팩트 재게시는 별도입니다.** 아래 「이전 작업 기록」보다 이 절과 현재 README를 우선 적용하세요.
