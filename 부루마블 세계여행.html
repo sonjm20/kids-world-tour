@@ -1987,7 +1987,8 @@ function showPage(n,dir){
 function openCountry(key,isLanding){
   if(!C[key])return;clearTimeout(FLOW.cardTimer);clearTimeout(FLOW.focusTimer);
   const d=C[key],p=S.started?S.players[S.turn]:null,newStamp=!!(isLanding&&p&&!p.stamps.has(key));activeCardKey=key;S.selectedKey=key;
-  $('cardFront').innerHTML='<div class="airline">부루마블 세계여행</div><div class="bigflag">'+flagOf(key,150)+'</div><div class="route">'+d.city+'</div><div class="sub">'+d.nation+'</div><div class="hint">그림책을 펼쳐요</div>';
+  /* 앞면은 나라 이름이 주인공이다. 도시는 작은 줄로 거든다 (.route=큰 글씨, .sub=작은 글씨) */
+  $('cardFront').innerHTML='<div class="airline">부루마블 세계여행</div><div class="bigflag">'+flagOf(key,150)+'</div><div class="route">'+d.nation+'</div><div class="sub">방문 도시 '+d.city+'</div><div class="hint">그림책을 펼쳐요</div>';
   $('cardHead').innerHTML='<span class="fl">'+flagOf(key,48)+'</span><span class="names"><span class="cn">'+d.nation+'</span><span class="card-location-label">'+CONTINENT[key]+' · 방문 도시 '+d.city+'</span></span><div class="card-locator">'+locatorSVG(key)+'</div><button class="close" id="closeCard" aria-label="그림책 닫기">✕</button>';
   PAGES=buildPages(d,key,newStamp);showPage(0);card3d.classList.remove('flipped');cardScrim.classList.add('open');document.body.style.overflow='hidden';
   FLOW.cardTimer=setTimeout(()=>card3d.classList.add('flipped'),reducedMotion()?0:250);
