@@ -491,3 +491,59 @@ git fsck
 ```powershell
 git config user.name "본인이름"; git config user.email "깃허브에_등록한_메일"
 ```
+
+# 고친 버그 — 판이 먹통이 되던 문제 (2026-12-04)
+
+## 증상
+
+나라를 한 번 누르면 **그 뒤로 판 전체가 안 눌렸다.** 다른 나라를 눌러도, 지도 핀을
+눌러도 아무 반응이 없었다. 「나라 알아보기」를 눌러 그림책을 열어야만 풀렸다.
+
+## 원인
+
+`onCellClick()` 맨 앞 가드에 `S.pendingArrival` 이 들어 있었다.
+
+```js
+if(S.rolling||S.moving||S.pendingArrival||...)return;   // ← 이것
+```
+
+`S.pendingArrival` 은 **주사위로 도착했을 때만 서는 게 아니다.** 그냥 둘러보려고
+나라를 누를 때도 `showArrival(key,false,...)` 가 `pendingArrival={key,isLanding:false}`
+를 세운다. 그래서 **둘러보기 한 번 = 판 전체 잠김**이 됐다.
+
+`isLanding` 으로 둘을 구분하지 않은 것이 핵심이다.
+
+## 고친 방법
+
+가드에서 `S.pendingArrival` 을 빼고, 아래 세 갈래로 나눴다.
+
+| 지금 상태 | 다른 나라를 누르면 |
+|---|---|
+| 둘러보는 중 (`isLanding:false`) | **그 나라로 바로 옮겨 간다** |
+| 주사위로 도착 (`isLanding:true`) | 안 옮긴다. 대신 상황판에 까닭을 띄운다 — 차례를 먼저 마무리해야 하므로 |
+| 어느 쪽이든, **같은 나라**를 다시 누르면 | 그 나라 그림책을 연다 |
+
+`S.rolling` · `S.moving` 은 그대로 막는다. 비행 애니메이션 중에 누르면 어차피 꼬인다.
+
+## 확인한 것 (브라우저에서 실제로)
+
+빌드한 `dist/` 를 `python -m http.server` 로 띄우고 앱 안 브라우저로 눌러 봤다.
+
+1. 둘러보기 → 아르헨티나 → 영국 → 싱가포르 : **매번 지도가 바뀐다**
+2. 싱가포르를 한 번 더 : **그림책이 열린다**
+3. 게임 시작 → 주사위 → 일본 도착 → 프랑스 클릭 :
+   지도는 일본 그대로, 상황판에 "먼저 오른쪽 아래 단추를 눌러 일본 차례를 마무리해요"
+
+> **로컬 `.html` 은 앱 안 브라우저에서 스크립트가 안 돈다**(정적 스냅샷). 하지만
+> `dist/` 를 **로컬 서버로 띄우면 진짜로 돌아간다.** 앞으로 동작을 확인할 때는 이 방법을 쓸 것.
+>
+> ```powershell
+> python tools/build_site.py; python -m http.server 8777 --directory dist
+> ```
+
+## 앞으로 조심할 것
+
+`pendingArrival` 을 보는 코드는 **반드시 `isLanding` 도 같이 볼 것.**
+지금 `pendingArrival` 을 읽는 곳은 `updateFab()` · `updateBadge()` · `inputLocked()` ·
+`openArrival()` · `step()` 이다. `inputLocked()` 는 주사위를 막는 용도라 지금은 맞지만,
+다른 데서 쓰게 되면 같은 함정에 빠진다.
