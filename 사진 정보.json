@@ -4199,6 +4199,748 @@
       "kind": "해외 공연 예시",
       "changes": "기존 파일 유지.",
       "sha256": "0301753c5cd93b694e25d8c374f807c97f09c15ebaa1b91d077110c17b7b057e"
+    },
+    "ICN-7": {
+      "slot": "ICN-7",
+      "key": "seoul",
+      "filename": "ICN-7_Bukchon-hanok.jpg",
+      "title": "File:Traditional hanok houses at golden hour in Bukchon Hanok Village in Seoul.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_hanok_houses_at_golden_hour_in_Bukchon_Hanok_Village_in_Seoul.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_hanok_houses_at_golden_hour_in_Bukchon_Hanok_Village_in_Seoul.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        6263,
+        3553
+      ],
+      "dimensions": [
+        1280,
+        726
+      ],
+      "sha256": "dcb76f8406fe3729a7eb92b315e18b6691ffd651c025c04264f3485b3982f341",
+      "caption": "서울 북촌의 기와지붕 한옥",
+      "location": "대한민국 서울",
+      "kind": "전통 한옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Traditional hanok houses, showing Korean architecture under a blue sky at golden hour in the morning, in Bukchon Hanok Village , Seoul , South Korea ."
+    },
+    "PUS-7": {
+      "slot": "PUS-7",
+      "key": "busan",
+      "filename": "PUS-7_Jeju-Seongeup-thatched-house.jpg",
+      "title": "File:Go Chang-hwan's Historic House in Seongeup Village, Jeju.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Go_Chang-hwan%27s_Historic_House_in_Seongeup_Village,_Jeju.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Go_Chang-hwan%27s_Historic_House_in_Seongeup_Village,_Jeju.jpg",
+      "author": "Trainholic",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        4465,
+        2977
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "b154f3ff52758d0b6373229023ad43de2d5c19b8cc2d5a52dfd96b0330fec74b",
+      "caption": "제주 성읍마을의 돌담과 초가",
+      "location": "대한민국 제주도",
+      "kind": "제주 전통 초가",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "제주 성읍마을 고창환 고택의 내부를 대문간에서 바라본 모습."
+    },
+    "HND-7": {
+      "slot": "HND-7",
+      "key": "tokyo",
+      "filename": "HND-7_Shirakawago-gassho-house.jpg",
+      "title": "File:Shirakawa Gassho-zukuri 24.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shirakawa_Gassho-zukuri_24.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirakawa_Gassho-zukuri_24.jpg",
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        4583,
+        3224
+      ],
+      "dimensions": [
+        1280,
+        900
+      ],
+      "sha256": "92565892883f21a2a4ead8a2f55077b80e0d06b626578582c40c2156204a8b62",
+      "caption": "시라카와고의 가파른 초가지붕 집",
+      "location": "일본 기후현 시라카와고",
+      "kind": "지역 전통 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Gassho-zukuri styled Houses, Shirakawa, Prefecture of Gifu, Region of Chubu, Japan"
+    },
+    "TPE-7": {
+      "slot": "TPE-7",
+      "key": "taipei",
+      "filename": "TPE-7_Yunlin-sanheyuan.jpg",
+      "title": "File:Sanheyuan in Yunlin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sanheyuan_in_Yunlin.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanheyuan_in_Yunlin.jpg",
+      "author": "Lordcolus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDimensions": [
+        2560,
+        1707
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "af30989ce412a3a449bb38b642d43a26f1b1261cdea84c027ddabc232312d859",
+      "caption": "대만 윈린현의 마당을 둘러싼 삼합원",
+      "location": "대만 윈린현",
+      "kind": "전통 중정 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "​在雲林的三合院。"
+    },
+    "PEK-7": {
+      "slot": "PEK-7",
+      "key": "beijing",
+      "filename": "PEK-7_Beijing-siheyuan.jpg",
+      "title": "File:Siheyuan fukan.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Siheyuan_fukan.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siheyuan_fukan.JPG",
+      "author": "The original uploader was 用心阁 at Chinese Wikipedia .",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceDimensions": [
+        976,
+        651
+      ],
+      "dimensions": [
+        976,
+        651
+      ],
+      "sha256": "f8e3d18e06d511f4e3d9274bbbf29af08a96d9ff1317953989eebeb456a88ea4",
+      "caption": "위에서 바라본 베이징의 사합원 주택",
+      "location": "중국 베이징",
+      "kind": "전통 중정 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Siheyuans in Beijing."
+    },
+    "MNL-7": {
+      "slot": "MNL-7",
+      "key": "manila",
+      "filename": "MNL-7_Bahay-kubo-Rizal-Shrine.jpg",
+      "title": "File:Bahay Kubo at Rizal Shrine, Calamba, Laguna, March 2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahay_Kubo_at_Rizal_Shrine,_Calamba,_Laguna,_March_2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahay_Kubo_at_Rizal_Shrine,_Calamba,_Laguna,_March_2023.jpg",
+      "author": "Ralff Nestor Nacor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        3903,
+        3046
+      ],
+      "dimensions": [
+        1280,
+        999
+      ],
+      "sha256": "0ce62048811cf27f113b56992f1faffb09c6c93be00893ae4075f1566834fcac",
+      "caption": "칼람바 리살기념관 안의 바하이 쿠보",
+      "location": "필리핀 라구나주 칼람바",
+      "kind": "전통 가옥의 형태를 보여주는 사례",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Bahay Kubo at Rizal Shrine, Calamba, Laguna, March 2023"
+    },
+    "SIN-7": {
+      "slot": "SIN-7",
+      "key": "singapore",
+      "filename": "SIN-7_Kampong-Lorong-Buangkok-house.jpg",
+      "title": "File:Kampong Lorong Buangkok, 2026 10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kampong_Lorong_Buangkok,_2026_10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kampong_Lorong_Buangkok,_2026_10.jpg",
+      "author": "Actuall7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceDimensions": [
+        6000,
+        4000
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "bfc9e96e3b558844d4d375b770058426c015b708dfd82189bef6a2152d52ae62",
+      "caption": "캄퐁 로롱 부앙콕의 마을집",
+      "location": "싱가포르 캄퐁 로롱 부앙콕",
+      "kind": "캄퐁 마을 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "A village house of Kampong Lorong Buangkok"
+    },
+    "DEL-7": {
+      "slot": "DEL-7",
+      "key": "delhi",
+      "filename": "DEL-7_Jaisalmer-Patwon-haveli.jpg",
+      "title": "File:'Patwon ki ek Haveli' - Exterior view..jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%27Patwon_ki_ek_Haveli%27_-_Exterior_view..jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Patwon_ki_ek_Haveli%27_-_Exterior_view..jpg",
+      "author": "In SaneR 15",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        2268,
+        4032
+      ],
+      "dimensions": [
+        787,
+        1400
+      ],
+      "sha256": "dd70c2a4e98a5b5980574c13d693d875b5070141d79ed8fcea6838a51b070042",
+      "caption": "자이살메르의 옛 상인 주택 파트원 하벨리",
+      "location": "인도 라자스탄주 자이살메르",
+      "kind": "역사적 상인 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "One of the Havelis, with a narrow stairway and arched open windows besides, leading to the entrance. The projected stone balconies and the intricately carved windows add beauty to the whole building."
+    },
+    "IST-7": {
+      "slot": "IST-7",
+      "key": "istanbul",
+      "filename": "IST-7_Safranbolu-traditional-house.jpg",
+      "title": "File:Safranbolu traditional house 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_house_1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_house_1.jpg",
+      "author": "Uğur Başak",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceDimensions": [
+        2304,
+        1536
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "1817489ce02114ef926daa5632aad3df2e7a090a02d01684cd9336538430e88f",
+      "caption": "사프란볼루의 나무 뼈대가 보이는 옛집",
+      "location": "튀르키예 카라뷔크주 사프란볼루",
+      "kind": "지역 전통 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Traditional houses of Safranbolu , Karabük, Turkey"
+    },
+    "CAI-7": {
+      "slot": "CAI-7",
+      "key": "cairo",
+      "filename": "CAI-7_Cairo-Bayt-al-Suhaymi.jpg",
+      "title": "File:Courtyard of Bayt Al-Suhaymi in Cairo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Bayt_Al-Suhaymi_in_Cairo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Bayt_Al-Suhaymi_in_Cairo.jpg",
+      "author": "Saeed Mohammed zaman",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceDimensions": [
+        3000,
+        4000
+      ],
+      "dimensions": [
+        1050,
+        1400
+      ],
+      "sha256": "37b588f972c4fcc79e861c14d500526fa5349b4b244feecb61e72887dd1bfee0",
+      "caption": "카이로의 옛 주택 수하이미집 안마당",
+      "location": "이집트 카이로",
+      "kind": "보존된 역사적 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "الفناء الداخلي لبيت السحيمي في القاهر التاريخية"
+    },
+    "NBO-7": {
+      "slot": "NBO-7",
+      "key": "nairobi",
+      "filename": "NBO-7_Maasai-house-Bomas-Kenya.jpg",
+      "title": "File:Masai village 02.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Masai_village_02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masai_village_02.jpg",
+      "author": "Alexander Leisser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        3008,
+        2000
+      ],
+      "dimensions": [
+        1280,
+        851
+      ],
+      "sha256": "9126875b041b79811cc728c1ac956638f765125083b9f198395cfb6864df97fb",
+      "caption": "보마스 문화센터에 재현한 마사이 공동체의 집",
+      "location": "케냐 나이로비 보마스 문화센터",
+      "kind": "전통 주거 재현 전시",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Husband`s hut in Masai village at Bomas of Kenya near Nairobi"
+    },
+    "SYD-7": {
+      "slot": "SYD-7",
+      "key": "sydney",
+      "filename": "SYD-7_Sydney-terrace-houses.jpg",
+      "title": "File:Kent Street, Millers Point, Sydney, NSW Terrace Houses (7889943446).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kent_Street,_Millers_Point,_Sydney,_NSW_Terrace_Houses_(7889943446).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kent_Street,_Millers_Point,_Sydney,_NSW_Terrace_Houses_(7889943446).jpg",
+      "author": "sv1ambo",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDimensions": [
+        3648,
+        2736
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "b3d7cdb3f6c56404d2386701f8cd2c6ddcba17eac53f84ef995c732fd323ec66",
+      "caption": "시드니 밀러스포인트에 이어진 오래된 주택",
+      "location": "오스트레일리아 시드니 밀러스포인트",
+      "kind": "역사적 도시 주거",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Terrace Houses - Miller's Point, Sydney, New South Wales. Row of sandstone terrace houses, on the western side of Kent Street."
+    },
+    "HNL-7": {
+      "slot": "HNL-7",
+      "key": "hawaii",
+      "filename": "HNL-7_Hale-pili-Bishop-Museum.jpg",
+      "title": "File:BPBishopMuseum-halepili.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:BPBishopMuseum-halepili.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BPBishopMuseum-halepili.JPG",
+      "author": "Joel Bradshaw",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:BPBishopMuseum-halepili.JPG",
+      "sourceDimensions": [
+        2272,
+        1704
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "dd1cae06d4d117632d623f17363fecae1f490459a4817c41f93a2d13a772826e",
+      "caption": "비숍박물관에 전시된 하와이 전통집 할레 필리",
+      "location": "미국 하와이주 호놀룰루 비숍박물관",
+      "kind": "전통 주거 박물관 전시",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Hale pili (grass house), Bernice P. Bishop Museum, Honolulu, Hawaii"
+    },
+    "GRU-7": {
+      "slot": "GRU-7",
+      "key": "saopaulo",
+      "filename": "GRU-7_Paraty-historic-houses.jpg",
+      "title": "File:Centro Hist. de Paraty - 9 (5544817169).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Centro_Hist._de_Paraty_-_9_(5544817169).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centro_Hist._de_Paraty_-_9_(5544817169).jpg",
+      "author": "Leandro Neumann Ciuffo",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDimensions": [
+        2702,
+        1802
+      ],
+      "dimensions": [
+        1280,
+        854
+      ],
+      "sha256": "cdb4b33d1c315e44ddb6faddc9ab075a238714018446a69e6a4c6165ae4fa2b4",
+      "caption": "파라티 역사지구의 흰 벽과 색색 문틀이 있는 옛집",
+      "location": "브라질 리우데자네이루주 파라티",
+      "kind": "역사적 도시 주거",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "description": "Paraty (RJ), Brazil"
+    },
+    "EZE-7": {
+      "slot": "EZE-7",
+      "key": "buenos",
+      "filename": "EZE-7_Buenos-Aires-casa-chorizo.jpg",
+      "title": "File:Casa Chorizo Corto.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Casa_Chorizo_Corto.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_Chorizo_Corto.jpg",
+      "author": "Mwid35",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        2937,
+        1868
+      ],
+      "dimensions": [
+        1280,
+        814
+      ],
+      "sha256": "91867f18d24a921ee24e4ed3af1d16dff41c1beb3e8bd88edee307ad1e08a72b",
+      "caption": "부에노스아이레스의 전통 주택 카사 초리소 정면",
+      "location": "아르헨티나 부에노스아이레스 알마그로",
+      "kind": "전통 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Casa Chorizo with short side on street. Treinta y Tres Orientales 230, Buenos Aires, Argentina."
+    },
+    "MEX-7": {
+      "slot": "MEX-7",
+      "key": "mexico",
+      "filename": "MEX-7_Tlacotalpan-traditional-houses.jpg",
+      "title": "File:HousesTlacotalpan02.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:HousesTlacotalpan02.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HousesTlacotalpan02.JPG",
+      "author": "AlejandroLinaresGarcia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceDimensions": [
+        6016,
+        4000
+      ],
+      "dimensions": [
+        1280,
+        851
+      ],
+      "sha256": "f21cc96c19c02d097a0cb1a11ec0fbecf4916a6a2ec01fc87e989d7d35a37745",
+      "caption": "틀라코탈판의 기둥 있는 색색 주택",
+      "location": "멕시코 베라크루스주 틀라코탈판",
+      "kind": "역사 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Houses along Venustiano Carranza Street in Tlacotalpan, Veracruz, Mexico"
+    },
+    "JFK-7": {
+      "slot": "JFK-7",
+      "key": "newyork",
+      "filename": "JFK-7_Brooklyn-brownstone-rowhouses.jpg",
+      "title": "File:206 - 224 Kane Street Brooklyn.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:206_-_224_Kane_Street_Brooklyn.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:206_-_224_Kane_Street_Brooklyn.jpg",
+      "author": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        3166,
+        1880
+      ],
+      "dimensions": [
+        1280,
+        760
+      ],
+      "sha256": "48cd664ae813379e2470092d404274370abd66b9672e25282f5aff9208647576",
+      "caption": "뉴욕 브루클린 케인 거리의 옛 브라운스톤 연립주택",
+      "location": "미국 뉴욕 브루클린 코블힐",
+      "kind": "역사 주택",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "The rowhouses at 206 (right) - 224 (left) Kane Street between Clinton Street and Tompkins Place in the Cobble Hill neighborhood of Brooklyn, New York City are part of a group that also includes 301-311 Clinton Street and 10-12 Tompkins Place. They were built from 1849-1854 in the Italianate style. The houses are located in the Cobble Hill Historic District. (Source: AIA Guide to NYC (5th ed.))"
+    },
+    "YOW-7": {
+      "slot": "YOW-7",
+      "key": "ottawa",
+      "filename": "YOW-7_Scadding-Cabin-log-house.jpg",
+      "title": "File:Scadding Cabin 01.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Scadding_Cabin_01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scadding_Cabin_01.JPG",
+      "author": "Halava",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceDimensions": [
+        3456,
+        2304
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "76e131fa6bba50bd9b6f5eeb9b9ca17681d2c031e0917526a3f7e88b0d8ab36e",
+      "caption": "토론토에 옮겨 보존한 스캐딩 캐빈 통나무집",
+      "location": "캐나다 온타리오주 토론토",
+      "kind": "보존 전시 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "The Scadding Cabin in Exhibition Place, Toronto. This log cabin was built in 1794, making it Toronto's oldest known surviving house. The sign in front of the cabin says: This log cabin, Toronto’s oldest known surviving house, was constructed for John Scadding in 1794 during the first years of British settlement. Scadding was a government clerk and close friend of Lieutenant-Governor John Graves Simcoe. The cabin stood on the east side of the Don River on a 253-acre land grant that stretched north from Lake Ontario to present-day Danforth Avenue. Scadding lived there until he went back to England with the Simcoes in 1796. When Scadding returned to York 1818, he sold the cabin and its property to farmer William Smith, who used the cabin as an outbuilding. In 1879, the Smith family offered the cabin to the 10-year-old York Pioneers Association; Scadding’s son Henry, a prominent Toronto historian, was a founding member. In the summer of 1879, in an early act of Toronto heritage preservation, the York Pioneers dismantled the cabin and reassembled it at this location for the inaugural Toronto Industrial Exhibition, now the Canadian National Exhibition."
+    },
+    "LIS-7": {
+      "slot": "LIS-7",
+      "key": "lisbon",
+      "filename": "LIS-7_Lisbon-azulejo-house.jpg",
+      "title": "File:House in Lisbon with Azulejos (tiles) (20334304739).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:House_in_Lisbon_with_Azulejos_(tiles)_(20334304739).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_in_Lisbon_with_Azulejos_(tiles)_(20334304739).jpg",
+      "author": "Singa Hitam",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceDimensions": [
+        5184,
+        3456
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "c2cdf37216409bd4842ee446e5a30bac791a89e4e7d1a2232fe1cdc22a8e71c1",
+      "caption": "리스본의 아줄레주 타일로 꾸민 집",
+      "location": "포르투갈 리스본",
+      "kind": "전통 주거 양식",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "House in Lisbon with Azulejos (tiles)"
+    },
+    "MAD-7": {
+      "slot": "MAD-7",
+      "key": "madrid",
+      "filename": "MAD-7_Benamahoma-white-houses.jpg",
+      "title": "File:.Spain, Andalusia, Benamahoma (02), Calle Real.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:.Spain,_Andalusia,_Benamahoma_(02),_Calle_Real.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:.Spain,_Andalusia,_Benamahoma_(02),_Calle_Real.jpg",
+      "author": "Vincent van Zeijst",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        5712,
+        4284
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "a843b07a8921b6300145565cdcbef07c2efa7e676d96b758a9bd1bc03ecdc529",
+      "caption": "안달루시아 베나마오마의 흰 벽 집들",
+      "location": "스페인 안달루시아 카디스주 베나마오마",
+      "kind": "전통 주거 양식",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "The Calle Real (Royal Street) in Benamahoma, a village in the municipality Grazalema, Cádiz province, Andalusia, southern Spain. It is one of the so-called \"White towns of Andalusia\"."
+    },
+    "FCO-7": {
+      "slot": "FCO-7",
+      "key": "rome",
+      "filename": "FCO-7_Alberobello-trulli-houses.jpg",
+      "title": "File:Street with trulli Alberobello.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_with_trulli_Alberobello.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_with_trulli_Alberobello.jpg",
+      "author": "MPhernambucq",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        4032,
+        3024
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "9506187b8f2e534c607e576ad6400e7c470fe4f2d186417dcec6d2b45b397051",
+      "caption": "알베로벨로의 원뿔 지붕 돌집 트룰리",
+      "location": "이탈리아 풀리아주 알베로벨로",
+      "kind": "전통 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "A street with trulli houses in Alberobello"
+    },
+    "ATH-7": {
+      "slot": "ATH-7",
+      "key": "athens",
+      "filename": "ATH-7_Mykonos-Cycladic-house.jpg",
+      "title": "File:Old cycladic house in Lakka area in Mykonos Town.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_cycladic_house_in_Lakka_area_in_Mykonos_Town.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_cycladic_house_in_Lakka_area_in_Mykonos_Town.jpg",
+      "author": "Andreas Kakaris",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        3279,
+        4918
+      ],
+      "dimensions": [
+        933,
+        1400
+      ],
+      "sha256": "01e704fcd3c236da6f9b781749064480b415f0209cac22e0cef9c8f5627891d2",
+      "caption": "미코노스 라카 지역의 옛 키클라데스식 집",
+      "location": "그리스 미코노스섬 라카",
+      "kind": "전통 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "«Χώρα Μυκόνου» This is a photo of a monument in Greece identified by the ID GR-L82-0044 ( wikidata )"
+    },
+    "CDG-7": {
+      "slot": "CDG-7",
+      "key": "paris",
+      "filename": "CDG-7_Eguisheim-Alsatian-houses.jpg",
+      "title": "File:Rue du Rempart-Sud Eguisheim 2021 (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rue_du_Rempart-Sud_Eguisheim_2021_(1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rue_du_Rempart-Sud_Eguisheim_2021_(1).jpg",
+      "author": "Benreis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        4032,
+        3024
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "d09a3022f995a5ac12202b9b0268e29edcbbe67028e5f9ffbb8b2a4beb0912f0",
+      "caption": "알자스 에기샤임의 전통 목골조 집들",
+      "location": "프랑스 알자스 에기샤임",
+      "kind": "전통 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Rue du Rempart-Sud in Eguisheim with its beautiful half-timbered houses."
+    },
+    "LHR-7": {
+      "slot": "LHR-7",
+      "key": "london",
+      "filename": "LHR-7_London-terraced-brick-houses.jpg",
+      "title": "File:Terraced houses on Penwith Road - geograph.org.uk - 2551716.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Penwith_Road_-_geograph.org.uk_-_2551716.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Penwith_Road_-_geograph.org.uk_-_2551716.jpg",
+      "author": "Bill Boaden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceDimensions": [
+        3872,
+        2592
+      ],
+      "dimensions": [
+        1280,
+        857
+      ],
+      "sha256": "31d8b6d0384374892ae25234f88bc130844c1b3369e1a9f95f30a15349776bca",
+      "caption": "런던 펜위드 로드에 나란히 이어진 벽돌집",
+      "location": "영국 런던 원즈워스 펜위드 로드",
+      "kind": "역사 주거 양식",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Terraced houses on Penwith Road"
+    },
+    "BRN-7": {
+      "slot": "BRN-7",
+      "key": "bern",
+      "filename": "BRN-7_Emmental-traditional-farmhouse.jpg",
+      "title": "File:Bauernhaus Gumpersmühle 1380 in Lützelflüh-Grünenmatt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bauernhaus_Gumpersm%C3%BChle_1380_in_L%C3%BCtzelfl%C3%BCh-Gr%C3%BCnenmatt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bauernhaus_Gumpersm%C3%BChle_1380_in_L%C3%BCtzelfl%C3%BCh-Gr%C3%BCnenmatt.jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        4200,
+        2800
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "88359ae2d8413b8a5d7d5fd7432d2474d059dfda9fa9db0d99aba11c68759bb7",
+      "caption": "스위스 에멘탈 지역의 넓은 지붕 농가",
+      "location": "스위스 베른주 에멘탈 그뤼넨마트",
+      "kind": "전통 농가",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Emmental farmhouse in Lützelflüh-Grünenmatt, Switzerland . Dating back to 1864 with origins in the 16th century."
+    },
+    "BER-7": {
+      "slot": "BER-7",
+      "key": "berlin",
+      "filename": "BER-7_Hoxter-half-timbered-houses.jpg",
+      "title": "File:Höxter Germany Timber-framed-houses-01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:H%C3%B6xter_Germany_Timber-framed-houses-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B6xter_Germany_Timber-framed-houses-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceDimensions": [
+        4998,
+        2646
+      ],
+      "dimensions": [
+        1280,
+        678
+      ],
+      "sha256": "2aabf5cdbc8d0fadefa0b2cfb13850e04ef12f1cc1461b7c2d7a73a830a86a55",
+      "caption": "독일 획스터의 나무 뼈대가 보이는 집들",
+      "location": "독일 노르트라인베스트팔렌주 획스터",
+      "kind": "전통 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Höxter, Germany: Timber framed houses in Nagelschmiedstrasse"
+    },
+    "CPH-7": {
+      "slot": "CPH-7",
+      "key": "copenhagen",
+      "filename": "CPH-7_Herning-reconstructed-farmhouse.jpg",
+      "title": "File:Frilandsmuseet Herning - Stuehus fra vestjysk hedegård 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Frilandsmuseet_Herning_-_Stuehus_fra_vestjysk_hedeg%C3%A5rd_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frilandsmuseet_Herning_-_Stuehus_fra_vestjysk_hedeg%C3%A5rd_01.jpg",
+      "author": "Leif Jørgensen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        2592,
+        1944
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "sha256": "5a4eae46b2ec51d10e73c3390c57af32e81dc6d1a6b841ece214a9f7855947b9",
+      "caption": "헤르닝 야외박물관에 복원한 옛 덴마크 농가",
+      "location": "덴마크 헤르닝 야외박물관",
+      "kind": "복원 전시 가옥",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Reconstruction of a farm house of the West Jutland heath from around 1800 in the open air museum in Herning in Denmark."
+    },
+    "ARN-7": {
+      "slot": "ARN-7",
+      "key": "stockholm",
+      "filename": "ARN-7_Swedish-red-wooden-cottage.jpg",
+      "title": "File:Falu red cottage next to Myrstigen 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Falu_red_cottage_next_to_Myrstigen_2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falu_red_cottage_next_to_Myrstigen_2.jpg",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceDimensions": [
+        4890,
+        3260
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "7b3abd4714ac8cd2df8b45967b3513dd27461f92607dc642fc5bc2f9c7e147f3",
+      "caption": "스웨덴 브라스타드 숲가의 붉은 목조집",
+      "location": "스웨덴 뤼세실시 브라스타드",
+      "kind": "전통 주거 양식",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "action": "added",
+      "reviewedAt": "2026-12-04",
+      "sourceDescription": "Falu red cottage in the forest next to Myrstigen hiking trail in Brastad, Lysekil Municipality, Sweden."
     }
   },
   "contentSources": {
@@ -4207,6 +4949,16 @@
         "title": "UN 인구국: 인도와 중국의 인구",
         "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2023_policy-brief-153.pdf",
         "topic": "중국이 세계에서 인구가 가장 많다는 기존 설명을 삭제한 근거"
+      },
+      {
+        "title": "베이징시 — Exploring Museums to Discover Beijing Flavor",
+        "url": "https://english.beijing.gov.cn/latest/news/202403/t20240308_3583608.html",
+        "topic": "사합원의 네 면 건물과 마당 구조"
+      },
+      {
+        "title": "사진 원본 — 위에서 바라본 베이징의 사합원 주택",
+        "url": "https://commons.wikimedia.org/wiki/File:Siheyuan_fukan.JPG",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "delhi": [
@@ -4214,6 +4966,16 @@
         "title": "UN 인구국: 인도와 중국의 인구",
         "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2023_policy-brief-153.pdf",
         "topic": "인구 순위 변화; 수업 본문에서는 변동 가능한 수치를 생략"
+      },
+      {
+        "title": "인도 관광부 — Patwon Ki Haveli",
+        "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer/patwon-ki-haveli",
+        "topic": "상인 가족의 하벨리, 노란 사암과 장식 조각"
+      },
+      {
+        "title": "사진 원본 — 자이살메르의 옛 상인 주택 파트원 하벨리",
+        "url": "https://commons.wikimedia.org/wiki/File:%27Patwon_ki_ek_Haveli%27_-_Exterior_view..jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "singapore": [
@@ -4221,6 +4983,16 @@
         "title": "싱가포르 총리실: 리콴유",
         "url": "https://www.pmo.gov.sg/about-us/past-prime-ministers/mr-lee-kuan-yew/",
         "topic": "리콴유는 첫 총리이며 대통령이 아님"
+      },
+      {
+        "title": "싱가포르 국립도서관 — Words That Move: Kampong Lorong Buangkok",
+        "url": "https://exhibitions.nlb.gov.sg/punggolstories/credits/wtm/",
+        "topic": "캄퐁 로롱 부앙콕의 나무집과 마을 생활 기록"
+      },
+      {
+        "title": "사진 원본 — 캄퐁 로롱 부앙콕의 마을집",
+        "url": "https://commons.wikimedia.org/wiki/File:Kampong_Lorong_Buangkok,_2026_10.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "istanbul": [
@@ -4228,6 +5000,16 @@
         "title": "튀르키예 문화관광부: 메블레비 세마 의식",
         "url": "https://yakegm.ktb.gov.tr/TR-345100/mevlevi-sema-ceremony.html",
         "topic": "세마는 종교적 의미를 지닌 의식"
+      },
+      {
+        "title": "UNESCO — City of Safranbolu",
+        "url": "https://whc.unesco.org/en/list/614",
+        "topic": "사프란볼루 전통 주택과 목재 골조"
+      },
+      {
+        "title": "사진 원본 — 사프란볼루의 나무 뼈대가 보이는 옛집",
+        "url": "https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_house_1.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "copenhagen": [
@@ -4235,6 +5017,21 @@
         "title": "LEGO: 회사가 시작된 이야기",
         "url": "https://www.lego.com/en-us/history/articles/b-the-beginning-of-the-lego-group",
         "topic": "덴마크 빌룬에서 시작한 장난감 회사"
+      },
+      {
+        "title": "Museum Midtjylland — Frilandsmuseet Herning",
+        "url": "https://museummidtjylland.dk/frilandsmuseet-herning/",
+        "topic": "유틀란트 농촌의 옛 생활과 이엉지붕 집"
+      },
+      {
+        "title": "Museum Midtjylland — Undervisning på Frilandsmuseet Herning",
+        "url": "https://museummidtjylland.dk/undervisning-frilandsmuseet-herning/",
+        "topic": "19세기 중·서부 유틀란트 농가를 재현해 교육하는 박물관"
+      },
+      {
+        "title": "사진 원본 — 헤르닝 야외박물관에 복원한 옛 덴마크 농가",
+        "url": "https://commons.wikimedia.org/wiki/File:Frilandsmuseet_Herning_-_Stuehus_fra_vestjysk_hedeg%C3%A5rd_01.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "buenos": [
@@ -4242,6 +5039,16 @@
         "title": "UNESCO: 탱고",
         "url": "https://ich.unesco.org/en/rl/tango-00258",
         "topic": "아르헨티나와 우루과이의 공동 문화"
+      },
+      {
+        "title": "부에노스아이레스시 — 문화유산 건축물 자료: Casa chorizo o de patio",
+        "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20150204ax.pdf",
+        "topic": "좁고 길쭉한 대지에 방과 마당을 배치한 카사 초리소 유형(36쪽)"
+      },
+      {
+        "title": "사진 원본 — 부에노스아이레스의 전통 주택 카사 초리소 정면",
+        "url": "https://commons.wikimedia.org/wiki/File:Casa_Chorizo_Corto.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "nairobi": [
@@ -4249,6 +5056,21 @@
         "title": "그린벨트 운동: 왕가리 마타이",
         "url": "https://www.greenbeltmovement.org/wangari-maathai/",
         "topic": "나무 심기 운동과 2004년 노벨 평화상"
+      },
+      {
+        "title": "Bomas of Kenya — Cultural Homesteads",
+        "url": "https://bomasofkenya.go.ke/cultural-homesteads/",
+        "topic": "케냐의 여러 공동체 전통 주거를 재현한 전시"
+      },
+      {
+        "title": "스미스소니언 국립아프리카미술관 — Maasai settlement, Kenya",
+        "url": "https://www.si.edu/es/object/archives/components/sova-eepa-1973-001-ref8363",
+        "topic": "마사이 전통집의 흙 등이 섞인 벽 바름 재료; 사진과는 다른 역사 기록"
+      },
+      {
+        "title": "사진 원본 — 보마스 문화센터에 재현한 마사이 공동체의 집",
+        "url": "https://commons.wikimedia.org/wiki/File:Masai_village_02.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "sydney": [
@@ -4256,6 +5078,11 @@
         "title": "호주 올림픽위원회: 이언 소프",
         "url": "https://www.olympics.com.au/olympians/ian-thorpe/",
         "topic": "올림픽 금메달 다섯 개; 최다라는 과거 순위는 사용하지 않음"
+      },
+      {
+        "title": "사진 원본 — 시드니 밀러스포인트에 이어진 오래된 주택",
+        "url": "https://commons.wikimedia.org/wiki/File:Kent_Street,_Millers_Point,_Sydney,_NSW_Terrace_Houses_(7889943446).jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "hawaii": [
@@ -4263,6 +5090,16 @@
         "title": "하와이 관광청: 훌라",
         "url": "https://www.gohawaii.com/islands/hawaii-big-island/things-to-do/land-activities/Hula",
         "topic": "노래와 움직임으로 이야기를 전하는 문화"
+      },
+      {
+        "title": "비숍 박물관 — Hale Pili: Stories of Hawaiʻi and the Pacific",
+        "url": "https://www.youtube.com/watch?v=MxPQeEStnws",
+        "topic": "할레 필리의 목재 뼈대와 풀·잎으로 덮는 전통 건축"
+      },
+      {
+        "title": "사진 원본 — 비숍박물관에 전시된 하와이 전통집 할레 필리",
+        "url": "https://commons.wikimedia.org/wiki/File:BPBishopMuseum-halepili.JPG",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "lisbon": [
@@ -4270,6 +5107,16 @@
         "title": "포르투갈 국립 판테온: 바스쿠 다가마",
         "url": "https://www.panteaonacional.gov.pt/en/homenageados/vasco-da-gama",
         "topic": "유럽에서 아프리카를 돌아 인도로 간 항로; 인도를 처음 발견했다는 식의 표현을 피함"
+      },
+      {
+        "title": "리스본 관광청 — Lisbon’s Azulejos",
+        "url": "https://www.visitlisboa.com/en/places/lisbon-s-azulejos",
+        "topic": "리스본 주택과 건물 외벽의 오랜 타일 장식 전통"
+      },
+      {
+        "title": "사진 원본 — 리스본의 아줄레주 타일로 꾸민 집",
+        "url": "https://commons.wikimedia.org/wiki/File:House_in_Lisbon_with_Azulejos_(tiles)_(20334304739).jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "madrid": [
@@ -4277,6 +5124,16 @@
         "title": "UNESCO: 플라멩코",
         "url": "https://ich.unesco.org/en/lists?RL=00363",
         "topic": "노래·춤·기타 연주가 어우러지는 예술"
+      },
+      {
+        "title": "스페인 관광청 — Tour of the white villages in Andalusia",
+        "url": "https://www.spain.info/en/discover-spain/andalusia-white-villages-tour-relax/",
+        "topic": "안달루시아의 하얀 집 마을"
+      },
+      {
+        "title": "사진 원본 — 안달루시아 베나마오마의 흰 벽 집들",
+        "url": "https://commons.wikimedia.org/wiki/File:.Spain,_Andalusia,_Benamahoma_(02),_Calle_Real.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "mexico": [
@@ -4289,6 +5146,16 @@
         "title": "프리다 칼로 박물관: 파란 집",
         "url": "https://www.museofridakahlo.org.mx/wp/wp-content/uploads/2022/08/The-Blue-House.pdf",
         "topic": "프리다 칼로가 살던 집과 박물관"
+      },
+      {
+        "title": "UNESCO — Historic Monuments Zone of Tlacotalpan",
+        "url": "https://whc.unesco.org/en/decisions/2777/",
+        "topic": "틀라코탈판의 다양한 색과 형태의 주택"
+      },
+      {
+        "title": "사진 원본 — 틀라코탈판의 기둥 있는 색색 주택",
+        "url": "https://commons.wikimedia.org/wiki/File:HousesTlacotalpan02.JPG",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "london": [
@@ -4301,6 +5168,11 @@
         "title": "셰익스피어 생가 재단: 생애 연표",
         "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/shakespeare-timeline/",
         "topic": "셰익스피어는 배우·극작가였음"
+      },
+      {
+        "title": "사진 원본 — 런던 펜위드 로드에 나란히 이어진 벽돌집",
+        "url": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Penwith_Road_-_geograph.org.uk_-_2551716.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "tokyo": [
@@ -4308,6 +5180,16 @@
         "title": "미타카의 숲 지브리 미술관",
         "url": "https://www.ghibli-museum.jp/en/",
         "topic": "사진 속 건물은 도쿄 미타카의 지브리 미술관"
+      },
+      {
+        "title": "일본정부관광국 — Shirakawa-go",
+        "url": "https://www.japan.travel/en/spot/2031/",
+        "topic": "시라카와고의 합장 가옥과 가파른 초가지붕"
+      },
+      {
+        "title": "사진 원본 — 시라카와고의 가파른 초가지붕 집",
+        "url": "https://commons.wikimedia.org/wiki/File:Shirakawa_Gassho-zukuri_24.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "ottawa": [
@@ -4320,6 +5202,16 @@
         "title": "FIBA 명예의 전당: 제임스 네이스미스",
         "url": "https://about.fiba.basketball/en/fiba-hall-of-fame/hall-of-famers/james-naismith",
         "topic": "캐나다 출신과 농구 창안"
+      },
+      {
+        "title": "Exhibition Place — Architecture Spotlight: Scadding Cabin",
+        "url": "https://www.explace.on.ca/about/story-heritage/architecture-spotlight/",
+        "topic": "스캐딩 캐빈의 통나무 구조·이전 복원·박물관 보존"
+      },
+      {
+        "title": "사진 원본 — 토론토에 옮겨 보존한 스캐딩 캐빈 통나무집",
+        "url": "https://commons.wikimedia.org/wiki/File:Scadding_Cabin_01.JPG",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "seoul": [
@@ -4327,6 +5219,16 @@
         "title": "국립한글박물관: 훈민정음, 천년의 문자 계획",
         "url": "https://www.hangeul.go.kr/exhi/dailyExhibition.do?curr_menu_cd=0102010000",
         "topic": "세종의 한글 창제"
+      },
+      {
+        "title": "서울한옥 — 북촌",
+        "url": "https://hanok.seoul.go.kr/front/eng/town/town01.do",
+        "topic": "북촌의 한옥 주거지"
+      },
+      {
+        "title": "사진 원본 — 서울 북촌의 기와지붕 한옥",
+        "url": "https://commons.wikimedia.org/wiki/File:Traditional_hanok_houses_at_golden_hour_in_Bukchon_Hanok_Village_in_Seoul.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ],
     "bern": [
@@ -4334,6 +5236,158 @@
         "title": "스위스 외교부: 정치 체계",
         "url": "https://www.aboutswitzerland.eda.admin.ch/en/political-system",
         "topic": "베른은 수도 역할을 하는 연방도시"
+      },
+      {
+        "title": "스위스 관광청 — Eggiwil Emmental House Trail",
+        "url": "https://www.myswitzerland.com/en-ch/experiences/eggiwil-emmental-house-trail/",
+        "topic": "에멘탈 농가의 낮게 내려오는 큰 지붕"
+      },
+      {
+        "title": "사진 원본 — 스위스 에멘탈 지역의 넓은 지붕 농가",
+        "url": "https://commons.wikimedia.org/wiki/File:Bauernhaus_Gumpersm%C3%BChle_1380_in_L%C3%BCtzelfl%C3%BCh-Gr%C3%BCnenmatt.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "busan": [
+      {
+        "title": "제주관광공사 — 제주 전통초가",
+        "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012846",
+        "topic": "초가의 돌·흙·나무·새 재료와 지붕 고정 줄"
+      },
+      {
+        "title": "사진 원본 — 제주 성읍마을의 돌담과 초가",
+        "url": "https://commons.wikimedia.org/wiki/File:Go_Chang-hwan%27s_Historic_House_in_Seongeup_Village,_Jeju.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "taipei": [
+      {
+        "title": "타이베이시 관광청 — Brick by Brick: The Spirit of Minnan Architecture in Taipei",
+        "url": "https://www.travel.taipei/en/pictorial/article/33535",
+        "topic": "삼합원의 세 면이 마당을 감싸는 구조; 사진과는 다른 지역의 유형 설명"
+      },
+      {
+        "title": "사진 원본 — 대만 윈린현의 마당을 둘러싼 삼합원",
+        "url": "https://commons.wikimedia.org/wiki/File:Sanheyuan_in_Yunlin.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "manila": [
+      {
+        "title": "필리핀 국가문화예술위원회 — History of Philippine Architecture",
+        "url": "https://ncca.gov.ph/about-ncca-3/subcommissions/subcommission-on-the-arts-sca/architecture-and-allied-arts-2/history-of-philippine-architecture/",
+        "topic": "바하이 쿠보의 재료와 높인 바닥; 전통·현대 주거의 다양성"
+      },
+      {
+        "title": "사진 원본 — 칼람바 리살기념관 안의 바하이 쿠보",
+        "url": "https://commons.wikimedia.org/wiki/File:Bahay_Kubo_at_Rizal_Shrine,_Calamba,_Laguna,_March_2023.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "cairo": [
+      {
+        "title": "이집트 관광유물부 — Bayt Al-Suhaymi",
+        "url": "https://egymonuments.gov.eg/monuments/bayt-al-suhaymi-house-of-suhaymi/",
+        "topic": "수하이미 주택의 안마당, 나무 창살, 역사적 주거 용도"
+      },
+      {
+        "title": "사진 원본 — 카이로의 옛 주택 수하이미집 안마당",
+        "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Bayt_Al-Suhaymi_in_Cairo.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "saopaulo": [
+      {
+        "title": "파라티시 — Patrimônio Histórico-Cultural",
+        "url": "https://www.paraty.rj.gov.br/a-cidade/patrimonio",
+        "topic": "파라티의 역사적 주택·상업 겸용 주택 건축"
+      },
+      {
+        "title": "UNESCO — Paraty and Ilha Grande: Culture and Biodiversity",
+        "url": "https://whc.unesco.org/en/list/1308",
+        "topic": "파라티 역사 지구의 18~19세기 건축 보존"
+      },
+      {
+        "title": "사진 원본 — 파라티 역사지구의 흰 벽과 색색 문틀이 있는 옛집",
+        "url": "https://commons.wikimedia.org/wiki/File:Centro_Hist._de_Paraty_-_9_(5544817169).jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "newyork": [
+      {
+        "title": "뉴욕시 랜드마크보존위원회 — Cobble Hill Historic District",
+        "url": "https://s-media.nyc.gov/agencies/lpc/lp/0320.pdf",
+        "topic": "케인 거리 206–224번지 연립주택의 역사와 계단·창문 구조(57쪽)"
+      },
+      {
+        "title": "사진 원본 — 뉴욕 브루클린 케인 거리의 옛 브라운스톤 연립주택",
+        "url": "https://commons.wikimedia.org/wiki/File:206_-_224_Kane_Street_Brooklyn.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "rome": [
+      {
+        "title": "UNESCO — The Trulli of Alberobello",
+        "url": "https://whc.unesco.org/en/list/787/",
+        "topic": "풀리아의 전통 석조 주거와 원뿔형 지붕"
+      },
+      {
+        "title": "사진 원본 — 알베로벨로의 원뿔 지붕 돌집 트룰리",
+        "url": "https://commons.wikimedia.org/wiki/File:Street_with_trulli_Alberobello.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "athens": [
+      {
+        "title": "그리스 관광청 — Cyclades",
+        "url": "https://www.visitgreece.gr/islands/cyclades",
+        "topic": "키클라데스 제도의 흰색 건축 풍경"
+      },
+      {
+        "title": "사진 원본 — 미코노스 라카 지역의 옛 키클라데스식 집",
+        "url": "https://commons.wikimedia.org/wiki/File:Old_cycladic_house_in_Lakka_area_in_Mykonos_Town.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "paris": [
+      {
+        "title": "알자스 관광청 — Alsatian culture and know-how",
+        "url": "https://www.visit.alsace/en/experiences/alsatian-culture-and-know-how/",
+        "topic": "알자스의 전통 목골조 주택과 목재 틀"
+      },
+      {
+        "title": "알자스 관광청 — Come on into Eguisheim’s round!",
+        "url": "https://www.visit.alsace/en/sit/253001191-come-on-into-eguisheims-round/",
+        "topic": "에기샤임의 목골조 주택"
+      },
+      {
+        "title": "사진 원본 — 알자스 에기샤임의 전통 목골조 집들",
+        "url": "https://commons.wikimedia.org/wiki/File:Rue_du_Rempart-Sud_Eguisheim_2021_(1).jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "berlin": [
+      {
+        "title": "독일 관광청 — German Half-Timbered Houses Route",
+        "url": "https://www.germany.travel/en/nature-outdoor-activities/german-half-timbered-houses-route.html",
+        "topic": "독일 목골조 건축의 목재 골조와 다양한 지역 사례"
+      },
+      {
+        "title": "사진 원본 — 독일 획스터의 나무 뼈대가 보이는 집들",
+        "url": "https://commons.wikimedia.org/wiki/File:H%C3%B6xter_Germany_Timber-framed-houses-01.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+      }
+    ],
+    "stockholm": [
+      {
+        "title": "스웨덴 관광청 — Sweden's iconic red cottages",
+        "url": "https://visitsweden.com/about-sweden/swedish-red-houses/",
+        "topic": "붉은 목조 주택과 흰색 테두리의 전통"
+      },
+      {
+        "title": "사진 원본 — 스웨덴 브라스타드 숲가의 붉은 목조집",
+        "url": "https://commons.wikimedia.org/wiki/File:Falu_red_cottage_next_to_Myrstigen_2.jpg",
+        "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
       }
     ]
   },
@@ -4350,5 +5404,493 @@
       "title": "Natural Earth terms of use",
       "url": "https://www.naturalearthdata.com/about/terms-of-use/"
     }
-  ]
+  ],
+  "housing": {
+    "seoul": {
+      "name": "기와지붕 한옥",
+      "t": "서울 북촌에는 <b>한옥</b>이 모여 있어요. 나무로 집의 뼈대를 세우고 지붕에는 기와를 얹었어요. 사진에서 지붕 끝이 살짝 올라간 모습을 찾아보세요.",
+      "note": "서울 북촌에 모여 있는 한국의 전통 집이에요.",
+      "sources": [
+        {
+          "title": "서울한옥 — 북촌",
+          "url": "https://hanok.seoul.go.kr/front/eng/town/town01.do",
+          "topic": "북촌의 한옥 주거지"
+        },
+        {
+          "title": "사진 원본 — 서울 북촌의 기와지붕 한옥",
+          "url": "https://commons.wikimedia.org/wiki/File:Traditional_hanok_houses_at_golden_hour_in_Bukchon_Hanok_Village_in_Seoul.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "busan": {
+      "name": "낮고 둥근 제주 초가",
+      "t": "제주 성읍마을의 전통 집, <b>초가</b>예요. 돌과 흙으로 벽을 만들고 마른 풀로 지붕을 덮었어요. 사진에서 지붕 위를 가로세로로 묶은 줄을 찾아보세요.",
+      "note": "제주 성읍마을의 한국 전통 초가예요.",
+      "sources": [
+        {
+          "title": "제주관광공사 — 제주 전통초가",
+          "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012846",
+          "topic": "초가의 돌·흙·나무·새 재료와 지붕 고정 줄"
+        },
+        {
+          "title": "사진 원본 — 제주 성읍마을의 돌담과 초가",
+          "url": "https://commons.wikimedia.org/wiki/File:Go_Chang-hwan%27s_Historic_House_in_Seongeup_Village,_Jeju.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "tokyo": {
+      "name": "세모지붕 합장 가옥",
+      "t": "일본 시라카와고의 <b>합장 가옥</b>이에요. 마른 풀을 두껍게 덮은 지붕이 손을 모은 듯 뾰족해요. 지붕과 집의 크기를 눈으로 비교해 보세요.",
+      "note": "일본 기후현 시라카와고의 전통 집이에요.",
+      "sources": [
+        {
+          "title": "일본정부관광국 — Shirakawa-go",
+          "url": "https://www.japan.travel/en/spot/2031/",
+          "topic": "시라카와고의 합장 가옥과 가파른 초가지붕"
+        },
+        {
+          "title": "사진 원본 — 시라카와고의 가파른 초가지붕 집",
+          "url": "https://commons.wikimedia.org/wiki/File:Shirakawa_Gassho-zukuri_24.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "taipei": {
+      "name": "마당을 감싼 삼합원",
+      "t": "대만 윈린의 <b>삼합원</b>이에요. 집의 가운데 부분과 양옆 부분이 마당을 감싸고 있어요. 마당을 향해 난 문과 기와지붕을 사진에서 찾아보세요.",
+      "note": "대만 윈린현에 있는 전통 집이에요.",
+      "sources": [
+        {
+          "title": "타이베이시 관광청 — Brick by Brick: The Spirit of Minnan Architecture in Taipei",
+          "url": "https://www.travel.taipei/en/pictorial/article/33535",
+          "topic": "삼합원의 세 면이 마당을 감싸는 구조; 사진과는 다른 지역의 유형 설명"
+        },
+        {
+          "title": "사진 원본 — 대만 윈린현의 마당을 둘러싼 삼합원",
+          "url": "https://commons.wikimedia.org/wiki/File:Sanheyuan_in_Yunlin.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "beijing": {
+      "name": "가운데 마당이 있는 사합원",
+      "t": "베이징의 전통 집 <b>사합원</b>은 가운데 마당을 두고 건물이 둘러싸고 있어요. 위에서 내려다본 사진이에요. 지붕 사이에 있는 마당을 찾아보세요.",
+      "note": "중국 베이징에 남아 있는 전통 집이에요.",
+      "sources": [
+        {
+          "title": "베이징시 — Exploring Museums to Discover Beijing Flavor",
+          "url": "https://english.beijing.gov.cn/latest/news/202403/t20240308_3583608.html",
+          "topic": "사합원의 네 면 건물과 마당 구조"
+        },
+        {
+          "title": "사진 원본 — 위에서 바라본 베이징의 사합원 주택",
+          "url": "https://commons.wikimedia.org/wiki/File:Siheyuan_fukan.JPG",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "manila": {
+      "name": "기둥 위의 바하이 쿠보",
+      "t": "필리핀의 전통 집 <b>바하이 쿠보</b>예요. 나무와 대나무 등을 쓰고 바닥을 땅보다 높게 만들어요. 사진에서 집을 받치는 기둥과 계단을 찾아보세요.",
+      "note": "칼람바 리살 기념관 안에서 볼 수 있는 바하이 쿠보예요.",
+      "sources": [
+        {
+          "title": "필리핀 국가문화예술위원회 — History of Philippine Architecture",
+          "url": "https://ncca.gov.ph/about-ncca-3/subcommissions/subcommission-on-the-arts-sca/architecture-and-allied-arts-2/history-of-philippine-architecture/",
+          "topic": "바하이 쿠보의 재료와 높인 바닥; 전통·현대 주거의 다양성"
+        },
+        {
+          "title": "사진 원본 — 칼람바 리살기념관 안의 바하이 쿠보",
+          "url": "https://commons.wikimedia.org/wiki/File:Bahay_Kubo_at_Rizal_Shrine,_Calamba,_Laguna,_March_2023.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "singapore": {
+      "name": "캄퐁의 나무집",
+      "t": "싱가포르의 옛 마을에 남아 있는 <b>나무집</b>이에요. 긴 나무판을 이어 만든 벽 위에 기울어진 지붕을 얹었어요. 사진에서 지붕 끝의 모양을 찾아보세요.",
+      "note": "캄퐁 로롱 부앙콕에 남아 있는 마을 집이에요.",
+      "sources": [
+        {
+          "title": "싱가포르 국립도서관 — Words That Move: Kampong Lorong Buangkok",
+          "url": "https://exhibitions.nlb.gov.sg/punggolstories/credits/wtm/",
+          "topic": "캄퐁 로롱 부앙콕의 나무집과 마을 생활 기록"
+        },
+        {
+          "title": "사진 원본 — 캄퐁 로롱 부앙콕의 마을집",
+          "url": "https://commons.wikimedia.org/wiki/File:Kampong_Lorong_Buangkok,_2026_10.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "delhi": {
+      "name": "돌을 조각한 큰집, 하벨리",
+      "t": "인도 라자스탄의 <b>하벨리</b>예요. 부유한 상인 가족이 살던 집을 노란빛 돌로 짓고 무늬를 새겼어요. 창문 둘레의 조각을 사진에서 찾아보세요.",
+      "note": "라자스탄주 자이살메르의 파트원 키 하벨리예요.",
+      "sources": [
+        {
+          "title": "인도 관광부 — Patwon Ki Haveli",
+          "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer/patwon-ki-haveli",
+          "topic": "상인 가족의 하벨리, 노란 사암과 장식 조각"
+        },
+        {
+          "title": "사진 원본 — 자이살메르의 옛 상인 주택 파트원 하벨리",
+          "url": "https://commons.wikimedia.org/wiki/File:%27Patwon_ki_ek_Haveli%27_-_Exterior_view..jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "istanbul": {
+      "name": "사프란볼루의 옛집",
+      "t": "튀르키예 사프란볼루의 <b>전통 집</b>이에요. 나무로 뼈대를 세운 집에 여러 창문이 나 있어요. 사진에서 위층의 창문과 기울어진 지붕을 찾아보세요.",
+      "note": "튀르키예 사프란볼루에 남아 있는 전통 집이에요.",
+      "sources": [
+        {
+          "title": "UNESCO — City of Safranbolu",
+          "url": "https://whc.unesco.org/en/list/614",
+          "topic": "사프란볼루 전통 주택과 목재 골조"
+        },
+        {
+          "title": "사진 원본 — 사프란볼루의 나무 뼈대가 보이는 옛집",
+          "url": "https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_house_1.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "cairo": {
+      "name": "안마당을 품은 수하이미 집",
+      "t": "카이로의 옛집인 <b>수하이미 집</b>이에요. 건물 안쪽에 하늘이 보이는 마당을 두었어요. 사진에서 마당을 향해 난 나무 창살과 큰 나무를 찾아보세요.",
+      "note": "이집트 카이로에 보존되어 있는 역사적인 큰집이에요.",
+      "sources": [
+        {
+          "title": "이집트 관광유물부 — Bayt Al-Suhaymi",
+          "url": "https://egymonuments.gov.eg/monuments/bayt-al-suhaymi-house-of-suhaymi/",
+          "topic": "수하이미 주택의 안마당, 나무 창살, 역사적 주거 용도"
+        },
+        {
+          "title": "사진 원본 — 카이로의 옛 주택 수하이미집 안마당",
+          "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Bayt_Al-Suhaymi_in_Cairo.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "nairobi": {
+      "name": "마사이족의 전통집",
+      "t": "마사이족의 <b>전통집</b>을 다시 만들어 놓은 모습이에요. 흙 등을 바른 벽에 작은 창과 문이 있어요. 사진에서 낮고 옆으로 길쭉한 집의 모양을 살펴보세요.",
+      "note": "나이로비 보마스 오브 케냐에 전시된 마사이족의 집이에요.",
+      "sources": [
+        {
+          "title": "Bomas of Kenya — Cultural Homesteads",
+          "url": "https://bomasofkenya.go.ke/cultural-homesteads/",
+          "topic": "케냐의 여러 공동체 전통 주거를 재현한 전시"
+        },
+        {
+          "title": "스미스소니언 국립아프리카미술관 — Maasai settlement, Kenya",
+          "url": "https://www.si.edu/es/object/archives/components/sova-eepa-1973-001-ref8363",
+          "topic": "마사이 전통집의 흙 등이 섞인 벽 바름 재료; 사진과는 다른 역사 기록"
+        },
+        {
+          "title": "사진 원본 — 보마스 문화센터에 재현한 마사이 공동체의 집",
+          "url": "https://commons.wikimedia.org/wiki/File:Masai_village_02.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "sydney": {
+      "name": "나란히 이어진 집",
+      "t": "시드니에는 사진처럼 <b>집들이 나란히 이어진 거리</b>가 있어요. 이 집들은 돌로 지었고 집마다 드나드는 문이 있어요. 나란히 놓인 문을 찾아보세요.",
+      "note": "밀러스포인트 켄트 거리의 오래된 테라스하우스 예시예요.",
+      "sources": [
+        {
+          "title": "사진 원본 — 시드니 밀러스포인트에 이어진 오래된 주택",
+          "url": "https://commons.wikimedia.org/wiki/File:Kent_Street,_Millers_Point,_Sydney,_NSW_Terrace_Houses_(7889943446).jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "hawaii": {
+      "name": "풀로 덮은 집, 할레 필리",
+      "t": "하와이의 전통 집 <b>할레 필리</b>예요. 나무로 뼈대를 만들고 풀로 지붕과 벽을 덮었어요. 사진에서 풀로 덮인 큰 지붕이 어디까지 내려오는지 살펴보세요.",
+      "note": "호놀룰루의 비숍 박물관에 전시된 하와이 전통 집이에요.",
+      "sources": [
+        {
+          "title": "비숍 박물관 — Hale Pili: Stories of Hawaiʻi and the Pacific",
+          "url": "https://www.youtube.com/watch?v=MxPQeEStnws",
+          "topic": "할레 필리의 목재 뼈대와 풀·잎으로 덮는 전통 건축"
+        },
+        {
+          "title": "사진 원본 — 비숍박물관에 전시된 하와이 전통집 할레 필리",
+          "url": "https://commons.wikimedia.org/wiki/File:BPBishopMuseum-halepili.JPG",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "saopaulo": {
+      "name": "파라티의 옛집",
+      "t": "브라질 파라티에는 <b>하얀 벽의 옛집</b>이 남아 있어요. 문과 창문의 둘레에는 여러 색을 칠했어요. 사진에서 하얀 벽과 색칠한 부분을 나누어 찾아보세요.",
+      "note": "브라질 파라티 역사 지구에 남아 있는 옛 도시 주택이에요.",
+      "sources": [
+        {
+          "title": "파라티시 — Patrimônio Histórico-Cultural",
+          "url": "https://www.paraty.rj.gov.br/a-cidade/patrimonio",
+          "topic": "파라티의 역사적 주택·상업 겸용 주택 건축"
+        },
+        {
+          "title": "UNESCO — Paraty and Ilha Grande: Culture and Biodiversity",
+          "url": "https://whc.unesco.org/en/list/1308",
+          "topic": "파라티 역사 지구의 18~19세기 건축 보존"
+        },
+        {
+          "title": "사진 원본 — 파라티 역사지구의 흰 벽과 색색 문틀이 있는 옛집",
+          "url": "https://commons.wikimedia.org/wiki/File:Centro_Hist._de_Paraty_-_9_(5544817169).jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "buenos": {
+      "name": "길쭉한 집, 카사 초리소",
+      "t": "부에노스아이레스의 <b>카사 초리소</b>라는 옛집이에요. 길쭉한 땅에 방과 마당을 이어서 지었어요. 사진에는 거리 쪽에 난 문과 창문이 보여요.",
+      "note": "부에노스아이레스에서 볼 수 있는 옛 도시 주택의 한 종류예요.",
+      "sources": [
+        {
+          "title": "부에노스아이레스시 — 문화유산 건축물 자료: Casa chorizo o de patio",
+          "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/20150204ax.pdf",
+          "topic": "좁고 길쭉한 대지에 방과 마당을 배치한 카사 초리소 유형(36쪽)"
+        },
+        {
+          "title": "사진 원본 — 부에노스아이레스의 전통 주택 카사 초리소 정면",
+          "url": "https://commons.wikimedia.org/wiki/File:Casa_Chorizo_Corto.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "mexico": {
+      "name": "색색 벽을 가진 집",
+      "t": "멕시코 틀라코탈판에는 <b>알록달록한 벽의 집</b>이 있어요. 이웃한 집들도 벽의 색이 서로 달라요. 사진 속 집에서 가장 먼저 눈에 들어오는 색은 무엇인가요?",
+      "note": "멕시코 베라크루스주 틀라코탈판에 남아 있는 옛집이에요.",
+      "sources": [
+        {
+          "title": "UNESCO — Historic Monuments Zone of Tlacotalpan",
+          "url": "https://whc.unesco.org/en/decisions/2777/",
+          "topic": "틀라코탈판의 다양한 색과 형태의 주택"
+        },
+        {
+          "title": "사진 원본 — 틀라코탈판의 기둥 있는 색색 주택",
+          "url": "https://commons.wikimedia.org/wiki/File:HousesTlacotalpan02.JPG",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "newyork": {
+      "name": "갈색 돌로 꾸민 집",
+      "t": "뉴욕 브루클린의 <b>브라운스톤</b> 집이에요. 갈색 돌로 꾸민 집들이 나란히 이어져 있어요. 집 앞의 계단과 층마다 있는 창문을 사진에서 찾아보세요.",
+      "note": "뉴욕 브루클린 코블힐에 남아 있는 옛 도시 주택이에요.",
+      "sources": [
+        {
+          "title": "뉴욕시 랜드마크보존위원회 — Cobble Hill Historic District",
+          "url": "https://s-media.nyc.gov/agencies/lpc/lp/0320.pdf",
+          "topic": "케인 거리 206–224번지 연립주택의 역사와 계단·창문 구조(57쪽)"
+        },
+        {
+          "title": "사진 원본 — 뉴욕 브루클린 케인 거리의 옛 브라운스톤 연립주택",
+          "url": "https://commons.wikimedia.org/wiki/File:206_-_224_Kane_Street_Brooklyn.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "ottawa": {
+      "name": "통나무를 쌓은 집",
+      "t": "캐나다 토론토에 남아 있는 옛 <b>통나무집</b>이에요. 굵은 나무를 가로로 차곡차곡 쌓아 벽을 만들었어요. 집 모서리에서 나무가 만나는 모습을 찾아보세요.",
+      "note": "토론토에 옮겨 보존한 옛 통나무집 스캐딩 캐빈이에요. 지금은 박물관이에요.",
+      "sources": [
+        {
+          "title": "Exhibition Place — Architecture Spotlight: Scadding Cabin",
+          "url": "https://www.explace.on.ca/about/story-heritage/architecture-spotlight/",
+          "topic": "스캐딩 캐빈의 통나무 구조·이전 복원·박물관 보존"
+        },
+        {
+          "title": "사진 원본 — 토론토에 옮겨 보존한 스캐딩 캐빈 통나무집",
+          "url": "https://commons.wikimedia.org/wiki/File:Scadding_Cabin_01.JPG",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "lisbon": {
+      "name": "타일로 꾸민 집",
+      "t": "리스본에는 바깥벽을 <b>타일</b>로 꾸민 집이 있어요. 타일은 무늬를 넣거나 색을 칠한 작은 판이에요. 사진에서 같은 무늬가 어떻게 이어지는지 살펴보세요.",
+      "note": "리스본에서 볼 수 있는 옛 주택 장식의 한 예예요.",
+      "sources": [
+        {
+          "title": "리스본 관광청 — Lisbon’s Azulejos",
+          "url": "https://www.visitlisboa.com/en/places/lisbon-s-azulejos",
+          "topic": "리스본 주택과 건물 외벽의 오랜 타일 장식 전통"
+        },
+        {
+          "title": "사진 원본 — 리스본의 아줄레주 타일로 꾸민 집",
+          "url": "https://commons.wikimedia.org/wiki/File:House_in_Lisbon_with_Azulejos_(tiles)_(20334304739).jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "madrid": {
+      "name": "하얀 벽의 집",
+      "t": "스페인 안달루시아에는 <b>벽을 하얗게 칠한 집</b>이 모인 마을이 있어요. 사진에서는 집들이 좁은 길을 따라 나란히 서 있어요. 문과 창문의 모양을 살펴보세요.",
+      "note": "스페인 안달루시아 베나마오마의 전통적인 하얀 집이에요.",
+      "sources": [
+        {
+          "title": "스페인 관광청 — Tour of the white villages in Andalusia",
+          "url": "https://www.spain.info/en/discover-spain/andalusia-white-villages-tour-relax/",
+          "topic": "안달루시아의 하얀 집 마을"
+        },
+        {
+          "title": "사진 원본 — 안달루시아 베나마오마의 흰 벽 집들",
+          "url": "https://commons.wikimedia.org/wiki/File:.Spain,_Andalusia,_Benamahoma_(02),_Calle_Real.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "rome": {
+      "name": "고깔지붕 집, 트룰리",
+      "t": "이탈리아 알베로벨로의 <b>트룰리</b>예요. 돌을 차곡차곡 쌓아 집을 짓고 고깔 같은 지붕을 만들었어요. 사진에서 둥글고 뾰족한 지붕을 찾아보세요.",
+      "note": "이탈리아 풀리아 지역 알베로벨로의 전통 집이에요.",
+      "sources": [
+        {
+          "title": "UNESCO — The Trulli of Alberobello",
+          "url": "https://whc.unesco.org/en/list/787/",
+          "topic": "풀리아의 전통 석조 주거와 원뿔형 지붕"
+        },
+        {
+          "title": "사진 원본 — 알베로벨로의 원뿔 지붕 돌집 트룰리",
+          "url": "https://commons.wikimedia.org/wiki/File:Street_with_trulli_Alberobello.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "athens": {
+      "name": "섬마을의 하얀 집",
+      "t": "그리스 미코노스섬의 <b>하얀 집</b>이에요. 벽을 하얗게 칠하고 집 바깥에 계단과 작은 발코니를 만들었어요. 사진에서 위층으로 올라가는 길을 찾아보세요.",
+      "note": "그리스 키클라데스 제도의 미코노스섬에 있는 집이에요.",
+      "sources": [
+        {
+          "title": "그리스 관광청 — Cyclades",
+          "url": "https://www.visitgreece.gr/islands/cyclades",
+          "topic": "키클라데스 제도의 흰색 건축 풍경"
+        },
+        {
+          "title": "사진 원본 — 미코노스 라카 지역의 옛 키클라데스식 집",
+          "url": "https://commons.wikimedia.org/wiki/File:Old_cycladic_house_in_Lakka_area_in_Mykonos_Town.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "paris": {
+      "name": "알자스의 나무 뼈대 집",
+      "t": "프랑스 알자스의 <b>나무 뼈대 집</b>이에요. 벽에 보이는 나무들이 네모와 세모 모양을 만들어요. 사진에서 집마다 다른 벽 색과 뾰족한 지붕을 찾아보세요.",
+      "note": "프랑스 알자스 에기샤임의 전통 집들이에요.",
+      "sources": [
+        {
+          "title": "알자스 관광청 — Alsatian culture and know-how",
+          "url": "https://www.visit.alsace/en/experiences/alsatian-culture-and-know-how/",
+          "topic": "알자스의 전통 목골조 주택과 목재 틀"
+        },
+        {
+          "title": "알자스 관광청 — Come on into Eguisheim’s round!",
+          "url": "https://www.visit.alsace/en/sit/253001191-come-on-into-eguisheims-round/",
+          "topic": "에기샤임의 목골조 주택"
+        },
+        {
+          "title": "사진 원본 — 알자스 에기샤임의 전통 목골조 집들",
+          "url": "https://commons.wikimedia.org/wiki/File:Rue_du_Rempart-Sud_Eguisheim_2021_(1).jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "london": {
+      "name": "나란히 이어진 집",
+      "t": "런던에는 사진처럼 <b>집들이 옆으로 이어진 거리</b>가 있어요. 집마다 문과 창문이 나 있지만 이웃집과 벽을 나눠 써요. 이어진 집들의 모습을 살펴보세요.",
+      "note": "런던 원즈워스 펜위드 로드의 전통적인 연립주택이에요.",
+      "sources": [
+        {
+          "title": "사진 원본 — 런던 펜위드 로드에 나란히 이어진 벽돌집",
+          "url": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Penwith_Road_-_geograph.org.uk_-_2551716.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "bern": {
+      "name": "큰 지붕을 얹은 농가",
+      "t": "스위스 에멘탈의 <b>농가</b>예요. 농사를 지으며 살던 집에 넓고 큰 지붕이 덮여 있어요. 사진에서 지붕이 어디까지 내려오는지 손가락으로 따라가 보세요.",
+      "note": "베른주 에멘탈 지역의 전통 농가예요.",
+      "sources": [
+        {
+          "title": "스위스 관광청 — Eggiwil Emmental House Trail",
+          "url": "https://www.myswitzerland.com/en-ch/experiences/eggiwil-emmental-house-trail/",
+          "topic": "에멘탈 농가의 낮게 내려오는 큰 지붕"
+        },
+        {
+          "title": "사진 원본 — 스위스 에멘탈 지역의 넓은 지붕 농가",
+          "url": "https://commons.wikimedia.org/wiki/File:Bauernhaus_Gumpersm%C3%BChle_1380_in_L%C3%BCtzelfl%C3%BCh-Gr%C3%BCnenmatt.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "berlin": {
+      "name": "나무 뼈대가 보이는 집",
+      "t": "독일 획스터의 <b>나무 뼈대 집</b>이에요. 나무로 집의 틀을 세우고 그 사이를 벽으로 채웠어요. 벽에 보이는 나무들이 어떤 모양을 만드는지 살펴보세요.",
+      "note": "독일 획스터에 남아 있는 전통 목골조 건축이에요.",
+      "sources": [
+        {
+          "title": "독일 관광청 — German Half-Timbered Houses Route",
+          "url": "https://www.germany.travel/en/nature-outdoor-activities/german-half-timbered-houses-route.html",
+          "topic": "독일 목골조 건축의 목재 골조와 다양한 지역 사례"
+        },
+        {
+          "title": "사진 원본 — 독일 획스터의 나무 뼈대가 보이는 집들",
+          "url": "https://commons.wikimedia.org/wiki/File:H%C3%B6xter_Germany_Timber-framed-houses-01.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "copenhagen": {
+      "name": "풀지붕을 얹은 옛 농가",
+      "t": "덴마크의 옛 <b>농가</b>를 다시 만들어 놓은 집이에요. 벽에는 나무 뼈대가 보이고 지붕은 마른 풀로 두껍게 덮었어요. 길게 이어진 지붕을 찾아보세요.",
+      "note": "헤르닝 야외박물관에 복원한 유틀란트 지방의 옛집이에요.",
+      "sources": [
+        {
+          "title": "Museum Midtjylland — Frilandsmuseet Herning",
+          "url": "https://museummidtjylland.dk/frilandsmuseet-herning/",
+          "topic": "유틀란트 농촌의 옛 생활과 이엉지붕 집"
+        },
+        {
+          "title": "Museum Midtjylland — Undervisning på Frilandsmuseet Herning",
+          "url": "https://museummidtjylland.dk/undervisning-frilandsmuseet-herning/",
+          "topic": "19세기 중·서부 유틀란트 농가를 재현해 교육하는 박물관"
+        },
+        {
+          "title": "사진 원본 — 헤르닝 야외박물관에 복원한 옛 덴마크 농가",
+          "url": "https://commons.wikimedia.org/wiki/File:Frilandsmuseet_Herning_-_Stuehus_fra_vestjysk_hedeg%C3%A5rd_01.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    },
+    "stockholm": {
+      "name": "빨간 나무집",
+      "t": "스웨덴의 <b>붉은 나무집</b>이에요. 나무로 만든 벽에는 빨간색을, 창문 둘레에는 흰색을 칠했어요. 사진에서 두 색이 나란히 만나는 곳을 찾아보세요.",
+      "note": "스웨덴 브라스타드 숲가의 전통적인 붉은 목조 주택이에요.",
+      "sources": [
+        {
+          "title": "스웨덴 관광청 — Sweden's iconic red cottages",
+          "url": "https://visitsweden.com/about-sweden/swedish-red-houses/",
+          "topic": "붉은 목조 주택과 흰색 테두리의 전통"
+        },
+        {
+          "title": "사진 원본 — 스웨덴 브라스타드 숲가의 붉은 목조집",
+          "url": "https://commons.wikimedia.org/wiki/File:Falu_red_cottage_next_to_Myrstigen_2.jpg",
+          "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
+        }
+      ]
+    }
+  }
 }

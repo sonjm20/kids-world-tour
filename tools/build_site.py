@@ -28,8 +28,10 @@ def main():
     photos = json_constant(source, "PHOTO")
     metadata = json_constant(source, "PHOTO_META")
     recorded = json.loads((ROOT / "사진 정보.json").read_text(encoding="utf-8-sig"))["photos"]
-    if len(photos) != 168 or set(photos) != set(metadata) or metadata != recorded:
-        raise ValueError("Game and photo attribution records must agree for all 168 photos")
+    codes = {slot.split("-")[0] for slot in photos}
+    expected_slots = {f"{code}-{page}" for code in codes for page in range(1, 8)}
+    if len(codes) != 28 or set(photos) != expected_slots or set(photos) != set(metadata) or metadata != recorded:
+        raise ValueError("Game and photo attribution records must agree for all 196 photos (7 per destination)")
     for slot, filename in photos.items():
         path = ROOT / filename
         if path.resolve().parent != ROOT or path.suffix.lower() != ".jpg":
