@@ -200,6 +200,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "c0cf6f40918d65073efccdd8e8a54e442ba198f386740a20251b00658ed84f04"
     },
+    "TPE-2b": {
+      "filename": "TPE-2b_Taipei-rainy-day.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TWTC_and_Grand_Hyatt_Taipei_in_the_rain_20120405.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TWTC_and_Grand_Hyatt_Taipei_in_the_rain_20120405.jpg",
+      "title": "File:TWTC and Grand Hyatt Taipei in the rain 20120405.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "비가 내리는 타이베이 거리",
+      "location": "대만 타이베이",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        3000,
+        1987
+      ],
+      "dimensions": [
+        1600,
+        1060
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "9d0e46749e38d504d786d972fe746caf42540b006c5f27973991d79585798cc7",
+      "slot": "TPE-2b",
+      "previousFilename": "TPE-2b_Taipei-rainy-day.jpg"
+    },
     "TPE-5": {
       "filename": "TPE-5_Pingxi-sky-lantern-festival.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg",
@@ -325,6 +350,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "f8fd66ce47516c70c303d658f495051bb15c33ecc875855bbd389865c03e3af4"
     },
+    "PEK-2b": {
+      "filename": "PEK-2b_Beijing-summer-lotus.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lotus_in_Summer_Palace_(7850188864).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_in_Summer_Palace_(7850188864).jpg",
+      "title": "File:Lotus in Summer Palace (7850188864).jpg",
+      "author": "Nikolaj Potanin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "연꽃이 활짝 핀 베이징 이화원의 여름",
+      "location": "중국 베이징",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        4712,
+        3141
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "560099d0b25a842bcef02c35b8ce46e7f671ddcf601ec7c991d6638516dc5b25",
+      "slot": "PEK-2b",
+      "previousFilename": "PEK-2b_Beijing-summer-lotus.jpg"
+    },
     "PEK-5": {
       "filename": "PEK-5_Chinese-New-Year-dragon-dance.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Dragon_dance_meets_bird_at_NYC_Lunar_New_Year_parade_(52336)e.jpg",
@@ -449,6 +499,31 @@
       "kind": "날씨의 한 사례",
       "changes": "기존 파일 유지.",
       "sha256": "8e30551bf0d8343f95857c7bfe3bb5c327613b1316d7620702d3329fa49dfecc"
+    },
+    "SIN-2b": {
+      "filename": "SIN-2b_Singapore-sunny-day.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marina_Bays_Sands_Hotel_and_skyline_of_the_Central_Business_District_Singapore.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marina_Bays_Sands_Hotel_and_skyline_of_the_Central_Business_District_Singapore.jpg",
+      "title": "File:Marina Bays Sands Hotel and skyline of the Central Business District Singapore.jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "해가 쨍쨍한 싱가포르의 한낮",
+      "location": "싱가포르",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        6208,
+        3492
+      ],
+      "dimensions": [
+        1600,
+        900
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "2b4445bcb79a239e430f80ff459b94330855a086ed395768d3d0c2530188ee82",
+      "slot": "SIN-2b",
+      "previousFilename": "SIN-2b_Singapore-sunny-day.jpg"
     },
     "SIN-4": {
       "filename": "SIN-4_Chingay-parade-costumes.jpg",
@@ -625,6 +700,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "f8850a3f85a5f6a3edd28061572c23b1095280e8251baab52fa64aaf2d17cca6"
     },
+    "IST-2b": {
+      "filename": "IST-2b_Mount-Ararat-snow.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A%C4%9Fr%C4%B1_Da%C4%9F%C4%B1_(Mt._Ararat).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A%C4%9Fr%C4%B1_Da%C4%9F%C4%B1_(Mt._Ararat).jpg",
+      "title": "File:Ağrı Dağı (Mt. Ararat).jpg",
+      "author": "ender gürel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "눈을 인 튀르키예 동쪽의 아라라트산",
+      "location": "튀르키예 아그르",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        4764,
+        3060
+      ],
+      "dimensions": [
+        1600,
+        1028
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "56caea3b8fa6ef6e62613ff0c9cfa73a830726c7013e2b6ef0e64da55b246c7f",
+      "slot": "IST-2b",
+      "previousFilename": "IST-2b_Mount-Ararat-snow.jpg"
+    },
     "IST-4": {
       "filename": "IST-4_Turkish-traditional-costume-fez.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Turkish_Folklors%E2%80%93IMG_6294_03.jpg",
@@ -775,6 +875,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "f628ce7e254d3fd5f5668fb61ec8f94e12d0880d5d1fda40e547bdd995267f47"
     },
+    "CAI-2b": {
+      "filename": "CAI-2b_Egypt-desert-night-fire.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Campfire_kettle_at_night,_White_Desert,_Egypt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campfire_kettle_at_night,_White_Desert,_Egypt.jpg",
+      "title": "File:Campfire kettle at night, White Desert, Egypt.jpg",
+      "author": "Explore White Desert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "쌀쌀해진 사막의 밤에 피운 모닥불",
+      "location": "이집트 백사막",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        1542,
+        2048
+      ],
+      "dimensions": [
+        1205,
+        1600
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "0989bf6d3b827e8cf3372e390e4e8d5c3898e0bab71ceb51cee07a7a551878b3",
+      "slot": "CAI-2b",
+      "previousFilename": "CAI-2b_Egypt-desert-night-fire.jpg"
+    },
     "CAI-5": {
       "filename": "CAI-5_Nile-felucca-sailboat.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:FELUCCA_NILE_TRIP_(1).jpg",
@@ -874,6 +999,31 @@
       "kind": "지역 풍경",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "7a3384862bf216ff633e3a58fa008adaaa0155dc771d0d9ecef8629789c45589"
+    },
+    "NBO-2b": {
+      "filename": "NBO-2b_Kenya-Diani-beach.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Diani_Beach_02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diani_Beach_02.jpg",
+      "title": "File:Diani Beach 02.jpg",
+      "author": "Nicor",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "더운 케냐 바닷가 디아니 해변",
+      "location": "케냐 디아니",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        3488,
+        2616
+      ],
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "9017e50592e6a0902bdd60f9b99423f5ce553e6ac87716b914510ed403dccee3",
+      "slot": "NBO-2b",
+      "previousFilename": "NBO-2b_Kenya-Diani-beach.jpg"
     },
     "NBO-3": {
       "filename": "NBO-3_ugali-sukuma-wiki.jpg",
@@ -1025,6 +1175,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "6496e2acf9c9deb46fd413b4e7c4b05124be97312d869e8c004343b406d7f903"
     },
+    "SYD-2b": {
+      "filename": "SYD-2b_Uluru-dry-centre.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayers_Rock_bottom.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayers_Rock_bottom.jpg",
+      "title": "File:Ayers Rock bottom.jpg",
+      "author": "Ikiwaner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "비가 적은 오스트레일리아 내륙의 울루루",
+      "location": "오스트레일리아 노던준주",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        3214,
+        1808
+      ],
+      "dimensions": [
+        1600,
+        900
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "2ebe3f932333adafd8ad1a5e32914ae0177973c9829ddf0f7beed22b46b75dab",
+      "slot": "SYD-2b",
+      "previousFilename": "SYD-2b_Uluru-dry-centre.jpg"
+    },
     "SYD-3": {
       "filename": "SYD-3_Australian-meat-pie.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Meat_pie_from_Milang_Bakery,_South_Australia.jpg",
@@ -1174,6 +1349,31 @@
       "kind": "날씨의 한 사례",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "c066c9f59c6f438e41aa458e6826d0f9762911162426c5a0af0180e8f397623c"
+    },
+    "HNL-2b": {
+      "filename": "HNL-2b_Mauna-Kea-snow.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Winter_Snow_on_Maunakea_Hawaii_-_panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Snow_on_Maunakea_Hawaii_-_panoramio.jpg",
+      "title": "File:Winter Snow on Maunakea Hawaii - panoramio.jpg",
+      "author": "Eric Tessmer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "구름 위로 눈이 쌓인 마우나케아 꼭대기",
+      "location": "미국 하와이",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        4038,
+        2210
+      ],
+      "dimensions": [
+        1600,
+        876
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "19740d1f59e2e8869308e55e7927a68592adfc0309f2d050e9146fa041ae4599",
+      "slot": "HNL-2b",
+      "previousFilename": "HNL-2b_Mauna-Kea-snow.jpg"
     },
     "HNL-3": {
       "filename": "HNL-3_poke-bowl-Hawaii.jpg",
@@ -3575,6 +3775,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "abd33cbe56674f71ac872e72c90afba661739bd6c892cedf257c94e5c766aa3e"
     },
+    "PUS-2b": {
+      "filename": "PUS-2b_Busan-snow-day.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_snow_day_in_Busan_-_panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_snow_day_in_Busan_-_panoramio.jpg",
+      "title": "File:A snow day in Busan - panoramio.jpg",
+      "author": "Wonho E",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "눈이 내린 부산의 겨울 거리",
+      "location": "대한민국 부산",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        2592,
+        1936
+      ],
+      "dimensions": [
+        1600,
+        1195
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "b33bf8200ce76cd1ebc3337d85b954a3bc101683869d344ec6e87f569b218a04",
+      "slot": "PUS-2b",
+      "previousFilename": "PUS-2b_Busan-snow-day.jpg"
+    },
     "PUS-3": {
       "filename": "PUS-3_dwaeji-gukbap.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_2.jpg",
@@ -3700,6 +3925,56 @@
       "changes": "기존 파일 유지.",
       "sha256": "edef1d91047def93f0ca1fdb0e602024fbdbe5878278500a4f38c79c26903dbf"
     },
+    "ICN-2b": {
+      "filename": "ICN-2b_Seoul-rainy-street.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Intersection_of_Donhwamun-ro_sipil-gil_and_Supyo-ro.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intersection_of_Donhwamun-ro_sipil-gil_and_Supyo-ro.jpg",
+      "title": "File:Intersection of Donhwamun-ro sipil-gil and Supyo-ro.jpg",
+      "author": "Tristan Surtel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "장맛비에 우산을 쓴 서울 종로 거리",
+      "location": "대한민국 서울",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        5788,
+        3923
+      ],
+      "dimensions": [
+        1600,
+        1084
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "7cb3f716cacce75181173ee3f6674fd9a6fe93d53e2b9ec70460065c79224a5d",
+      "slot": "ICN-2b",
+      "previousFilename": "ICN-2b_Seoul-rainy-street.jpg"
+    },
+    "ICN-2c": {
+      "filename": "ICN-2c_Seoul-snow-park.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Heavy_snow_in_Seoul,_4_Jan._2010_-_Covered_the_park_with_snow.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heavy_snow_in_Seoul,_4_Jan._2010_-_Covered_the_park_with_snow.jpg",
+      "title": "File:Heavy snow in Seoul, 4 Jan. 2010 - Covered the park with snow.jpg",
+      "author": "Mark & Emma Hambleton & Dolan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "눈이 소복이 쌓인 서울 탑골공원",
+      "location": "대한민국 서울",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        3872,
+        2592
+      ],
+      "dimensions": [
+        1600,
+        1071
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "a0290d1d51f3c660fc06776d3345ca7567ae8ce20ba508dfdead214954560515",
+      "slot": "ICN-2c",
+      "previousFilename": "ICN-2c_Seoul-snow-park.jpg"
+    },
     "ICN-3": {
       "filename": "ICN-3_Bibimbap.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Bibimbap_6.jpg",
@@ -3824,6 +4099,31 @@
       "kind": "계절 풍경",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "664f452264135e801fd6019a18c4cfb0cd0c408af821cde52d6acf8a8a81669b"
+    },
+    "HND-2b": {
+      "filename": "HND-2b_Hokkaido-winter-lake.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Hokkaido_Komagatake_in_winter_202601.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Hokkaido_Komagatake_in_winter_202601.jpg",
+      "title": "File:Mount Hokkaido Komagatake in winter 202601.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "꽁꽁 언 호수와 눈 덮인 홋카이도의 산",
+      "location": "일본 홋카이도",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        6000,
+        3375
+      ],
+      "dimensions": [
+        1600,
+        900
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "8b5c1f36a563de3801146c5073c1455f538fefc4a7d671a77f954511ef7af6a0",
+      "slot": "HND-2b",
+      "previousFilename": "HND-2b_Hokkaido-winter-lake.jpg"
     },
     "TPE-3": {
       "filename": "TPE-3_Taiwanese-beef-noodle-soup.jpg",
@@ -4149,6 +4449,31 @@
       "kind": "날씨의 한 사례",
       "changes": "기존 파일 유지.",
       "sha256": "adf7518f918e423f08caca1840b6033f41141516cf8510be54605f29e43b730e"
+    },
+    "DEL-2b": {
+      "filename": "DEL-2b_Zanskar-snow-mountains.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Padum_Zanskar_View_From_Karsha_Oct22_A7C_03984.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padum_Zanskar_View_From_Karsha_Oct22_A7C_03984.jpg",
+      "title": "File:Padum Zanskar View From Karsha Oct22 A7C 03984.jpg",
+      "author": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "눈 덮인 산이 둘러싼 인도 북쪽 잔스카르",
+      "location": "인도 라다크",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        5713,
+        3809
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "1f1587485caa57ecaa82c9c3e949647e317802cb80f541cade07ee8c07ad3eca",
+      "slot": "DEL-2b",
+      "previousFilename": "DEL-2b_Zanskar-snow-mountains.jpg"
     },
     "DEL-3": {
       "filename": "DEL-3_Indian-curry-naan-thali.jpg",
