@@ -1507,12 +1507,15 @@ const OFFICIAL_Q = {
 OFFICIAL_Q.delhi="Incredible India official tourism video";
 OFFICIAL_Q.nairobi="Magical Kenya official tourism video";
 OFFICIAL_Q.mexico="Visit Mexico official tourism video";
+// 브레드이발소 공식 채널 본편/모음집. 제목·게시자 확인: 2026-12-04.
+const BREAD_VIDEO = {"seoul":{"id":"benVnAbL3m4","topic":"대한민국 서울 편"},"busan":{"id":"HLtWOHoUfn4","topic":"대한민국 부산 편"},"tokyo":{"id":"jzuoNuX98WQ","topic":"일본 도쿄 편"},"taipei":{"id":"pMnKF0MKcEM","topic":"대만 타이베이 편"},"beijing":{"id":"24jfiTbcVYw","topic":"중국 상하이 편"},"manila":{"id":"boBDH4KHkNo","topic":"세계여행 모음집"},"singapore":{"id":"boBDH4KHkNo","topic":"세계여행 모음집"},"delhi":{"id":"0utItgBIBSc","topic":"인도 뉴델리 편"},"istanbul":{"id":"iouRtj3DzMo","topic":"튀르키예 이스탄불 편"},"cairo":{"id":"rAX2JhnFrCo","topic":"이집트 카이로 편"},"nairobi":{"id":"boBDH4KHkNo","topic":"세계여행 모음집"},"sydney":{"id":"YU7puWwsCOc","topic":"시드니 편"},"hawaii":{"id":"F_pThY-N-tA","topic":"하와이 편"},"saopaulo":{"id":"kXkQxmEEX0o","topic":"브라질 리우데자네이루 편"},"buenos":{"id":"boBDH4KHkNo","topic":"세계여행 모음집"},"mexico":{"id":"n_wu1nOrtKI","topic":"멕시코시티 편"},"newyork":{"id":"WD0L_l7xbCc","topic":"뉴욕 편"},"ottawa":{"id":"8CSqithw20E","topic":"캐나다 밴쿠버 편"},"lisbon":{"id":"boBDH4KHkNo","topic":"세계여행 모음집"},"madrid":{"id":"Vok1V6PiRm8","topic":"마드리드 편"},"rome":{"id":"j14bDME08Q8","topic":"로마 편"},"athens":{"id":"cPc9qEC_r7Q","topic":"아테네 편"},"paris":{"id":"VvL-pm89Jxk","topic":"파리 편"},"london":{"id":"P2SpZGaNZ0o","topic":"런던 편"},"bern":{"id":"ETlYTo7oM2k","topic":"베른 편"},"berlin":{"id":"g8KoqkClUMs","topic":"베를린 편"},"copenhagen":{"id":"cNnrEeqpIRc","topic":"코펜하겐 편"},"stockholm":{"id":"boBDH4KHkNo","topic":"세계여행 모음집"}};
 const SW_Q = {busan:"한국", seoul:"한국", hawaii:"하와이", newyork:"미국", sydney:"호주", istanbul:"터키"};
 Object.keys(C).forEach(k=>{
   const d=C[k];
   d.vOfficial = YT(OFFICIAL_Q[k]);
   d.vSuper = YT("슈퍼윙스 " + (SW_Q[k] || d.nation));
-  d.vKid = YT(d.nation + " 나라 소개 어린이 초등");
+  d.vBread = "https://www.youtube.com/watch?v=" + BREAD_VIDEO[k].id;
+  d.breadTopic = BREAD_VIDEO[k].topic;
 });
 
 /* ============================================================
@@ -1945,8 +1948,8 @@ function buildPages(d,key,stampNow){
     {t:'전통 집을 살펴봐요',art:artOf(key,7,''),body:'<div class="chiprow"><span class="factchip housing-name"><i>집</i>'+esc(home.name)+'</span></div><p class="pg-text">'+home.t+'</p>'+(home.note?'<p class="housing-note">'+esc(home.note)+'</p>':'')},
     {t:'무엇이 재미있어요?',art:artOf(key,5,''),body:'<p class="pg-text">'+d.fun.t+'</p>'},
     {t:'누가 유명해요?',art:artOf(key,6,''),body:'<h4 class="person-name">'+d.who.name+'</h4><p class="pg-text">'+d.who.t+'</p><div class="chiprow">'+d.spots.map(s=>'<span class="factchip">'+s[0]+' '+s[1]+'</span>').join('')+'</div>'},
-    {t:'영상으로 더 알아봐요',art:'<div class="vidflag">'+flagOf(key,180)+'</div><div class="vidcap">'+d.nation+'</div>',body:'<p class="pg-text video-note">선생님과 함께 볼 영상을 찾아요. 검색 결과는 달라질 수 있으니, 선생님이 먼저 확인해 주세요.</p><div class="links">'+
-      [['🛩️','슈퍼윙스 관련 영상 찾기','유튜브 검색 결과',d.vSuper],['🧒','어린이 나라 소개 찾기','유튜브 검색 결과',d.vKid],['🎬','관광청 홍보 영상 찾기','공식 채널인지 확인해 주세요',d.vOfficial],['🔗',d.siteName+' 누리집','나라와 여행지 정보',d.site]].map(x=>'<a class="link" href="'+esc(x[3])+'" target="_blank" rel="noopener noreferrer"><span class="ic">'+x[0]+'</span><span class="tx"><span class="t1">'+x[1]+'</span><br><span class="t2">'+x[2]+'</span></span></a>').join('')+'</div>'}
+    {t:'영상으로 더 알아봐요',art:'<div class="vidflag">'+flagOf(key,180)+'</div><div class="vidcap">'+d.nation+'</div>',body:'<p class="pg-text video-note">브레드와 윌크의 여행 영상을 보고, 다른 관련 영상도 찾아봐요. 선생님과 함께 골라 보세요.</p><div class="links">'+
+      [['🛩️','슈퍼윙스 관련 영상 찾기','유튜브 검색 결과',d.vSuper],['🍞','브레드이발소 세계여행 보기',esc(d.breadTopic)+' · 공식 채널',d.vBread],['🎬','관광청 홍보 영상 찾기','공식 채널인지 확인해 주세요',d.vOfficial],['🔗',d.siteName+' 누리집','나라와 여행지 정보',d.site]].map(x=>'<a class="link" href="'+esc(x[3])+'" target="_blank" rel="noopener noreferrer"><span class="ic">'+x[0]+'</span><span class="tx"><span class="t1">'+x[1]+'</span><br><span class="t2">'+x[2]+'</span></span></a>').join('')+'</div>'}
   ];
 }
 
