@@ -1635,9 +1635,21 @@ function drawMapDots(){
 }
 
 function onCellClick(i){
-  if(S.rolling||S.moving||S.pendingArrival||cardScrim.classList.contains('open')||eventScrim.classList.contains('open'))return;
+  if(S.rolling||S.moving||cardScrim.classList.contains('open')||eventScrim.classList.contains('open'))return;
   const sp=BOARD[i];
   if(S.awaitingChoice){if(sp.t==='city')resolveChoice(i);return;}
+  /* 지도에 이미 어떤 나라가 떠 있을 때 (pendingArrival)
+     - 같은 나라를 다시 누르면 그림책을 연다
+     - 주사위로 도착한 나라(isLanding)는 마무리해야 차례가 넘어가므로 다른 나라로 못 간다. 대신 까닭을 알려 준다
+     - 그냥 둘러보던 중(isLanding=false)이면 다른 나라로 바로 옮겨 간다 */
+  const pending=S.pendingArrival;
+  if(pending){
+    if(sp.t==='city'&&sp.k===pending.key){openArrival();return;}
+    if(pending.isLanding){
+      say('먼저 오른쪽 아래 단추를 눌러 '+C[pending.key].nation+' 차례를 마무리해요.');
+      return;
+    }
+  }
   if(sp.t==='city')showArrival(sp.k,false,currentMapKey());
   else if(i===0)showNotice('✈️','출발','DEPARTURE','대한민국 서울에서 세계 여행을 시작해요. 주사위를 굴려 볼까요?');
   else if(i===11)showNotice('🏝️','무인도','CASTAWAY','배를 기다리며 한 번 쉬어요. '+escapeHint()+' 나오면 바로 탈출해요!');
