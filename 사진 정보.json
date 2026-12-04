@@ -3752,28 +3752,28 @@
     },
     "ICN-4": {
       "filename": "ICN-4_Hanbok.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Baek_Il.jpg",
-      "author": "KellyDoyle",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "caption": "백일을 맞아 한복을 입은 아이들",
+      "source": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Hanbok_02_(32957994181).jpg",
+      "author": "Republic of Korea / Korea.net (사진 전한)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "서울 경복궁에서 한복을 입은 사람들",
       "slot": "ICN-4",
       "previousFilename": "ICN-4_Hanbok.jpg",
-      "title": "File:Baek Il.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baek_Il.jpg",
+      "title": "File:Gyeongbokgung Hanbok 02 (32957994181).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Hanbok_02_(32957994181).jpg",
       "sourceDimensions": [
-        5712,
-        4284
+        3109,
+        4681
       ],
       "dimensions": [
-        1600,
-        1200
+        930,
+        1400
       ],
-      "action": "unchanged",
-      "location": "촬영 장소 미상",
-      "kind": "기념일 옷차림",
-      "changes": "기존 파일 유지.",
-      "sha256": "87882b761a8ebfccf2a85d30d485103bb2a41fbeea22e8bcabe1e706676b2b0e"
+      "action": "replaced",
+      "location": "대한민국 서울",
+      "kind": "전통 옷차림",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "a900f24babdc3b04d364e6d615efceb661ceea26e5e4e5422c40bd72ba575398"
     },
     "HND-5": {
       "filename": "HND-5_Japanese-matsuri-festival.jpg",
