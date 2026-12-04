@@ -14,6 +14,8 @@ OUT = ROOT / "dist"
 GAME = "부루마블 세계여행.html"
 PUBLIC_FILES = [GAME, "guide.html", "favicon.svg", "share-preview.png",
                 "부루마블 사진 목록.html", "사진 출처.md", "사진 정보.json"]
+# CODE-<page>, optionally with a b/c/d suffix for extra photos on the same page.
+SLOT_RE = re.compile(r"^([A-Z]{3})-([1-7])([b-d]?)$")
 
 
 def json_constant(source, name):
@@ -28,10 +30,16 @@ def main():
     photos = json_constant(source, "PHOTO")
     metadata = json_constant(source, "PHOTO_META")
     recorded = json.loads((ROOT / "사진 정보.json").read_text(encoding="utf-8-sig"))["photos"]
-    codes = {slot.split("-")[0] for slot in photos}
-    expected_slots = {f"{code}-{page}" for code in codes for page in range(1, 8)}
-    if len(codes) != 28 or set(photos) != expected_slots or set(photos) != set(metadata) or metadata != recorded:
-        raise ValueError("Game and photo attribution records must agree for all 196 photos (7 per destination)")
+    # Every destination keeps its 7 base slots (CODE-1 .. CODE-7). A page may carry
+    # extra photos named CODE-<page><b|c|d>, shown behind the in-page arrows, so that a
+    # page whose text says two or three things can show each of them.
+    codes = {SLOT_RE.match(slot).group(1) for slot in photos if SLOT_RE.match(slot)}
+    base_slots = {f"{code}-{page}" for code in codes for page in range(1, 8)}
+    unknown = {slot for slot in photos if not SLOT_RE.match(slot)}
+    if len(codes) != 28 or unknown or not base_slots <= set(photos):
+        raise ValueError("Every destination needs its 7 base photos, and extras must be named CODE-<page><b|c|d>")
+    if set(photos) != set(metadata) or metadata != recorded:
+        raise ValueError("Game and photo attribution records must agree for all photos")
     for slot, filename in photos.items():
         path = ROOT / filename
         if path.resolve().parent != ROOT or path.suffix.lower() != ".jpg":

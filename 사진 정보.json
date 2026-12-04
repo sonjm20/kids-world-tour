@@ -375,31 +375,6 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "d1f0f57c382febef0b693966e58d68f1f4ad6adfdd08866cd4e37cd04cb1878b"
     },
-    "MNL-2": {
-      "filename": "MNL-2_Philippines-tropical-storm.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Manila_Philippines_Tropical-storm-over-Pasig-River-01.jpg",
-      "author": "CEphoto, Uwe Aranas",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "caption": "폭풍이 다가오는 마닐라의 하늘",
-      "slot": "MNL-2",
-      "previousFilename": "MNL-2_Philippines-tropical-storm.jpg",
-      "title": "File:Manila Philippines Tropical-storm-over-Pasig-River-01.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manila_Philippines_Tropical-storm-over-Pasig-River-01.jpg",
-      "sourceDimensions": [
-        4078,
-        2661
-      ],
-      "dimensions": [
-        1600,
-        1044
-      ],
-      "action": "unchanged",
-      "location": "필리핀 마닐라",
-      "kind": "날씨의 한 사례",
-      "changes": "기존 파일 유지.",
-      "sha256": "2cc9019833e3d5eaa25b5f9208f948462d66bebeff238f889e15f5d38ec93813"
-    },
     "MNL-6": {
       "filename": "MNL-6_Manny-Pacquiao-portrait.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Manny_Pacquiao_with_Harry_Reid_and_Daniel_Inouye_(cropped).jpg",
@@ -3949,6 +3924,81 @@
       "kind": "장소",
       "changes": "기존 파일 유지.",
       "sha256": "d272ee003913207438c03b95defbab09ba680426cec57799041dda97bb78914f"
+    },
+    "MNL-2": {
+      "filename": "MNL-2_Manila-coconut-trees.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coconut_trees_(roxas_blvd.,_malate,_manila;_2014-10-25).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_trees_(roxas_blvd.,_malate,_manila;_2014-10-25).jpg",
+      "title": "File:Coconut trees (roxas blvd., malate, manila; 2014-10-25).jpg",
+      "author": "Patrick Roque",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "야자나무가 자라는 따뜻한 마닐라 바닷가 큰길",
+      "location": "필리핀 마닐라",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        3648,
+        2736
+      ],
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "22af23159489fde91048c6f35b843fadaf8f86eec88d7889a98a79d1d78d7dff",
+      "slot": "MNL-2",
+      "previousFilename": "MNL-2_Manila-coconut-trees.jpg"
+    },
+    "MNL-2b": {
+      "filename": "MNL-2b_Philippines-tropical-storm.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manila_Philippines_Tropical-storm-over-Pasig-River-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "폭풍이 다가오는 마닐라의 하늘",
+      "slot": "MNL-2b",
+      "previousFilename": "MNL-2_Philippines-tropical-storm.jpg",
+      "title": "File:Manila Philippines Tropical-storm-over-Pasig-River-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manila_Philippines_Tropical-storm-over-Pasig-River-01.jpg",
+      "sourceDimensions": [
+        4078,
+        2661
+      ],
+      "dimensions": [
+        1600,
+        1044
+      ],
+      "action": "unchanged",
+      "location": "필리핀 마닐라",
+      "kind": "날씨의 한 사례",
+      "changes": "기존 파일 유지.",
+      "sha256": "2cc9019833e3d5eaa25b5f9208f948462d66bebeff238f889e15f5d38ec93813"
+    },
+    "MNL-2c": {
+      "filename": "MNL-2c_Benguet-mountains-mist.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mountains_And_Mist_(118676755).jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountains_And_Mist_(118676755).jpeg",
+      "title": "File:Mountains And Mist (118676755).jpeg",
+      "author": "Jb Lardizabal",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "구름이 걸린 벵게트의 높은 산",
+      "location": "필리핀 벵게트",
+      "kind": "날씨의 한 사례",
+      "sourceDimensions": [
+        2048,
+        1155
+      ],
+      "dimensions": [
+        1600,
+        902
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "cf6df26312317f9f3a669b419a3f1e7e33ba1e689d7a25ca46086e6a27e2faf6",
+      "slot": "MNL-2c",
+      "previousFilename": "MNL-2c_Benguet-mountains-mist.jpg"
     },
     "MNL-3": {
       "filename": "MNL-3_halo-halo-dessert.jpg",
