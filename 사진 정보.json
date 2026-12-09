@@ -2901,13 +2901,38 @@
       "sha256": "86cd147b44d85b678263d184e8e9320155623b7a03d622874c5b1e96a8e86da0"
     },
     "CDG-4": {
-      "filename": "CDG-4_Breton-mariniere-stripes.jpg",
+      "filename": "CDG-4_Breton-traditional-costume.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_de_Cornouaille_2015_-_D%C3%A9fil%C3%A9_en_f%C3%AAte_-_09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_de_Cornouaille_2015_-_D%C3%A9fil%C3%A9_en_f%C3%AAte_-_09.jpg",
+      "title": "File:Festival de Cornouaille 2015 - Défilé en fête - 09.jpg",
+      "author": "Kergourlay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "캥페르 축제 행렬의 브르타뉴 전통 옷",
+      "location": "프랑스 브르타뉴 캥페르",
+      "kind": "전통 옷차림",
+      "sourceDimensions": [
+        3456,
+        2304
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "action": "added",
+      "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "f0e0eee2239beb67988a6b330d09ce8cebbac8a0409ff33ef56e9e7140290838",
+      "slot": "CDG-4",
+      "previousFilename": "CDG-4_Breton-traditional-costume.jpg"
+    },
+    "CDG-4b": {
+      "filename": "CDG-4b_Breton-mariniere-stripes.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Man_in_marini%C3%A8re_with_child.jpg",
       "author": "DimiTalen",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "caption": "파리 디즈니랜드에서 본 줄무늬 마리니에르",
-      "slot": "CDG-4",
+      "caption": "줄무늬 옷 마리니에르. 파리 디즈니랜드에서 찍었어요.",
+      "slot": "CDG-4b",
       "previousFilename": "CDG-4_Breton-mariniere-stripes.jpg",
       "title": "File:Man in marinière with child.jpg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Man_in_marini%C3%A8re_with_child.jpg",
