@@ -40,6 +40,21 @@ def main():
         raise ValueError("Every destination needs its 7 base photos, and extras must be named CODE-<page><b|c|d>")
     if set(photos) != set(metadata) or metadata != recorded:
         raise ValueError("Game and photo attribution records must agree for all photos")
+    extra = json_constant(source, "EXTRA_PEOPLE")
+    expected = {slot for slot in photos if re.fullmatch(r"[A-Z]{3}-6[bc]", slot)}
+    if set(extra) != expected or any(f"{code}-6b" not in extra or f"{code}-6d" in photos for code in codes):
+        raise ValueError("Every destination needs 2 or 3 matched person profiles")
+    if any(not all(item.get(k) for k in ("name", "t", "url")) for item in extra.values()):
+        raise ValueError("Incomplete person profile")
+    atlas = json_constant(source, "ATLAS")
+    shapes = json_constant(source, "OUTLINES")
+    if len(atlas["rows"]) != 26 or set(atlas["rows"]) != set(shapes):
+        raise ValueError("Check the countries in the statistical comparison")
+    for row in atlas["rows"].values():
+        for metric in ("area", "pop", "density", "gdp", "gni"):
+            value, rank = row[metric]
+            if value <= 0 or not 1 <= rank <= atlas["total"][metric]:
+                raise ValueError("Invalid country value or rank")
     for slot, filename in photos.items():
         path = ROOT / filename
         if path.resolve().parent != ROOT or path.suffix.lower() != ".jpg":
