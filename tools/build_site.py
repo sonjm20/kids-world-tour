@@ -40,6 +40,20 @@ def main():
         raise ValueError("Every destination needs its 7 base photos, and extras must be named CODE-<page><b|c|d>")
     if set(photos) != set(metadata) or metadata != recorded:
         raise ValueError("Game and photo attribution records must agree for all photos")
+    topics = json_constant(source, "TOPICS")
+    if topics != json.loads((ROOT / "사진 정보.json").read_text(encoding="utf-8-sig"))["topics"]:
+        raise ValueError("The teaching notes and photo records differ")
+    if set(topics) != {slot for slot in photos if slot[4] in "2347"}:
+        raise ValueError("Every weather, food, clothing and housing photo needs a matching example")
+    for code in codes:
+        for topic in "2347":
+            key = f"{code}-{topic}"
+            slots = [key + suffix for suffix in ("", "b", "c", "d") if key + suffix in topics]
+            names = {topics[k]["name"] for k in slots}
+            if not 2 <= len(slots) <= 3 or len(names) != len(slots) or slots[1] != key + "b":
+                raise ValueError("Check examples for " + key)
+            if any(not topics[k].get("t") and not k.endswith("-7") for k in slots):
+                raise ValueError("Missing description in " + key)
     extra = json_constant(source, "EXTRA_PEOPLE")
     expected = {slot for slot in photos if re.fullmatch(r"[A-Z]{3}-6[bc]", slot)}
     if set(extra) != expected or any(f"{code}-6b" not in extra or f"{code}-6d" in photos for code in codes):

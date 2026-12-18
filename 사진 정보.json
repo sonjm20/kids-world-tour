@@ -150,6 +150,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "90ed7af1347210153767deb8c82eb11d4990277dc558751c0e187c393a14818f"
     },
+    "HND-3b": {
+      "filename": "HND-3b_Ramen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+      "title": "File:Shoyu Ramen（Tokyo Ramen） - 01.jpg",
+      "author": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "간장으로 맛을 낸 도쿄식 라멘",
+      "location": "일본 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3299,
+        2474
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "61067673ef0b807e48696fd3e50d509bf503babfeca404c44313897d2be2f005",
+      "slot": "HND-3b",
+      "previousFilename": "HND-3b_Ramen.jpg"
+    },
     "HND-4": {
       "filename": "HND-4_kimono-woman.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:A_Japanese_woman_wearing_a_Kimono_and_Japanese_traditional_garden.jpg",
@@ -174,6 +199,31 @@
       "kind": "옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "2695bc73fb66037984b4c9531f573bbc00b83aa7958b77f079367e575d8e9da7"
+    },
+    "HND-4b": {
+      "filename": "HND-4b_Yukata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Himeji_Yukata_Matsuri_2009p1_006.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himeji_Yukata_Matsuri_2009p1_006.jpg",
+      "title": "File:Himeji Yukata Matsuri 2009p1 006.jpg",
+      "author": "Corpse Reviver",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "히메지 유카타 축제의 옷차림",
+      "location": "일본 히메지",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1944,
+        2592
+      ],
+      "dimensions": [
+        1012,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "f5b2bffdcdbf65e1489c05163be18ce15ca11bfa12582a965c17801384f3fd60",
+      "slot": "HND-4b",
+      "previousFilename": "HND-4b_Yukata.jpg"
     },
     "HND-6": {
       "filename": "HND-6_Ghibli-Museum-Mitaka.jpg",
@@ -424,6 +474,31 @@
       "kind": "축제 옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "5421c06cbd73e0e283e24712ffd04e8f3ec95409109de8f5d3530cd17ef2e067"
+    },
+    "TPE-4b": {
+      "filename": "TPE-4b_Hakka-blouse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%B7%AF%E9%97%9C_%E5%AE%A2%E5%AE%B6%E8%97%8D%E8%A1%AB.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%B7%AF%E9%97%9C_%E5%AE%A2%E5%AE%B6%E8%97%8D%E8%A1%AB.jpg",
+      "title": "File:大路關 客家藍衫.jpg",
+      "author": "저작자 미상",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%B7%AF%E9%97%9C_%E5%AE%A2%E5%AE%B6%E8%97%8D%E8%A1%AB.jpg",
+      "caption": "전통 옷을 입은 대만 하카 여성들의 옛 사진",
+      "location": "대만",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1025,
+        737
+      ],
+      "dimensions": [
+        1025,
+        737
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "5f0d0d335813d8c5142a4845403d82e39c0dbddb0f12f32ab5c945cb85721d49",
+      "slot": "TPE-4b",
+      "previousFilename": "TPE-4b_Hakka-blouse.jpg"
     },
     "PEK-1": {
       "filename": "PEK-1_Great-Wall-of-China.jpg",
@@ -725,6 +800,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "d32d7c02b0de58c4b8c121a26df0c8e5a84edebe2e37ff602a8323d4b8c1377a"
     },
+    "SIN-4b": {
+      "filename": "SIN-4b_Kebaya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kebaya_from_Singapore_ca_1950s_IMG_9860_singapore_peranakan_museum.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kebaya_from_Singapore_ca_1950s_IMG_9860_singapore_peranakan_museum.jpg",
+      "title": "File:Kebaya from Singapore ca 1950s IMG 9860 singapore peranakan museum.jpg",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "싱가포르 페라나칸의 자수 케바야",
+      "location": "싱가포르 복식 전시물",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        3024,
+        4032
+      ],
+      "dimensions": [
+        1012,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "4f004662b627f5b329b1af04e2d3ad2ff8ee80596572ef9ee4bc64d70b8f96a7",
+      "slot": "SIN-4b",
+      "previousFilename": "SIN-4b_Kebaya.jpg"
+    },
     "SIN-5": {
       "filename": "SIN-5_Gardens-by-the-Bay-night.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Gardens_by_the_Bay,_Marina_Bay,_Singapur,_2023-08-19,_DD_26-28_HDR.jpg",
@@ -799,6 +899,31 @@
       "kind": "옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "45ce2cd7d1cee66204a6c7ce8dd0c0a3bd7bc7fd8d6d0d7a980fef616470c021"
+    },
+    "DEL-4b": {
+      "filename": "DEL-4b_Dhoti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:An_Indian_dancer_in_dhoti,_wrapped_around_his_waist.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Indian_dancer_in_dhoti,_wrapped_around_his_waist.jpg",
+      "title": "File:An Indian dancer in dhoti, wrapped around his waist.jpg",
+      "author": "bhisham pratap padha from Jammu, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "도티를 두르고 춤추는 무용수",
+      "location": "인도 전통춤 공연",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        3000,
+        2000
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "b21e410f94fc8c61d0921e3f84d3d93d6f8201d0a2d2f47dd3b7fbb322044f62",
+      "slot": "DEL-4b",
+      "previousFilename": "DEL-4b_Dhoti.jpg"
     },
     "DEL-6": {
       "filename": "DEL-6_Mahatma-Gandhi-statue.jpg",
@@ -950,6 +1075,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "d62aeb70a8c297722a31ae018d914130ac82a5e9859ab2e24d6b820a17d1a62f"
     },
+    "IST-4b": {
+      "filename": "IST-4b_Fez.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fez.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fez.jpg",
+      "title": "File:Fez.jpg",
+      "author": "Édouard Hue ( User:EdouardHue )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "검은 술이 달린 빨간 페스",
+      "location": "오스만 시대에 쓰인 모자의 예",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        5760,
+        4320
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "b3e7eac6256969de71b30f7384e2679b320440db5783950eddd3226f66804588",
+      "slot": "IST-4b",
+      "previousFilename": "IST-4b_Fez.jpg"
+    },
     "IST-6": {
       "filename": "IST-6_Ataturk-statue.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Atat%C3%BCrk,_Kayseri.jpg",
@@ -1025,6 +1175,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "e1a4570cbe07784a8ed875171e34edc1f019068c23f3297bd505091d4e102626"
     },
+    "CAI-3b": {
+      "filename": "CAI-3b_Cairo-ful-medames.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Breakfast_in_Cairo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breakfast_in_Cairo.jpg",
+      "title": "File:Breakfast in Cairo.jpg",
+      "author": "H. Hakan Atik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "카이로의 아침 식탁에 오른 풀 메다메스와 빵",
+      "location": "이집트 카이로",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3120,
+        4160
+      ],
+      "dimensions": [
+        1012,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "618387c11e7922c2bfbd2dce4fe5a0b6d1b4e8510edce90ad3cf2a1e9a29ea15",
+      "slot": "CAI-3b",
+      "previousFilename": "CAI-3b_Cairo-ful-medames.jpg"
+    },
     "CAI-4": {
       "filename": "CAI-4_Egyptian-jellabiya.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Egypt_(Luxor)_Another_Egyptian_man_with_traditional_dress_named_jellabiya_(26321884786).jpg",
@@ -1049,6 +1224,31 @@
       "kind": "옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "453861c306c140464dff3fc0e6dbea2517147a10fc5be3958375fbe59acaf97f"
+    },
+    "CAI-4b": {
+      "filename": "CAI-4b_Nefertiti-crown.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+      "title": "File:Nofretete Neues Museum.jpg",
+      "author": "Philip Pikart",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "고대 이집트 네페르티티 왕비의 흉상과 관",
+      "location": "독일 베를린 신박물관 소장",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1282,
+        1877
+      ],
+      "dimensions": [
+        922,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "fef05b5cba80938175272cb6f856f91fd8e7b806c1ca68b475dc504f62ec1eb5",
+      "slot": "CAI-4b",
+      "previousFilename": "CAI-4b_Nefertiti-crown.jpg"
     },
     "CAI-1": {
       "filename": "CAI-1_Giza-pyramids-sphinx.jpg",
@@ -1300,6 +1500,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "81371503348d2061249ace9517441d0cad2d2895d9ea68214b3b1cf394c8813b"
     },
+    "NBO-3b": {
+      "filename": "NBO-3b_Mandazi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
+      "title": "File:Bowl of mandazi.jpg",
+      "author": "The original uploader was ChildofMidnight at English Wikipedia .",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "나이로비에서 차린 노릇한 만다지",
+      "location": "케냐 나이로비",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        576,
+        384
+      ],
+      "dimensions": [
+        576,
+        384
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "6eae6e4eacd22bba8d52f414154284d8b5bfdc7bcf6c8f62f014cc0b786a31ff",
+      "slot": "NBO-3b",
+      "previousFilename": "NBO-3b_Mandazi.jpg"
+    },
     "NBO-4": {
       "filename": "NBO-4_Maasai-red-shuka.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Kenya_Masaai_tribe_dress.jpg",
@@ -1324,6 +1549,31 @@
       "kind": "공동체 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "260b5c1ee374aab0bbf6f3cd233eaaa0d563740d8e97d730dfeae1b8c81a2772"
+    },
+    "NBO-4b": {
+      "filename": "NBO-4b_Kanga.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanga,_Tanzania,_2011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanga,_Tanzania,_2011.jpg",
+      "title": "File:Kanga, Tanzania, 2011.jpg",
+      "author": "Gavrosh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "테두리와 글귀가 있는 동아프리카의 캉가",
+      "location": "탄자니아 다르에스살람에서 찍은 예",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1890,
+        1181
+      ],
+      "dimensions": [
+        1280,
+        800
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "0c1d7f1361d70a81e344fa4e255e3addddc3ed10a4d593882fc5aeebb74fdf6c",
+      "slot": "NBO-4b",
+      "previousFilename": "NBO-4b_Kanga.jpg"
     },
     "NBO-5": {
       "filename": "NBO-5_Kenya-safari-elephants.jpg",
@@ -1500,6 +1750,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "0ac581cfbac1586a5a7e7347631e88813623ccb53f9e32122d66888eb39e3d1b"
     },
+    "SYD-3b": {
+      "filename": "SYD-3b_Anzac-biscuits.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ANZAC_biscuits_(14_April_2006).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ANZAC_biscuits_(14_April_2006).jpg",
+      "title": "File:ANZAC biscuits (14 April 2006).jpg",
+      "author": "me ( w:User:pfctdayelise )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "caption": "갓 구운 앤잭 비스킷",
+      "location": "오스트레일리아와 뉴질랜드의 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        2304,
+        1712
+      ],
+      "dimensions": [
+        1280,
+        951
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "55711bea5be502e1d558d3ba0b79d972e92ffdd296f0dcce93f456679b1c9d0e",
+      "slot": "SYD-3b",
+      "previousFilename": "SYD-3b_Anzac-biscuits.jpg"
+    },
     "SYD-4": {
       "filename": "SYD-4_Akubra-outback-hat.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:A_young_man_in_an_Akubra_hat_(31523078262).jpg",
@@ -1524,6 +1799,31 @@
       "kind": "역사 속 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "db1af390980f3a5e6a5810c0123daef9c75641f218f70dd2f65935f6e3bbd827"
+    },
+    "SYD-4b": {
+      "filename": "SYD-4b_Ceremonial-slouch-hat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Australian_Army_ceremonial_slouch_hat.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Army_ceremonial_slouch_hat.png",
+      "title": "File:Australian Army ceremonial slouch hat.png",
+      "author": "Kommando at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Australian_Army_ceremonial_slouch_hat.png",
+      "caption": "챙 한쪽을 올린 오스트레일리아 군인의 행사 모자",
+      "location": "오스트레일리아 군복 자료",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1669,
+        1086
+      ],
+      "dimensions": [
+        1280,
+        833
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "86a1b1ba9d28a6245bc4d7a75d033d5fda45a70ff31aeb6f432203f62b51608d",
+      "slot": "SYD-4b",
+      "previousFilename": "SYD-4b_Ceremonial-slouch-hat.jpg"
     },
     "SYD-5": {
       "filename": "SYD-5_koala-eucalyptus.jpg",
@@ -1700,6 +2000,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "24d699d1ae966eed19aa36c70fdd49fe10953aaaff94d25614c76bbe0524aaf8"
     },
+    "HNL-3b": {
+      "filename": "HNL-3b_Loco-moco.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Loco_Moco_at_Ethel%27s_Grill,_Honolulu,_Hawaii.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loco_Moco_at_Ethel%27s_Grill,_Honolulu,_Hawaii.jpg",
+      "title": "File:Loco Moco at Ethel's Grill, Honolulu, Hawaii.jpg",
+      "author": "Zheng Zhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "달걀 프라이를 얹은 로코모코",
+      "location": "미국 하와이 호놀룰루",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3769,
+        2827
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "203558e8ea9c3f1c403c672fec9d86402d8c538f2f50a3c1efbf5aed8fa4ef92",
+      "slot": "HNL-3b",
+      "previousFilename": "HNL-3b_Loco-moco.jpg"
+    },
     "HNL-4": {
       "filename": "HNL-4_aloha-shirt-lei.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:RepDiamondGarcia.jpg",
@@ -1724,6 +2049,31 @@
       "kind": "행사 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "9e02aa550baa51198e89382fe57d96ac6a735cd96936f167d6c45f411dc71499"
+    },
+    "HNL-4b": {
+      "filename": "HNL-4b_Flower-lei.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lei_pikake.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lei_pikake.jpg",
+      "title": "File:Lei pikake.jpg",
+      "author": "Sanba38",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "하얀 피카케 꽃을 엮은 레이",
+      "location": "하와이의 꽃 장식",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1024,
+        768
+      ],
+      "dimensions": [
+        1024,
+        768
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "e7d3a600adf2307e0291325a92fd5f440f1c9c6896cd29f5920ca2d1b4cb4781",
+      "slot": "HNL-4b",
+      "previousFilename": "HNL-4b_Flower-lei.jpg"
     },
     "HNL-5": {
       "filename": "HNL-5_hula-dance-Hawaii.jpg",
@@ -1850,6 +2200,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "166a82223a4c94b65ce11a76b9edc679c6dc0431d4e53bbb0db9852195e89d1f"
     },
+    "GRU-2b": {
+      "filename": "GRU-2b_Southern-Brazil-frost.jpg",
+      "title": "File:Geada Macro DanielGP.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Geada_Macro_DanielGP.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geada_Macro_DanielGP.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Danielgp",
+      "caption": "브라질 남쪽에서 풀잎에 하얗게 내린 서리",
+      "location": "브라질 히우그란지두술주",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        1853,
+        1204
+      ],
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "bec550bf9b40c2a3fb670329b37c2cb8309f17f66a02dd961766ba49350a99ba",
+      "slot": "GRU-2b",
+      "previousFilename": "GRU-2b_Southern-Brazil-frost.jpg"
+    },
     "GRU-3": {
       "filename": "GRU-3_churrasco-brazilian-barbecue.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Churrasco_carioca.jpg",
@@ -1875,6 +2250,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "9074a5aa927db187557ddf65f003d8429b87d73574a786569fa20e483a4091e9"
     },
+    "GRU-3b": {
+      "filename": "GRU-3b_Feijoada.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fejuca.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fejuca.png",
+      "title": "File:Fejuca.png",
+      "author": "i",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "밥과 반찬을 곁들인 브라질식 페이조아다",
+      "location": "브라질 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        480,
+        640
+      ],
+      "dimensions": [
+        480,
+        640
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "7e07fddcc1075bbfef7a3cdd35b3e91e702e47393137a8b83904453111a72c9d",
+      "slot": "GRU-3b",
+      "previousFilename": "GRU-3b_Feijoada.jpg"
+    },
     "GRU-4": {
       "filename": "GRU-4_Rio-carnival-costume.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Clube_de_Frevo_Carnavalesco_P%C3%A1s_Douradas,_Carnaval_do_Rio_de_Janeiro,_1967.jpg",
@@ -1899,6 +2299,31 @@
       "kind": "옛 축제 기록",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "6ac358fa5d7232979e26d0820b909d76c1a4cfced4c730e99be3053a6faf59e9"
+    },
+    "GRU-4b": {
+      "filename": "GRU-4b_Baiana-dress.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bahianat%C3%ADpica.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bahianat%C3%ADpica.JPG",
+      "title": "File:Bahianatípica.JPG",
+      "author": "Jofrigerio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "살바도르에서 본 바이아나 옷차림",
+      "location": "브라질 바이아주 살바도르",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1080,
+        1920
+      ],
+      "dimensions": [
+        759,
+        1349
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "a909ea21e99a4890251c1576ad28481c713af92067faf4c6c65b50b1975a941e",
+      "slot": "GRU-4b",
+      "previousFilename": "GRU-4b_Baiana-dress.jpg"
     },
     "GRU-5": {
       "filename": "GRU-5_samba-parade-capoeira.jpg",
@@ -2025,6 +2450,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "e181325d6ee6030b74924a5ad2ea6e1955ae08b4151f8a805881ead4a60200c6"
     },
+    "EZE-2b": {
+      "filename": "EZE-2b_Misiones-forest.jpg",
+      "title": "File:Paisajes del Salto Cuña Pirú en el municipio de Ruiz de Montoya en plena selva misionera.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Paisajes_del_Salto_Cu%C3%B1a_Pir%C3%BA_en_el_municipio_de_Ruiz_de_Montoya_en_plena_selva_misionera.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paisajes_del_Salto_Cu%C3%B1a_Pir%C3%BA_en_el_municipio_de_Ruiz_de_Montoya_en_plena_selva_misionera.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Horacio Cambeiro",
+      "caption": "아르헨티나 북쪽 미시오네스주의 푸른 숲과 물길",
+      "location": "아르헨티나 미시오네스주",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        4032,
+        2268
+      ],
+      "dimensions": [
+        1600,
+        900
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "509ad73c2ff09760a0d40999417bb6fbe9cf916a86e5164dd2c58f5558cc8787",
+      "slot": "EZE-2b",
+      "previousFilename": "EZE-2b_Misiones-forest.jpg"
+    },
     "EZE-3": {
       "filename": "EZE-3_asado-argentina-mate.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Asado_(argentine_meat)_2019.jpg",
@@ -2050,6 +2500,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "d9243cc43780907beb6a775bbb82b0fdfa6fd385a7426cb910094d57c5e3966c"
     },
+    "EZE-3b": {
+      "filename": "EZE-3b_Empanadas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fried_Argentine_beef_empanadas_served_on_a_tray.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_Argentine_beef_empanadas_served_on_a_tray.jpg",
+      "title": "File:Fried Argentine beef empanadas served on a tray.jpg",
+      "author": "Horacio Cambeiro",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "소고기를 넣고 튀긴 아르헨티나식 엠파나다",
+      "location": "아르헨티나 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3888,
+        2626
+      ],
+      "dimensions": [
+        1280,
+        865
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "a46b2e12703f9b2a7fc51c702185d64e425bdfdf44bafbc17652301f17fcd9e2",
+      "slot": "EZE-3b",
+      "previousFilename": "EZE-3b_Empanadas.jpg"
+    },
     "EZE-4": {
       "filename": "EZE-4_gaucho-argentina.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Gaucho_en_la_ciudad.jpg",
@@ -2074,6 +2549,31 @@
       "kind": "전통 옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "ecc37d8228d85da76f46604440a3947bc72c261d6e9daf9ee7568f7016095684"
+    },
+    "EZE-4b": {
+      "filename": "EZE-4b_Poncho.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Poncho_argentino.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poncho_argentino.jpg",
+      "title": "File:Poncho argentino.jpg",
+      "author": "magical-world",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "붉은 판초를 걸친 살타의 가우초들",
+      "location": "아르헨티나 살타",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1280,
+        859
+      ],
+      "dimensions": [
+        1280,
+        859
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "98b98576a1b1a12015cb6d103a8b7d90b466732bfa46b88c8e64f77b8cd4ab09",
+      "slot": "EZE-4b",
+      "previousFilename": "EZE-4b_Poncho.jpg"
     },
     "EZE-5": {
       "filename": "EZE-5_La-Boca-Caminito-tango.jpg",
@@ -2200,6 +2700,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "a0547f43b306c37810da2a86b32b39abb5b5906e37d99d5da2d2c9644e924732"
     },
+    "MEX-2b": {
+      "filename": "MEX-2b_Misol-Ha-waterfall.jpg",
+      "title": "File:Misol-Há Waterfall.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Misol-H%C3%A1_Waterfall.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misol-H%C3%A1_Waterfall.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Jorge Mori",
+      "caption": "멕시코 남쪽의 울창한 숲과 미솔하 폭포",
+      "location": "멕시코 치아파스주",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        3972,
+        2972
+      ],
+      "dimensions": [
+        1600,
+        1198
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "2b9780f0a50f136254b20078e9a5d5d3461997699e4a4de878ac706dcbe64783",
+      "slot": "MEX-2b",
+      "previousFilename": "MEX-2b_Misol-Ha-waterfall.jpg"
+    },
     "MEX-3": {
       "filename": "MEX-3_tacos-al-pastor.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Al_pastor_tacos_(34965815632).jpg",
@@ -2225,6 +2750,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "9143b5ae6683b377e4c891fa95e1647deaca7333a95c10a094558a2fd3bd5f3b"
     },
+    "MEX-3b": {
+      "filename": "MEX-3b_Tamal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg",
+      "title": "File:Tamal oaxaqueño.jpg",
+      "author": "Georgina Meneses",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "닭고기를 넣은 오아하카식 타말",
+      "location": "멕시코 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        1155,
+        1294
+      ],
+      "dimensions": [
+        1155,
+        1294
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "ad86ddce76db080fb9d05f8e025bb63b58f9193a695e16ad340dae14282d55ee",
+      "slot": "MEX-3b",
+      "previousFilename": "MEX-3b_Tamal.jpg"
+    },
     "MEX-4": {
       "filename": "MEX-4_sombrero-charro.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Sombrero_Charro.jpg",
@@ -2249,6 +2799,31 @@
       "kind": "전통 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "485d6a0f24e1e7b38add447ff54912a01bd7b67c671a1bac12a4f9cc0fa30df2"
+    },
+    "MEX-4b": {
+      "filename": "MEX-4b_Huipil.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Huipil_de_Santa_Mar%C3%ADa_Yucunicoco.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huipil_de_Santa_Mar%C3%ADa_Yucunicoco.jpg",
+      "title": "File:Huipil de Santa María Yucunicoco.jpg",
+      "author": "Photo: Nosferattus ; garment: unknown",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Huipil_de_Santa_Mar%C3%ADa_Yucunicoco.jpg",
+      "caption": "오아하카주 산타마리아 유쿠니코코의 우이필",
+      "location": "멕시코 오아하카 직물박물관",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        3024,
+        3024
+      ],
+      "dimensions": [
+        1280,
+        1280
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "b0d3b62dc656a53fb55bd0054f0d0fb62d98e54beacc6d38f65d2400bc69a483",
+      "slot": "MEX-4b",
+      "previousFilename": "MEX-4b_Huipil.jpg"
     },
     "MEX-5": {
       "filename": "MEX-5_Day-of-the-Dead-Mexico.jpg",
@@ -2375,6 +2950,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "0d4727d81f85f9c6a02bbb0c2e70173cd70cdba3bdc51df45349d2032a3126c4"
     },
+    "JFK-2b": {
+      "filename": "JFK-2b_Central-Park-summer.jpg",
+      "title": "File:New York City (New York, USA), Central Park -- 2012 -- 6731.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Central_Park_--_2012_--_6731.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Central_Park_--_2012_--_6731.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Dietmar Rabich",
+      "caption": "한여름 뉴욕 센트럴 파크에서 배를 타는 사람들",
+      "location": "미국 뉴욕",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        5184,
+        3456
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "c812ad2b3a09e5e5ac65666f2f6b2f93798dc906990deebaaee3533399798d6d",
+      "slot": "JFK-2b",
+      "previousFilename": "JFK-2b_Central-Park-summer.jpg"
+    },
     "JFK-3": {
       "filename": "JFK-3_New-York-pizza-slice.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Paulie_Gee%27s_Slice_Shop_(35386).jpg",
@@ -2400,6 +3000,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "3f470139c1f6b2d947008026e4cdda720e5f1afa87e375e6e328bfb91787ca6d"
     },
+    "JFK-3b": {
+      "filename": "JFK-3b_Bagel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg",
+      "title": "File:Bagel with sesame 3.jpg",
+      "author": "Shisma",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "참깨를 뿌린 베이글",
+      "location": "여러 나라에서 볼 수 있는 빵",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        4032,
+        3024
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "1bdeffba5d2f61c787945a9f71dfd244fb218681f12523faec01b8615aeed987",
+      "slot": "JFK-3b",
+      "previousFilename": "JFK-3b_Bagel.jpg"
+    },
     "JFK-4": {
       "filename": "JFK-4_denim-jeans-t-shirt-casual.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Cakrawala_Airawan.jpg",
@@ -2424,6 +3049,31 @@
       "kind": "일상 옷차림 예시",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "e6be77810efbd2dd4ce3a84fe06f583c11faf81859212416a2352ecef7ad23dc"
+    },
+    "JFK-4b": {
+      "filename": "JFK-4b_Cowboy-hat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Felthat.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felthat.jpg",
+      "title": "File:Felthat.jpg",
+      "author": "Ealdgyth",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "밝은 색 펠트로 만든 카우보이모자",
+      "location": "미국 서부의 모자 예시",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1400,
+        980
+      ],
+      "dimensions": [
+        1280,
+        896
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "d6d6c41ce57440f51401867cad91d63a83b055b63503500c1d4f622ec1da87e4",
+      "slot": "JFK-4b",
+      "previousFilename": "JFK-4b_Cowboy-hat.jpg"
     },
     "JFK-5": {
       "filename": "JFK-5_Times-Square-New-York.jpg",
@@ -2575,6 +3225,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "ecaa2b24fd255f8196339fca038bb914a7710d0ce882e916373a9025bd6246ad"
     },
+    "YOW-2b": {
+      "filename": "YOW-2b_Vancouver-summer.jpg",
+      "title": "File:Nature V City (49939268).jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nature_V_City_(49939268).jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nature_V_City_(49939268).jpeg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Priscilla Jordao",
+      "caption": "여름날 밴쿠버의 푸른 나무와 물가 풍경",
+      "location": "캐나다 밴쿠버",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        2048,
+        1536
+      ],
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "aea0a7a84276ce55f6efe3eb966988473be5124b2d5b2f00c0e3ba5b466ed619",
+      "slot": "YOW-2b",
+      "previousFilename": "YOW-2b_Vancouver-summer.jpg"
+    },
     "YOW-3": {
       "filename": "YOW-3_maple-syrup-pancake-poutine.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Pancake_with_maple_syrup_1.jpg",
@@ -2600,6 +3275,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "f30a4dca7f8439de377e3934eb9d18c4c12ca256364871a46f322a0ae53e6589"
     },
+    "YOW-3b": {
+      "filename": "YOW-3b_Poutine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_at_WIkimanian_2017_02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Food_at_WIkimanian_2017_02.jpg",
+      "title": "File:Food at WIkimanian 2017 02.jpg",
+      "author": "Camelia.boban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "몬트리올에서 차린 감자 요리 푸틴",
+      "location": "캐나다 퀘벡주 몬트리올",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        1240,
+        698
+      ],
+      "dimensions": [
+        1240,
+        698
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "80cb2f7f13e28b8cfb6f8c795fffff4b9e116f8f3221427d36d6f3618c8c6a4b",
+      "slot": "YOW-3b",
+      "previousFilename": "YOW-3b_Poutine.jpg"
+    },
     "YOW-4": {
       "filename": "YOW-4_Canada-winter-parka.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Kondiaronk_Belvedere,_Montreal_city,_Canada.jpg",
@@ -2624,6 +3324,31 @@
       "kind": "계절 옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "f7ac25afc2c91584866ce76f036eb19baa4a2473db601bfe445a766c35a6febf"
+    },
+    "YOW-4b": {
+      "filename": "YOW-4b_Arrow-sash.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ceintureflechee_Arrowsash.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceintureflechee_Arrowsash.jpg",
+      "title": "File:Ceintureflechee Arrowsash.jpg",
+      "author": "Ceinture fléchée",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "손으로 짠 화살무늬 허리띠",
+      "location": "캐나다의 전통 직물",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        750,
+        563
+      ],
+      "dimensions": [
+        750,
+        563
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "52483359034d8f4a32a01e7603a631b2906aaf74af886a76ff7687a9dad0c1e4",
+      "slot": "YOW-4b",
+      "previousFilename": "YOW-4b_Arrow-sash.jpg"
     },
     "YOW-5": {
       "filename": "YOW-5_totem-pole-Canada.jpg",
@@ -2750,6 +3475,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "7e2c964eb476efa3372ed6647d88a44ed896ff6a662a2e9239c275570bb0e8a8"
     },
+    "LIS-2b": {
+      "filename": "LIS-2b_Lisbon-winter-rain.jpg",
+      "title": "File:Lisbon Rain (40546998502).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lisbon_Rain_(40546998502).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisbon_Rain_(40546998502).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Alexander Svensson",
+      "caption": "겨울비가 내려 반짝이는 리스본의 보도",
+      "location": "포르투갈 리스본",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        6000,
+        4000
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "be0bd4880ab9c2afb38ab03b06e782714e1e8b8def15a5cc55db517999523f0c",
+      "slot": "LIS-2b",
+      "previousFilename": "LIS-2b_Lisbon-winter-rain.jpg"
+    },
     "LIS-3": {
       "filename": "LIS-3_pastel-de-nata.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
@@ -2775,6 +3525,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "adf2f12f525aa63b34edb5d69f199c331e775f8f60b121e33d39ab6895c92ecf"
     },
+    "LIS-3b": {
+      "filename": "LIS-3b_Bacalhau-a-Bras.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bacalhau_a_Bras.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacalhau_a_Bras.jpg",
+      "title": "File:Bacalhau a Bras.jpg",
+      "author": "Fpenteado at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "대구와 감자, 달걀을 섞어 만든 요리",
+      "location": "포르투갈 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        1758,
+        1080
+      ],
+      "dimensions": [
+        1280,
+        786
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "cb2a622d6bb06532fa2ba8dd46228c8378c0cee6a1618d336551e5413c0b7581",
+      "slot": "LIS-3b",
+      "previousFilename": "LIS-3b_Bacalhau-a-Bras.jpg"
+    },
     "LIS-4": {
       "filename": "LIS-4_Portuguese-traditional-costume.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Girl_in_Traditional_Costume,_Taken_in_Madeira,_by_Sarah_Angelina_Acland,_c.1910.jpg",
@@ -2799,6 +3574,31 @@
       "kind": "역사 속 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "4003f14fb61c6ffc4d1f538a313f640e2175a2c88d4e3de18637c70f152bf87c"
+    },
+    "LIS-4b": {
+      "filename": "LIS-4b_Azores-cloak.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ponta_Delgada_Museu_Carlos_Machado_-_N%C3%BAcleo_de_Santa_B%C3%A1rbara_Capote_e_Capelo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponta_Delgada_Museu_Carlos_Machado_-_N%C3%BAcleo_de_Santa_B%C3%A1rbara_Capote_e_Capelo.jpg",
+      "title": "File:Ponta Delgada Museu Carlos Machado - Núcleo de Santa Bárbara Capote e Capelo.jpg",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "카를루스 마샤두 박물관의 망토와 후드",
+      "location": "포르투갈 아조레스 제도",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        2736,
+        3648
+      ],
+      "dimensions": [
+        1012,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "c8c24c9f1e92749ea0525c61f38ac869a9178f7ff5edbc266f1a619d5adca146",
+      "slot": "LIS-4b",
+      "previousFilename": "LIS-4b_Azores-cloak.jpg"
     },
     "LIS-5": {
       "filename": "LIS-5_Lisbon-tram-28-azulejo.jpg",
@@ -2925,6 +3725,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "0c136b0d15d44a4bef66b9b12a046c325a1f64882cc10bf67c1820a645c802b4"
     },
+    "MAD-2b": {
+      "filename": "MAD-2b_Navacerrada-snow.jpg",
+      "title": "File:007124 - Puerto de Navacerrada (8395979780).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:007124_-_Puerto_de_Navacerrada_(8395979780).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:007124_-_Puerto_de_Navacerrada_(8395979780).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "M.Peinado from Alcalá de Henares, España",
+      "caption": "마드리드 근처 산에 눈이 쌓인 겨울 풍경",
+      "location": "스페인 나바세라다 고개",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        1800,
+        1200
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "6c53366576d75f5985823de23fddd6252dcbf07a753973f07a83f7739eff87a9",
+      "slot": "MAD-2b",
+      "previousFilename": "MAD-2b_Navacerrada-snow.jpg"
+    },
     "MAD-3": {
       "filename": "MAD-3_paella-valenciana.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg",
@@ -2950,6 +3775,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "43f3f71fe990695fe85bc18fb07b81bc74fe9846cdbcca119e51bcbd63fc15ee"
     },
+    "MAD-3b": {
+      "filename": "MAD-3b_Gazpacho.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno,_Playa_Burriana_(cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno,_Playa_Burriana_(cropped).jpg",
+      "title": "File:Gazpacho Malagueño con su “picaíto” - Moreno, Playa Burriana (cropped).jpg",
+      "author": "Haydn Blackey",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "채소를 곁들인 말라가식 가스파초",
+      "location": "스페인 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3273,
+        2453
+      ],
+      "dimensions": [
+        1280,
+        959
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "3a541ef76e634d452608ca2736910b09d45b719c980c6f0c6e4a28bd6b2742e7",
+      "slot": "MAD-3b",
+      "previousFilename": "MAD-3b_Gazpacho.jpg"
+    },
     "MAD-4": {
       "filename": "MAD-4_flamenco-dress.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Rueda_Flamenco_at_Victoria_Flamenco_Festival_15_(20628908942).jpg",
@@ -2974,6 +3824,31 @@
       "kind": "해외 공연 의상",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "b80dae1d99a6265cbb1783ff9f60f2c254daac61042a5be364cf9a1074734f48"
+    },
+    "MAD-4b": {
+      "filename": "MAD-4b_Fallera.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_Fallera_costume.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Fallera_costume.jpg",
+      "title": "File:Traditional Fallera costume.jpg",
+      "author": "ANGEL-ROS-DIE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "발렌시아 파야스 축제의 파예라 의상",
+      "location": "스페인 발렌시아",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        2339,
+        3543
+      ],
+      "dimensions": [
+        891,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "6a9c7de05e3327597764fb084326ed3ead7ab5ead5f6120bdad7ad8be44588cb",
+      "slot": "MAD-4b",
+      "previousFilename": "MAD-4b_Fallera.jpg"
     },
     "MAD-5": {
       "filename": "MAD-5_flamenco-dance-La-Tomatina.jpg",
@@ -3100,6 +3975,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "8aac2db43f1010740ad596184c1ac26b5ce004779007179be324811c9858f126"
     },
+    "FCO-2b": {
+      "filename": "FCO-2b_Dolomites-winter.jpg",
+      "title": "File:Dolomites (242123971).jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dolomites_(242123971).jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolomites_(242123971).jpeg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Isabella Rick",
+      "caption": "겨울에 눈이 내린 이탈리아 북쪽 돌로미티산맥",
+      "location": "이탈리아 돌로미티산맥",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        2048,
+        1371
+      ],
+      "dimensions": [
+        1600,
+        1071
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "e21ccff527b9e52610453b68ff50b4822079fe9222692b70bfa13313fd98d2f0",
+      "slot": "FCO-2b",
+      "previousFilename": "FCO-2b_Dolomites-winter.jpg"
+    },
     "FCO-3": {
       "filename": "FCO-3_neapolitan-pizza-gelato.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Pizza_Tradici%C3%B3n_Napolitana.jpg",
@@ -3125,6 +4025,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "7ce9e57a81f9d1bcde3aee2f71a86cd3611624b80f193d80e4be784d1b9f26f7"
     },
+    "FCO-3b": {
+      "filename": "FCO-3b_Pasta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+      "title": "File:(Pasta) by David Adam Kess (pic.2).jpg",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "모양과 색이 다양한 생파스타와 마른 파스타",
+      "location": "이탈리아 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        4608,
+        3456
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "7ee41c4de2642d58ac2c88cf476e62a1d11fe88460dae676ab22538ad702d2cf",
+      "slot": "FCO-3b",
+      "previousFilename": "FCO-3b_Pasta.jpg"
+    },
     "FCO-4": {
       "filename": "FCO-4_Italian-folk-costume.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Girl_in_Traditional_Folk_Costume_-_The_Pasquali_of_Bormio_(Sondrio)_-_Italy_-_8_April_2012.jpg",
@@ -3149,6 +4074,31 @@
       "kind": "축제 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "a7a01b85c641d49bdf885bdabb782313f1c6a84cc5e6aded76ac6cd7ed60270a"
+    },
+    "FCO-4b": {
+      "filename": "FCO-4b_Venice-masks.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Venice_Carnival_-_Masked_Lovers_(2010).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venice_Carnival_-_Masked_Lovers_(2010).jpg",
+      "title": "File:Venice Carnival - Masked Lovers (2010).jpg",
+      "author": "Frank Kovalchek from Anchorage, Alaska, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "카니발에서 쓰는 베네치아 가면",
+      "location": "이탈리아 베네치아",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        3504,
+        2336
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "6696f0457541ecfe41605aa04f3b74754228e2ce72ebe1dfd4ce7deb90261a9c",
+      "slot": "FCO-4b",
+      "previousFilename": "FCO-4b_Venice-masks.jpg"
     },
     "FCO-5": {
       "filename": "FCO-5_Venice-carnival-mask.jpg",
@@ -3275,6 +4225,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "ea355afad28ea088af0b99af54187aefcbc6236806cb6fb610186bb98de34a53"
     },
+    "ATH-2b": {
+      "filename": "ATH-2b_Parnassus-in-winter.jpg",
+      "title": "File:Mt. Parnassus-Παρνασσός με χιόνια.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mt._Parnassus-%CE%A0%CE%B1%CF%81%CE%BD%CE%B1%CF%83%CF%83%CF%8C%CF%82_%CE%BC%CE%B5_%CF%87%CE%B9%CF%8C%CE%BD%CE%B9%CE%B1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt._Parnassus-%CE%A0%CE%B1%CF%81%CE%BD%CE%B1%CF%83%CF%83%CF%8C%CF%82_%CE%BC%CE%B5_%CF%87%CE%B9%CF%8C%CE%BD%CE%B9%CE%B1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Chavakismanolis",
+      "caption": "하얀 눈이 덮인 파르나소스산",
+      "location": "그리스 파르나소스산",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        3456,
+        2304
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "341445a1b4a357eb88b450390e0d881d890ba35670d2e29d56733abfe13791d8",
+      "slot": "ATH-2b",
+      "previousFilename": "ATH-2b_Parnassus-in-winter.jpg"
+    },
     "ATH-3": {
       "filename": "ATH-3_souvlaki-greek-salad.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Lamb_souvlaki.jpg",
@@ -3300,6 +4275,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "6c1ad6756d16299ea94d0020fc05d36ea15cb6c4ecdca5c43637bf3836d8b506"
     },
+    "ATH-3b": {
+      "filename": "ATH-3b_Greek-salad.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
+      "title": "File:Greece Food Horiatiki.JPG",
+      "author": "User:Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "히드라섬에서 차린 그리스식 샐러드",
+      "location": "그리스 히드라섬",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3008,
+        2000
+      ],
+      "dimensions": [
+        1280,
+        851
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "6bcc1e22ce7cba82f87b2d480db5f59ea52b3e268c15c8a70b5caeb8011a1a9a",
+      "slot": "ATH-3b",
+      "previousFilename": "ATH-3b_Greek-salad.jpg"
+    },
     "ATH-4": {
       "filename": "ATH-4_Evzone-guard-fustanella.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Evzones,_Presidential_Guard_(41263332434).jpg",
@@ -3324,6 +4324,31 @@
       "kind": "행사복",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "4d684c239de25a56f328bb24570be21ecf54592d84dc9bb6091c08d15cfa405d"
+    },
+    "ATH-4b": {
+      "filename": "ATH-4b_Chiton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AurigaDelfi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AurigaDelfi.jpg",
+      "title": "File:AurigaDelfi.jpg",
+      "author": "RaminusFalcon",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "델포이의 전차를 모는 사람 청동상에 표현된 키톤",
+      "location": "그리스 델포이 고고학박물관",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        2063,
+        3499
+      ],
+      "dimensions": [
+        795,
+        1348
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "d612bbee6538e5c14816c2ee9f9a53de2d9398efe2dced9adf7c26e2d6dab001",
+      "slot": "ATH-4b",
+      "previousFilename": "ATH-4b_Chiton.jpg"
     },
     "ATH-5": {
       "filename": "ATH-5_ancient-Olympia-stadium.jpg",
@@ -3450,6 +4475,56 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "5cb1c6f070c98e7a581e68fff6d94dbe6fe3580c6a7c0cb1e2d849945e2c0387"
     },
+    "CDG-2b": {
+      "filename": "CDG-2b_Mediterranean-coast-summer.jpg",
+      "title": "File:Calanque d\"En-vau.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Calanque_d%22En-vau.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calanque_d%22En-vau.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "GabrielleMerk",
+      "caption": "햇빛이 비치는 프랑스 남쪽 지중해 바닷가",
+      "location": "프랑스 카시 인근 지중해 연안",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        2944,
+        1681
+      ],
+      "dimensions": [
+        1600,
+        913
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "67d297353da6e8a4ff77f397dea2bc6ba27b15b428692f87a584531ab34e8534",
+      "slot": "CDG-2b",
+      "previousFilename": "CDG-2b_Mediterranean-coast-summer.jpg"
+    },
+    "CDG-2c": {
+      "filename": "CDG-2c_French-Alps-August.jpg",
+      "title": "File:Aiguille du Midi ridge, Chamonix, Haute-Savoie.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aiguille_du_Midi_ridge,_Chamonix,_Haute-Savoie.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aiguille_du_Midi_ridge,_Chamonix,_Haute-Savoie.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Christian David",
+      "caption": "8월에도 눈이 덮인 프랑스 알프스의 산등성이",
+      "location": "프랑스 샤모니 에귀유뒤미디",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        7728,
+        5152
+      ],
+      "dimensions": [
+        1600,
+        1067
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "97bd937e81b21bd04d2d4db9416d2be8d141c06ec649a3273dff99e967122358",
+      "slot": "CDG-2c",
+      "previousFilename": "CDG-2c_French-Alps-August.jpg"
+    },
     "CDG-3": {
       "filename": "CDG-3_croissant-baguette.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Paris_Baguette_-_August_2025_-_Sarah_Stierch_04.jpg",
@@ -3474,6 +4549,31 @@
       "kind": "음식 예시",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "86cd147b44d85b678263d184e8e9320155623b7a03d622874c5b1e96a8e86da0"
+    },
+    "CDG-3b": {
+      "filename": "CDG-3b_Baguettes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Baguettes,_Paris,_France_-_panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baguettes,_Paris,_France_-_panoramio.jpg",
+      "title": "File:Baguettes, Paris, France - panoramio.jpg",
+      "author": "Nick Thweatt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "파리에서 찍은 길쭉한 바게트",
+      "location": "프랑스 파리",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        2048,
+        1536
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "6df5b635dfe5f3e0604211be1d0e37b2ea3974847f266f2bf896de32e8ae410c",
+      "slot": "CDG-3b",
+      "previousFilename": "CDG-3b_Baguettes.jpg"
     },
     "CDG-4": {
       "filename": "CDG-4_Breton-traditional-costume.jpg",
@@ -3675,6 +4775,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "0412e4f623dc2f21bd28a88a843b417e22168c10d37125248b517e57fa5c28d7"
     },
+    "LHR-2b": {
+      "filename": "LHR-2b_London-clear-sky.jpg",
+      "title": "File:Tower Bridge spanning the River Thames in London under a clear blue sky - 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_spanning_the_River_Thames_in_London_under_a_clear_blue_sky_-_01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_spanning_the_River_Thames_in_London_under_a_clear_blue_sky_-_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Oleg Yunakov",
+      "caption": "파란 하늘 아래 템스강을 가로지르는 타워 브리지",
+      "location": "영국 런던",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        8064,
+        6048
+      ],
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "55d909b25386620898c2237b57ee2cf96f9eb2bd797a8857066db4c59410159c",
+      "slot": "LHR-2b",
+      "previousFilename": "LHR-2b_London-clear-sky.jpg"
+    },
     "LHR-3": {
       "filename": "LHR-3_fish-and-chips.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Fish_chips_mushy_peas_Ledger_Building_Wetherspoons_North_Quay_Canary_Wharf_London_England.jpg",
@@ -3700,6 +4825,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "72ee6ed7cbffea5fffc8bf594c3e9dfa6ed9a1cfa184d8deca7cc9135e7a7f0e"
     },
+    "LHR-3b": {
+      "filename": "LHR-3b_Scones.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg",
+      "title": "File:Scone varieties.jpg",
+      "author": "User:Dave souza",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "caption": "스코틀랜드 빵집의 여러 가지 스콘",
+      "location": "영국 스코틀랜드",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        1814,
+        1381
+      ],
+      "dimensions": [
+        1280,
+        974
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "27be42653fffa27601dbb8a5c8c357f8315febf2ede029fb6fb4705c5a46a8cb",
+      "slot": "LHR-3b",
+      "previousFilename": "LHR-3b_Scones.jpg"
+    },
     "LHR-4": {
       "filename": "LHR-4_Queens-Guard-bearskin.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:PRECISION,_SPLENDOUR,_DISCIPLINE_and_EXCELLENCE_BRITAIN%27S_TROOPS_CELEBRATE_THE_90th_BIRTHDAY_OF_THEIR_QUEEN_MOD_45159821.jpg",
@@ -3724,6 +4874,31 @@
       "kind": "행사복",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "dc0d952722c5111cff6f87d423ae6f93942ce12b8e3f7bd18b29c1d2ee83cf36"
+    },
+    "LHR-4b": {
+      "filename": "LHR-4b_Kilts.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Northern_Constabulary_Pipe_Band_at_Remembrance_Parade_2011_Dingwall_Ross-shire_Scotland_(6341292050).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_Constabulary_Pipe_Band_at_Remembrance_Parade_2011_Dingwall_Ross-shire_Scotland_(6341292050).jpg",
+      "title": "File:Northern Constabulary Pipe Band at Remembrance Parade 2011 Dingwall Ross-shire Scotland (6341292050).jpg",
+      "author": "Dave Conner from Inverness, Scotland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "킬트를 입고 행진하는 악대",
+      "location": "스코틀랜드 전통 옷차림",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        3172,
+        2560
+      ],
+      "dimensions": [
+        1280,
+        1033
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "14177b09534b0b5ab54603b6fd83397cacbab5e14ad031121317c89ced771d1b",
+      "slot": "LHR-4b",
+      "previousFilename": "LHR-4b_Kilts.jpg"
     },
     "LHR-5": {
       "filename": "LHR-5_London-double-decker-bus.jpg",
@@ -3875,6 +5050,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "7d438f229943e65b4716e55fa568cb4bb78e2f37a2e56169d883b3fb78a7c355"
     },
+    "BRN-2b": {
+      "filename": "BRN-2b_Lake-Thun-summer.jpg",
+      "title": "File:Lines - Flickr - Sjaak Kempe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lines_-_Flickr_-_Sjaak_Kempe.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lines_-_Flickr_-_Sjaak_Kempe.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Sjaak Kempe from Groningen, The Netherlands",
+      "caption": "여름에 푸르게 자란 포도밭과 툰 호수",
+      "location": "스위스 슈피츠",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        4624,
+        3468
+      ],
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "9caec3ff387744858537c0280261113d2250f4d55d1d02fe36992592c3c5ecb1",
+      "slot": "BRN-2b",
+      "previousFilename": "BRN-2b_Lake-Thun-summer.jpg"
+    },
     "BRN-3": {
       "filename": "BRN-3_cheese-fondue-swiss-chocolate.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Swiss_cheese_fondue.JPG",
@@ -3900,6 +5100,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "ad06a20fc49512b4549e3f1348f3a88c3d337ab43aa4ce9c8948589fcb68d0cf"
     },
+    "BRN-3b": {
+      "filename": "BRN-3b_Roesti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Roesti.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roesti.jpg",
+      "title": "File:Roesti.jpg",
+      "author": "Benutzer:Mussklprozz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "둥글고 노릇하게 구운 뢰스티",
+      "location": "스위스 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        890,
+        492
+      ],
+      "dimensions": [
+        890,
+        492
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "f09e6ec52bd39aa99051d8b1b591c3125e43eed7527b2b0eb08f08fcf6588cd0",
+      "slot": "BRN-3b",
+      "previousFilename": "BRN-3b_Roesti.jpg"
+    },
     "BRN-4": {
       "filename": "BRN-4_Swiss-traditional-costume-alpine.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Folk_costume_Fortepan_83891.jpg",
@@ -3924,6 +5149,31 @@
       "kind": "역사 속 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "0fe1754a34d7ba3d73703686f9d95e4c596ba7e560f0b06408b31d1b9c061898"
+    },
+    "BRN-4b": {
+      "filename": "BRN-4b_Appenzell.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Women%26kids.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women%26kids.jpg",
+      "title": "File:Women&kids.jpg",
+      "author": "C. Schildknecht, Luzern",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "아펜첼 전통 옷을 담은 옛 엽서",
+      "location": "스위스 아펜첼",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1775,
+        1248
+      ],
+      "dimensions": [
+        1280,
+        900
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "471c39105b67a287d5301e10e814156682552be42260c9d8f47e1c2deca74aa7",
+      "slot": "BRN-4b",
+      "previousFilename": "BRN-4b_Appenzell.jpg"
     },
     "BRN-5": {
       "filename": "BRN-5_alphorn-Switzerland.jpg",
@@ -4050,6 +5300,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "65244d9bd86d73319e381d2569eaa61a3d70faf6ec701a0b33cb20c8eb03b68d"
     },
+    "BER-2b": {
+      "filename": "BER-2b_Berlin-Havel-summer.jpg",
+      "title": "File:Berlin Möllhausenufer lub 2024-08-05 img01 Park.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Berlin_M%C3%B6llhausenufer_lub_2024-08-05_img01_Park.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_M%C3%B6llhausenufer_lub_2024-08-05_img01_Park.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Lukas Beck",
+      "caption": "초록 잎이 무성한 여름날의 베를린 강가",
+      "location": "독일 베를린 하펠강",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        4032,
+        3024
+      ],
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "085bd2686f5259e73e1d9bc81a20f5bf1337ac219934cc452b2b36d43d127789",
+      "slot": "BER-2b",
+      "previousFilename": "BER-2b_Berlin-Havel-summer.jpg"
+    },
     "BER-3": {
       "filename": "BER-3_bratwurst-pretzel.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Original_Brunner%27s_W%C3%BCrstl_(2).jpg",
@@ -4075,6 +5350,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "1d95f913c4991dd788e7271a600f403e7f978eaf047f1d9d1eed0d2c0ebeaf73"
     },
+    "BER-3b": {
+      "filename": "BER-3b_Pretzels.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG",
+      "title": "File:BrezelnSalz02 (cropped).JPG",
+      "author": "Sundar1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "매듭 모양으로 구운 여러 가지 프레첼",
+      "location": "독일 등에서 즐기는 빵과 과자",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3132,
+        2212
+      ],
+      "dimensions": [
+        1280,
+        904
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "ddcb2cc651ba2d98cd814061be59f612ee05bc0103f7c0df8b5644641def5ef1",
+      "slot": "BER-3b",
+      "previousFilename": "BER-3b_Pretzels.jpg"
+    },
     "BER-4": {
       "filename": "BER-4_Bavarian-traditional-dress.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Tracht.jpg",
@@ -4099,6 +5399,31 @@
       "kind": "축제 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "941c01b23ddb5d0f44435da349a0f1f6945a4075035818855247e22f2ded3f13"
+    },
+    "BER-4b": {
+      "filename": "BER-4b_Bollenhut.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bollenhut-Gutach.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bollenhut-Gutach.jpg",
+      "title": "File:Bollenhut-Gutach.jpg",
+      "author": "Tournachon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "구타흐의 전통 모자 볼렌후트",
+      "location": "독일 검은숲 지역",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        663,
+        900
+      ],
+      "dimensions": [
+        663,
+        900
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "c75a49bc3352bcb5ff5286b2a77a78c1b6d6dacf008798d46ea86ea577c493dc",
+      "slot": "BER-4b",
+      "previousFilename": "BER-4b_Bollenhut.jpg"
     },
     "BER-5": {
       "filename": "BER-5_Oktoberfest-Munich.jpg",
@@ -4225,6 +5550,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "731b7010a7b1ad458e1d1154fba4710d631bfadf165673c932e196e18eb21b88"
     },
+    "CPH-2b": {
+      "filename": "CPH-2b_Copenhagen-winter-snow.jpg",
+      "title": "File:Copenhagen 2017-02-11 (32943845726).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_2017-02-11_(32943845726).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copenhagen_2017-02-11_(32943845726).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Guillaume Baviere from Uppsala, Sweden",
+      "caption": "눈이 쌓인 코펜하겐의 로센보르성 앞 공원",
+      "location": "덴마크 코펜하겐",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        6000,
+        3671
+      ],
+      "dimensions": [
+        1600,
+        979
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "08e77d2901cd348cd3b0c4b58b4ab9f450549e70a0c830f7c0d0a0d024282c17",
+      "slot": "CPH-2b",
+      "previousFilename": "CPH-2b_Copenhagen-winter-snow.jpg"
+    },
     "CPH-3": {
       "filename": "CPH-3_smorrebrod-danish-pastry.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Sm%C3%B8rrebr%C3%B8d_at_Kastrup_IMG_8275_C.JPG",
@@ -4250,6 +5600,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "e8b92c13432206a9189f96412b428ba18aaa26f21f2fe203fad34d91fe9de8af"
     },
+    "CPH-3b": {
+      "filename": "CPH-3b_Danish-pastry.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Glazed_apple_Danish.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glazed_apple_Danish.jpg",
+      "title": "File:Glazed apple Danish.jpg",
+      "author": "Peter Isotalo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "사과를 넣고 달콤하게 마무리한 데니시 페이스트리",
+      "location": "덴마크식 빵의 한 예",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        1280,
+        960
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "913901551d92b09726bb3d05c0bbf165a28303a7ae7397bffc3dca6ca02f6aed",
+      "slot": "CPH-3b",
+      "previousFilename": "CPH-3b_Danish-pastry.jpg"
+    },
     "CPH-4": {
       "filename": "CPH-4_Danish-folk-costume.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:R%C3%B8dovredagen_2019_-_Den_lille_Vendelbo.jpg",
@@ -4274,6 +5649,31 @@
       "kind": "전시 의상",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "4d73c83f1de1d3a5d4c35d181d8c4ce014de0c9d8f6899b2487d7ccb2ffd497d"
+    },
+    "CPH-4b": {
+      "filename": "CPH-4b_Fano.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_Marie_of_Orl%C3%A9ans_in_Fan%C3%B8_folk_costume_%E2%80%93_Jakobine_Poulsen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princess_Marie_of_Orl%C3%A9ans_in_Fan%C3%B8_folk_costume_%E2%80%93_Jakobine_Poulsen.jpg",
+      "title": "File:Princess Marie of Orléans in Fanø folk costume – Jakobine Poulsen.jpg",
+      "author": "Creator:Jakobine Poulsen",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Princess_Marie_of_Orl%C3%A9ans_in_Fan%C3%B8_folk_costume_%E2%80%93_Jakobine_Poulsen.jpg",
+      "caption": "파뇌섬 전통 복장을 한 마리 왕자비의 옛 사진",
+      "location": "덴마크 왕립도서관 자료",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        4478,
+        6317
+      ],
+      "dimensions": [
+        956,
+        1349
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "c505972dd86ff373baa291a5cb7220932a9fbcb65b596fbef6b93f71a3ea018f",
+      "slot": "CPH-4b",
+      "previousFilename": "CPH-4b_Fano.jpg"
     },
     "CPH-5": {
       "filename": "CPH-5_LEGO-bricks.jpg",
@@ -4400,6 +5800,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "2a24d96f8ea01479d674cd91a0a2e44da951056b915ef81de86d2c32828f19ab"
     },
+    "ARN-2b": {
+      "filename": "ARN-2b_Abisko-midnight-sun.jpg",
+      "title": "File:Midnattssolen på Nuoljatoppen.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Midnattssolen_p%C3%A5_Nuoljatoppen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Midnattssolen_p%C3%A5_Nuoljatoppen.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Jojoo64",
+      "caption": "여름 한밤에도 해가 보이는 스웨덴 북쪽의 호수",
+      "location": "스웨덴 아비스코 국립공원",
+      "kind": "날씨의 한 사례",
+      "action": "added",
+      "sourceDimensions": [
+        4752,
+        3360
+      ],
+      "dimensions": [
+        1600,
+        1132
+      ],
+      "changes": "원본 비율 유지, 화면용 JPEG 재저장. 추가 자르기 없음.",
+      "sha256": "f05d8e8630555452b244a23cd327cf19d87902cbc64058bcfa494e2d234a380e",
+      "slot": "ARN-2b",
+      "previousFilename": "ARN-2b_Abisko-midnight-sun.jpg"
+    },
     "ARN-3": {
       "filename": "ARN-3_swedish-meatballs-kanelbulle.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Swedish_Meatballs_from_an_IKEA_in_Canada.jpg",
@@ -4425,6 +5850,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "145b874410dd0c4a0108b0f7aa3c1d39fa73067ed32065daf7c0a3bf5e9726e6"
     },
+    "ARN-3b": {
+      "filename": "ARN-3b_Cinnamon-bun.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg",
+      "title": "File:Cinnamon roll in Stockholm.jpg",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "스톡홀름의 계피빵 카넬불레",
+      "location": "스웨덴 스톡홀름",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        5472,
+        3648
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "894d41ab1f40fe120285b2bc18066cdc96e44a3c7901a138107dde2a511da40b",
+      "slot": "ARN-3b",
+      "previousFilename": "ARN-3b_Cinnamon-bun.jpg"
+    },
     "ARN-4": {
       "filename": "ARN-4_Swedish-folk-costume.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Fredy_Clue_B%C3%A4ckadr%C3%A4kten.jpg",
@@ -4449,6 +5899,31 @@
       "kind": "현대에 재해석한 옷",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "40ddd07f5a14b147be93ed70c4ce6d91ed64c38569916c13263aa6711aeb7c25"
+    },
+    "ARN-4b": {
+      "filename": "ARN-4b_Sami-clothing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jokkmokk_Market_reindeer_parade_2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jokkmokk_Market_reindeer_parade_2.jpg",
+      "title": "File:Jokkmokk Market reindeer parade 2.jpg",
+      "author": "Vicharkness",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "요크모크에서 순록 행렬에 참여한 사미인들의 옷",
+      "location": "스웨덴 요크모크",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        5333,
+        3463
+      ],
+      "dimensions": [
+        1280,
+        831
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "96aeb7830570d94124dd28a7ee7f7e5f2004fb2b9338998ae149e0017051290e",
+      "slot": "ARN-4b",
+      "previousFilename": "ARN-4b_Sami-clothing.jpg"
     },
     "ARN-5": {
       "filename": "ARN-5_Midsummer-maypole-Sweden.jpg",
@@ -4625,6 +6100,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "d9d9634e03ec5a9801573ed9416a29ae5a835e8aa8d3064c2cbf67a3fcfb7424"
     },
+    "PUS-3b": {
+      "filename": "PUS-3b_Milmyeon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean_cold_noodle_soup-Milmyeon-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_cold_noodle_soup-Milmyeon-01.jpg",
+      "title": "File:Korean cold noodle soup-Milmyeon-01.jpg",
+      "author": "by shizu k (shezzz) at Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "달걀과 채소를 올린 밀면",
+      "location": "한국 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        750,
+        750
+      ],
+      "dimensions": [
+        750,
+        750
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "86a173e0a5b1edd909e8f32171505d66ebad0e40d34823da3aca4a51244a43d3",
+      "slot": "PUS-3b",
+      "previousFilename": "PUS-3b_Milmyeon.jpg"
+    },
     "PUS-4": {
       "filename": "PUS-4_hanbok-Korea-market.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Korea-Hanbok-Dongdaemun.market.jpg",
@@ -4649,6 +6149,31 @@
       "kind": "전통 옷 가게",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "9c8047147ef1a7d6abce42f5a5ef70ebd90211253f8a2898a4f12ba71463e685"
+    },
+    "PUS-4b": {
+      "filename": "PUS-4b_Saekdong-jeogori.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean_clothing-Hanbok-Saekdong_jeogori-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_clothing-Hanbok-Saekdong_jeogori-01.jpg",
+      "title": "File:Korean clothing-Hanbok-Saekdong jeogori-01.jpg",
+      "author": "by bdnegin (Brian Negin)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "색동저고리를 입은 어린이 모형",
+      "location": "서울 국립민속박물관",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        562,
+        749
+      ],
+      "dimensions": [
+        562,
+        749
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "d31a7c66294affd21acb31b2ba81bbac842e33afd3ef629558712506969c88ed",
+      "slot": "PUS-4b",
+      "previousFilename": "PUS-4b_Saekdong-jeogori.jpg"
     },
     "PUS-5": {
       "filename": "PUS-5_Jagalchi-fish-market-Busan.jpg",
@@ -4825,6 +6350,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "0d409bbeb4f330f5a5edb3fd890f7532d6cdb5d94c255ecc73ecfb96be1fa213"
     },
+    "ICN-3b": {
+      "filename": "ICN-3b_Baechu-kimchi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi-08.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kimchi-08.jpg",
+      "title": "File:Korean cuisine-Kimchi-08.jpg",
+      "author": "Jeremy Keith",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "먹기 좋게 썬 배추김치",
+      "location": "한국 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        2272,
+        1704
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "d0e4e9fd47bfab350d464aeb1d5fb1ba312ae74716957afd1553661678d788be",
+      "slot": "ICN-3b",
+      "previousFilename": "ICN-3b_Baechu-kimchi.jpg"
+    },
     "ICN-4": {
       "filename": "ICN-4_Hanbok.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Hanbok_02_(32957994181).jpg",
@@ -4849,6 +6399,31 @@
       "kind": "전통 옷차림",
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "sha256": "a900f24babdc3b04d364e6d615efceb661ceea26e5e4e5422c40bd72ba575398"
+    },
+    "ICN-4b": {
+      "filename": "ICN-4b_Kkachi-durumagi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Korean_clothing-Hanbok-Obangjang_durumagi-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_clothing-Hanbok-Obangjang_durumagi-01.jpg",
+      "title": "File:Korean clothing-Hanbok-Obangjang durumagi-01.jpg",
+      "author": "by bdnegin (Brian Negin)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "까치두루마기를 입은 어린이 모형",
+      "location": "서울 국립민속박물관",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        487,
+        651
+      ],
+      "dimensions": [
+        487,
+        651
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "a036388f4ec09dc0721ab7be3fff3faf464e5abafdb5289c5b28f0b93a005983",
+      "slot": "ICN-4b",
+      "previousFilename": "ICN-4b_Kkachi-durumagi.jpg"
     },
     "HND-5": {
       "filename": "HND-5_Japanese-matsuri-festival.jpg",
@@ -4975,6 +6550,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "9014c355d5300b320f694d2d7ee3cdfe7d81dcd01002fd653353dc1b977df957"
     },
+    "TPE-3b": {
+      "filename": "TPE-3b_Bubble-tea.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bubble_Tea.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubble_Tea.png",
+      "title": "File:Bubble Tea.png",
+      "author": "Howief",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "컵 아래에 알갱이가 보이는 버블티",
+      "location": "미국 샌프란시스코에서 찍은 대만식 음료",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        434,
+        812
+      ],
+      "dimensions": [
+        434,
+        812
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "abcef54379c4467d56393a238ac4d88a15b68aa72f1fdc02b16206f043c3c32a",
+      "slot": "TPE-3b",
+      "previousFilename": "TPE-3b_Bubble-tea.jpg"
+    },
     "PEK-3": {
       "filename": "PEK-3_Peking-duck.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Peking_Duck_and_Chinese_pancake_from_Duck_Victoria.jpg",
@@ -5000,6 +6600,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "63818429201716d6470130abbb07fe4e7a938e9c16bdca6e381c108730239d9f"
     },
+    "PEK-3b": {
+      "filename": "PEK-3b_Jiaozi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jiaozi_at_Xialinyuan_Dumplings_Restaurant,_Beijing_(20190528113622).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiaozi_at_Xialinyuan_Dumplings_Restaurant,_Beijing_(20190528113622).jpg",
+      "title": "File:Jiaozi at Xialinyuan Dumplings Restaurant, Beijing (20190528113622).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "베이징의 음식점에서 차린 자오쯔",
+      "location": "중국 베이징",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        3912,
+        2608
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "0d82d633bf5436e51e50786f67ca3df22ae0930505e803abedeaf312a2c984a8",
+      "slot": "PEK-3b",
+      "previousFilename": "PEK-3b_Jiaozi.jpg"
+    },
     "PEK-4": {
       "filename": "PEK-4_qipao-cheongsam.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg",
@@ -5024,6 +6649,31 @@
       "kind": "옷차림",
       "changes": "기존 파일 유지.",
       "sha256": "6b7cb4e564a25980a02a7dabc9b2872a1440343f23219f264cb9de327abcbf7e"
+    },
+    "PEK-4b": {
+      "filename": "PEK-4b_Hanfu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Woman_wearing_modern_qixiong_ruqun_(a_type_of_Hanfu)_at_IDO32_(20200118144012).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_wearing_modern_qixiong_ruqun_(a_type_of_Hanfu)_at_IDO32_(20200118144012).jpg",
+      "title": "File:Woman wearing modern qixiong ruqun (a type of Hanfu) at IDO32 (20200118144012).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "무대에서 선보인 오늘날의 한푸",
+      "location": "전통 양식을 살려 만든 의상",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        1448,
+        2314
+      ],
+      "dimensions": [
+        844,
+        1349
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "b86e5fbc1a3129fb2f1323117ef0d6d9470c575e46c6a086bb5f3cc20db73808",
+      "slot": "PEK-4b",
+      "previousFilename": "PEK-4b_Hanfu.jpg"
     },
     "MNL-1": {
       "filename": "MNL-1_Boracay-beach-Philippines.jpg",
@@ -5150,6 +6800,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "42bd0b996c2240e3390f1c34ed96a7a5f572cb6df419a513d9440764c11dc168"
     },
+    "MNL-3b": {
+      "filename": "MNL-3b_Adobo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adobo_DSCF4391.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adobo_DSCF4391.jpg",
+      "title": "File:Adobo DSCF4391.jpg",
+      "author": "Joy D. Ganaden",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "돼지고기로 만든 필리핀식 아도보",
+      "location": "필리핀 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        6000,
+        4000
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "d17706ca27ce94c207dfea6b92ebc2be9174e59fc389a53a3211b5f7b1fe2246",
+      "slot": "MNL-3b",
+      "previousFilename": "MNL-3b_Adobo.jpg"
+    },
     "MNL-4": {
       "filename": "MNL-4_barong-tagalog.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Barong_Filipino.jpg",
@@ -5175,6 +6850,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "1c9cd0461fbe1d7e6458da53d137fc7abbf183d929a82298b71565f94600d182"
     },
+    "MNL-4b": {
+      "filename": "MNL-4b_Barot-saya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Bulaquena_by_Juan_Luna.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Bulaquena_by_Juan_Luna.jpg",
+      "title": "File:La Bulaquena by Juan Luna.jpg",
+      "author": "Juan Luna",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:La_Bulaquena_by_Juan_Luna.jpg",
+      "caption": "후안 루나의 그림에 담긴 필리핀 여성의 옷차림",
+      "location": "필리핀 회화 작품",
+      "kind": "옷과 장식의 예",
+      "sourceDimensions": [
+        683,
+        1489
+      ],
+      "dimensions": [
+        619,
+        1349
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "78b5f49af5b548b9a4f5698189ad16b2cde5cb3e6a1bd2bb838ac11c72fb894d",
+      "slot": "MNL-4b",
+      "previousFilename": "MNL-4b_Barot-saya.jpg"
+    },
     "SIN-3": {
       "filename": "SIN-3_Hainanese-chicken-rice.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice_with_Radish_Soup.jpg",
@@ -5199,6 +6899,31 @@
       "kind": "음식 예시",
       "changes": "기존 파일 유지.",
       "sha256": "eebf05590f808eabdd15a933e2ccea762073d2d4823fc5384a2f80e52f79ba08"
+    },
+    "SIN-3b": {
+      "filename": "SIN-3b_Katong-laksa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Katong_laksa_and_otah.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katong_laksa_and_otah.JPG",
+      "title": "File:Katong laksa and otah.JPG",
+      "author": "Terence Ong",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "caption": "국물과 면을 숟가락으로 떠먹는 카통 락사",
+      "location": "싱가포르 음식",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        1600,
+        1200
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "79241d1e520b3823c0e14090e1df6e385c78231e291b86f1570299c4a700054b",
+      "slot": "SIN-3b",
+      "previousFilename": "SIN-3b_Katong-laksa.jpg"
     },
     "SIN-6": {
       "filename": "SIN-6_Singapore-Parliament-House.jpg",
@@ -5350,6 +7075,31 @@
       "changes": "기존 파일 유지.",
       "sha256": "07182a08040df5729d1719556d88642524bb52db7de6b215dd407bde9d47e53e"
     },
+    "DEL-3b": {
+      "filename": "DEL-3b_Masala-dosa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Masala_dosa_from_Varanasi.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masala_dosa_from_Varanasi.jpg",
+      "title": "File:Masala dosa from Varanasi.jpg",
+      "author": "Gannu03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "여러 소스를 곁들인 마살라 도사",
+      "location": "인도 바라나시",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        4000,
+        3000
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "e79586102430c41411a50b16eb303035bb93825e2a236b16294ee2f39c82c194",
+      "slot": "DEL-3b",
+      "previousFilename": "DEL-3b_Masala-dosa.jpg"
+    },
     "DEL-5": {
       "filename": "DEL-5_Holi-festival-colors.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Barsana_Holi_Festival.jpg",
@@ -5399,6 +7149,31 @@
       "kind": "음식",
       "changes": "기존 파일 유지.",
       "sha256": "f5705ff1c7395265321294f1304d069188f4013a2eaea85bb9af6a4ef6416d2c"
+    },
+    "IST-3b": {
+      "filename": "IST-3b_Adana-kebab.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adana_kebab_in_Ankara.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adana_kebab_in_Ankara.jpg",
+      "title": "File:Adana kebab in Ankara.jpg",
+      "author": "E4024",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "빵과 채소를 곁들인 아다나 케밥",
+      "location": "튀르키예 앙카라",
+      "kind": "음식의 예",
+      "sourceDimensions": [
+        2560,
+        1920
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "69fec506e016ced1e90fbfbf8e770a6cd58d78de044b878b339c8cc67ca20d72",
+      "slot": "IST-3b",
+      "previousFilename": "IST-3b_Adana-kebab.jpg"
     },
     "IST-5": {
       "filename": "IST-5_whirling-dervishes.jpg",
@@ -5451,6 +7226,31 @@
       "action": "added",
       "description": "Traditional hanok houses, showing Korean architecture under a blue sky at golden hour in the morning, in Bukchon Hanok Village , Seoul , South Korea ."
     },
+    "ICN-7b": {
+      "filename": "ICN-7b_Nagan-house.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Historic_Village_of_Naganeupseong_09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historic_Village_of_Naganeupseong_09.jpg",
+      "title": "File:Historic Village of Naganeupseong 09.jpg",
+      "author": "Ulrich Lange, Bochum, Germany",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "순천 낙안읍성의 둥근 지붕 초가",
+      "location": "대한민국 전남 순천",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        3072,
+        2304
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "f7e06f3cedd3e78ae2483633b7240f590966132a909db8ffc7c969d9802c833b",
+      "slot": "ICN-7b",
+      "previousFilename": "ICN-7b_Nagan-house.jpg"
+    },
     "PUS-7": {
       "slot": "PUS-7",
       "key": "busan",
@@ -5476,6 +7276,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "제주 성읍마을 고창환 고택의 내부를 대문간에서 바라본 모습."
+    },
+    "PUS-7b": {
+      "filename": "PUS-7b_Ojukheon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:20151003%EC%B5%9C%EA%B4%91%EB%AA%A8RX10DSC03016.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20151003%EC%B5%9C%EA%B4%91%EB%AA%A8RX10DSC03016.JPG",
+      "title": "File:20151003최광모RX10DSC03016.JPG",
+      "author": "최광모",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "기와지붕을 얹은 강릉 오죽헌",
+      "location": "대한민국 강원 강릉",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        5472,
+        3648
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "71d6539cda34b892166d875775236e6d5409d493f895e55770b2468a4aa01581",
+      "slot": "PUS-7b",
+      "previousFilename": "PUS-7b_Ojukheon.jpg"
     },
     "HND-7": {
       "slot": "HND-7",
@@ -5503,6 +7328,31 @@
       "action": "added",
       "description": "Gassho-zukuri styled Houses, Shirakawa, Prefecture of Gifu, Region of Chubu, Japan"
     },
+    "HND-7b": {
+      "filename": "HND-7b_Machiya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%9D%BE%E5%AE%B6%E4%BD%8F%E5%AE%85_(2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%9D%BE%E5%AE%B6%E4%BD%8F%E5%AE%85_(2).jpg",
+      "title": "File:東松家住宅 (2).jpg",
+      "author": "Gryffindor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "나고야에서 옮겨 보존한 도마쓰 가옥",
+      "location": "일본 아이치현 메이지무라",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4032,
+        3024
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "2e827576fdd03adbcf4f470cdfa37f71a22e2c882ff5570fc892bec5ca9db361",
+      "slot": "HND-7b",
+      "previousFilename": "HND-7b_Machiya.jpg"
+    },
     "TPE-7": {
       "slot": "TPE-7",
       "key": "taipei",
@@ -5528,6 +7378,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "​在雲林的三合院。"
+    },
+    "TPE-7b": {
+      "filename": "TPE-7b_Lin-garden.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg",
+      "title": "File:Lin Family Mansion and Garden 2006-6-28 11-16-18 0048.jpg",
+      "author": "Original uploader was Alltonight at zh.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "반차오 린씨 옛집의 정원과 물가 정자",
+      "location": "대만 신베이시 반차오",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        710,
+        472
+      ],
+      "dimensions": [
+        710,
+        472
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "07b60897486c26b85811d81b24821c49150d7d39c7d650278066751888b6777d",
+      "slot": "TPE-7b",
+      "previousFilename": "TPE-7b_Lin-garden.jpg"
     },
     "PEK-7": {
       "slot": "PEK-7",
@@ -5555,6 +7430,31 @@
       "action": "added",
       "description": "Siheyuans in Beijing."
     },
+    "PEK-7b": {
+      "filename": "PEK-7b_Tulou.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Three_round,_one_oval,_one_square_(16831811084).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_round,_one_oval,_one_square_(16831811084).jpg",
+      "title": "File:Three round, one oval, one square (16831811084).jpg",
+      "author": "Scott Edmunds",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "톈뤄컹에 모여 있는 여러 모양의 토루",
+      "location": "중국 푸젠성",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4288,
+        2848
+      ],
+      "dimensions": [
+        1280,
+        850
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "d8d037649713aecef6ac45033c60340d5c3aaa56a0567999a881480c72288c9f",
+      "slot": "PEK-7b",
+      "previousFilename": "PEK-7b_Tulou.jpg"
+    },
     "MNL-7": {
       "slot": "MNL-7",
       "key": "manila",
@@ -5580,6 +7480,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "Bahay Kubo at Rizal Shrine, Calamba, Laguna, March 2023"
+    },
+    "MNL-7b": {
+      "filename": "MNL-7b_Bahay-na-bato.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine,_Laguna.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine,_Laguna.jpg",
+      "title": "File:Rizal Shrine, Laguna.jpg",
+      "author": "Elmer B. Domingo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "칼람바의 리살 기념관 건물",
+      "location": "필리핀 라구나주 칼람바",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4031,
+        2687
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "3f8cb565ffa8130e2024008d3ed866af0c25acbe0d1b3026aaa066eabf0e7d5c",
+      "slot": "MNL-7b",
+      "previousFilename": "MNL-7b_Bahay-na-bato.jpg"
     },
     "SIN-7": {
       "slot": "SIN-7",
@@ -5607,6 +7532,31 @@
       "action": "added",
       "description": "A village house of Kampong Lorong Buangkok"
     },
+    "SIN-7b": {
+      "filename": "SIN-7b_Shophouses.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Circular_Road_3.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circular_Road_3.JPG",
+      "title": "File:Circular Road 3.JPG",
+      "author": "Terence Ong",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "caption": "서큘러 로드의 숍하우스 거리",
+      "location": "싱가포르",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        1600,
+        1200
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "be959c5ea2c9e9fdefd71d492cf8450e3db071e5cb2b5d4488de9a35909faec6",
+      "slot": "SIN-7b",
+      "previousFilename": "SIN-7b_Shophouses.jpg"
+    },
     "DEL-7": {
       "slot": "DEL-7",
       "key": "delhi",
@@ -5632,6 +7582,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "One of the Havelis, with a narrow stairway and arched open windows besides, leading to the entrance. The projected stone balconies and the intricately carved windows add beauty to the whole building."
+    },
+    "DEL-7b": {
+      "filename": "DEL-7b_Kerala-Nalukettu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nalukettu_House_of_Kunnappully_family.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nalukettu_House_of_Kunnappully_family.jpg",
+      "title": "File:Nalukettu House of Kunnappully family.jpg",
+      "author": "Ramesh Kunnappully",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "기와지붕이 보이는 케랄라의 날루케투",
+      "location": "인도 케랄라주",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4160,
+        3120
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "eaa781613b968ea4a47ecc416853074a44268d902716666afb67b8c04427d144",
+      "slot": "DEL-7b",
+      "previousFilename": "DEL-7b_Kerala-Nalukettu.jpg"
     },
     "IST-7": {
       "slot": "IST-7",
@@ -5659,6 +7634,31 @@
       "action": "added",
       "description": "Traditional houses of Safranbolu , Karabük, Turkey"
     },
+    "IST-7b": {
+      "filename": "IST-7b_Yali.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wooden_building_on_the_Bosphorus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_building_on_the_Bosphorus.jpg",
+      "title": "File:Wooden building on the Bosphorus.jpg",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "보스포루스 해협의 아피프 파샤 저택",
+      "location": "튀르키예 이스탄불",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4579,
+        3238
+      ],
+      "dimensions": [
+        1280,
+        905
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "decd7edb62ebcb9759abbef92ec3f2057c04112f8d8e2f239b994f22105a381b",
+      "slot": "IST-7b",
+      "previousFilename": "IST-7b_Yali.jpg"
+    },
     "CAI-7": {
       "slot": "CAI-7",
       "key": "cairo",
@@ -5684,6 +7684,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "الفناء الداخلي لبيت السحيمي في القاهر التاريخية"
+    },
+    "CAI-7b": {
+      "filename": "CAI-7b_Nubian-houses.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nubian_house_in_the_bank_of_River_Nile_Aswan_,_Egypt.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nubian_house_in_the_bank_of_River_Nile_Aswan_,_Egypt.JPG",
+      "title": "File:Nubian house in the bank of River Nile Aswan , Egypt.JPG",
+      "author": "Belmahdy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "나일강 너머로 보이는 누비아 마을집",
+      "location": "이집트 아스완",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4272,
+        2848
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "e839c488fadb96dc8fdd1300a89ca7022fafc3b7ef7fcbbf040229dac3dd37a2",
+      "slot": "CAI-7b",
+      "previousFilename": "CAI-7b_Nubian-houses.jpg"
     },
     "NBO-7": {
       "slot": "NBO-7",
@@ -5711,6 +7736,31 @@
       "action": "added",
       "description": "Husband`s hut in Masai village at Bomas of Kenya near Nairobi"
     },
+    "NBO-7b": {
+      "filename": "NBO-7b_Lamu-house.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lamu_House_Decorated_with_Wall_Niches.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamu_House_Decorated_with_Wall_Niches.jpg",
+      "title": "File:Lamu House Decorated with Wall Niches.jpg",
+      "author": "Almaddy2022",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "벽을 오목하게 파서 장식한 라무의 집 안",
+      "location": "케냐 라무",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        6000,
+        4000
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "82b76a3e8dde3b8bc2c2a8596219421723cc70bedb324c44ca283dfb69390a04",
+      "slot": "NBO-7b",
+      "previousFilename": "NBO-7b_Lamu-house.jpg"
+    },
     "SYD-7": {
       "slot": "SYD-7",
       "key": "sydney",
@@ -5736,6 +7786,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "Terrace Houses - Miller's Point, Sydney, New South Wales. Row of sandstone terrace houses, on the western side of Kent Street."
+    },
+    "SYD-7b": {
+      "filename": "SYD-7b_Queenslander.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Queenslander_style_house_in_Sherwood,_Queensland,_2022,_03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queenslander_style_house_in_Sherwood,_Queensland,_2022,_03.jpg",
+      "title": "File:Queenslander style house in Sherwood, Queensland, 2022, 03.jpg",
+      "author": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "셔우드의 퀸즐랜더 주택",
+      "location": "오스트레일리아 퀸즐랜드주",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        3089,
+        2464
+      ],
+      "dimensions": [
+        1280,
+        1021
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "091c36281f28600f11e75ac3d7ab3eba4a6f05e619c70c9bc8e60ba736eb9223",
+      "slot": "SYD-7b",
+      "previousFilename": "SYD-7b_Queenslander.jpg"
     },
     "HNL-7": {
       "slot": "HNL-7",
@@ -5763,6 +7838,31 @@
       "action": "added",
       "description": "Hale pili (grass house), Bernice P. Bishop Museum, Honolulu, Hawaii"
     },
+    "HNL-7b": {
+      "filename": "HNL-7b_Queen-Emma-house.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Emma_Summer_Palace_(Hanaiakamalama),_Honolulu,_Hawaii.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Emma_Summer_Palace_(Hanaiakamalama),_Honolulu,_Hawaii.JPG",
+      "title": "File:Queen Emma Summer Palace (Hanaiakamalama), Honolulu, Hawaii.JPG",
+      "author": "Daderot.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "호놀룰루에 남아 있는 엠마 왕비의 여름 별장",
+      "location": "미국 하와이 호놀룰루",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        2560,
+        1920
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "55265f640abe1ccb1d467899f00c17cca7edd565e950661d810483b1620e4b93",
+      "slot": "HNL-7b",
+      "previousFilename": "HNL-7b_Queen-Emma-house.jpg"
+    },
     "GRU-7": {
       "slot": "GRU-7",
       "key": "saopaulo",
@@ -5788,6 +7888,31 @@
       "changes": "원본 비율 유지, 화면용 축소 및 JPEG 재저장. 추가 자르기 없음.",
       "action": "added",
       "description": "Paraty (RJ), Brazil"
+    },
+    "GRU-7b": {
+      "filename": "GRU-7b_Oca.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Oca_do_Brasil.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oca_do_Brasil.jpg",
+      "title": "File:Oca do Brasil.jpg",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "상파울루 동물원에 전시된 오카",
+      "location": "브라질 상파울루",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4012,
+        2665
+      ],
+      "dimensions": [
+        1280,
+        850
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "2ef27ce4e5ac75893fc1ce59ab156a7344835320084d04d6e2c90f8a51285104",
+      "slot": "GRU-7b",
+      "previousFilename": "GRU-7b_Oca.jpg"
     },
     "EZE-7": {
       "slot": "EZE-7",
@@ -5816,6 +7941,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Casa Chorizo with short side on street. Treinta y Tres Orientales 230, Buenos Aires, Argentina."
     },
+    "EZE-7b": {
+      "filename": "EZE-7b_Conventillo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Conventillo_en_La_Boca.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conventillo_en_La_Boca.png",
+      "title": "File:Conventillo en La Boca.png",
+      "author": "저작자 미상",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Conventillo_en_La_Boca.png",
+      "caption": "라보카 지역의 콘벤티요를 담은 옛 사진",
+      "location": "아르헨티나 부에노스아이레스",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        720,
+        481
+      ],
+      "dimensions": [
+        720,
+        481
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "69710170bc68192956c9089f12e54fde062f54379d8e174df2cb5c3133bbe0b7",
+      "slot": "EZE-7b",
+      "previousFilename": "EZE-7b_Conventillo.jpg"
+    },
     "MEX-7": {
       "slot": "MEX-7",
       "key": "mexico",
@@ -5842,6 +7992,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Houses along Venustiano Carranza Street in Tlacotalpan, Veracruz, Mexico"
+    },
+    "MEX-7b": {
+      "filename": "MEX-7b_Maya-house.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:YucMex_Casa_de_Paja_Maya_1973.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:YucMex_Casa_de_Paja_Maya_1973.jpg",
+      "title": "File:YucMex Casa de Paja Maya 1973.jpg",
+      "author": "Infrogmation of New Orleans",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "1973년에 찍은 유카탄의 마야 전통 집",
+      "location": "멕시코 유카탄",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        1247,
+        936
+      ],
+      "dimensions": [
+        1247,
+        936
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "4205a63010f2a51a3aad8360c903f25eae8902d4f63f9106b9420e1fdc712610",
+      "slot": "MEX-7b",
+      "previousFilename": "MEX-7b_Maya-house.jpg"
     },
     "JFK-7": {
       "slot": "JFK-7",
@@ -5870,6 +8045,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "The rowhouses at 206 (right) - 224 (left) Kane Street between Clinton Street and Tompkins Place in the Cobble Hill neighborhood of Brooklyn, New York City are part of a group that also includes 301-311 Clinton Street and 10-12 Tompkins Place. They were built from 1849-1854 in the Italianate style. The houses are located in the Cobble Hill Historic District. (Source: AIA Guide to NYC (5th ed.))"
     },
+    "JFK-7b": {
+      "filename": "JFK-7b_Log-cabin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Winterview_Farm_Log_Cabin_Rockbridge_County_Virginia.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterview_Farm_Log_Cabin_Rockbridge_County_Virginia.jpg",
+      "title": "File:Winterview Farm Log Cabin Rockbridge County Virginia.jpg",
+      "author": "Historic American Buildings Survey",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Winterview_Farm_Log_Cabin_Rockbridge_County_Virginia.jpg",
+      "caption": "윈터뷰 농장의 통나무집 기록 사진",
+      "location": "미국 버지니아주",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        1024,
+        729
+      ],
+      "dimensions": [
+        1024,
+        729
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "9828c42d0c29649647f14e8d0ce1b8b8192572a2ac1e32c97c9bcbb3aac85799",
+      "slot": "JFK-7b",
+      "previousFilename": "JFK-7b_Log-cabin.jpg"
+    },
     "YOW-7": {
       "slot": "YOW-7",
       "key": "ottawa",
@@ -5896,6 +8096,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "The Scadding Cabin in Exhibition Place, Toronto. This log cabin was built in 1794, making it Toronto's oldest known surviving house. The sign in front of the cabin says: This log cabin, Toronto’s oldest known surviving house, was constructed for John Scadding in 1794 during the first years of British settlement. Scadding was a government clerk and close friend of Lieutenant-Governor John Graves Simcoe. The cabin stood on the east side of the Don River on a 253-acre land grant that stretched north from Lake Ontario to present-day Danforth Avenue. Scadding lived there until he went back to England with the Simcoes in 1796. When Scadding returned to York 1818, he sold the cabin and its property to farmer William Smith, who used the cabin as an outbuilding. In 1879, the Smith family offered the cabin to the 10-year-old York Pioneers Association; Scadding’s son Henry, a prominent Toronto historian, was a founding member. In the summer of 1879, in an early act of Toronto heritage preservation, the York Pioneers dismantled the cabin and reassembled it at this location for the inaugural Toronto Industrial Exhibition, now the Canadian National Exhibition."
+    },
+    "YOW-7b": {
+      "filename": "YOW-7b_Igloos.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Igloos.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igloos.jpg",
+      "title": "File:Igloos.jpg",
+      "author": "Drawn by unknown artist based on sketches by C.F. Hall and photographed from the book by User:Finetooth",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Igloos.jpg",
+      "caption": "19세기 배핀섬의 눈집을 보여 주는 삽화",
+      "location": "캐나다 배핀섬",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        2012,
+        1164
+      ],
+      "dimensions": [
+        1280,
+        741
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "0bd5e746aaf51c2e657e8649bb5a3d311357d4663373e338a726873c41f44e54",
+      "slot": "YOW-7b",
+      "previousFilename": "YOW-7b_Igloos.jpg"
     },
     "LIS-7": {
       "slot": "LIS-7",
@@ -5924,6 +8149,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "House in Lisbon with Azulejos (tiles)"
     },
+    "LIS-7b": {
+      "filename": "LIS-7b_Santana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_farmhouse_-_Santana_06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_farmhouse_-_Santana_06.jpg",
+      "title": "File:Traditional farmhouse - Santana 06.jpg",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "산타나의 삼각형 초가지붕 농가",
+      "location": "포르투갈 마데이라섬",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        5821,
+        4000
+      ],
+      "dimensions": [
+        1280,
+        880
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "8897cc377035450475805167cb169ba3814940b63425945c576ada0609662cb4",
+      "slot": "LIS-7b",
+      "previousFilename": "LIS-7b_Santana.jpg"
+    },
     "MAD-7": {
       "slot": "MAD-7",
       "key": "madrid",
@@ -5950,6 +8200,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "The Calle Real (Royal Street) in Benamahoma, a village in the municipality Grazalema, Cádiz province, Andalusia, southern Spain. It is one of the so-called \"White towns of Andalusia\"."
+    },
+    "MAD-7b": {
+      "filename": "MAD-7b_Guadix-caves.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuevas_de_Guadix_-_casas.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuevas_de_Guadix_-_casas.jpg",
+      "title": "File:Cuevas de Guadix - casas.jpg",
+      "author": "Enrico Razzetti",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "과딕스의 언덕에 자리한 동굴집",
+      "location": "스페인 그라나다주",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4752,
+        3168
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "f0d5e451faac77f8880278f28ed75edf9c2eaf383b31113222029cd6e003fe4a",
+      "slot": "MAD-7b",
+      "previousFilename": "MAD-7b_Guadix-caves.jpg"
     },
     "FCO-7": {
       "slot": "FCO-7",
@@ -5978,6 +8253,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "A street with trulli houses in Alberobello"
     },
+    "FCO-7b": {
+      "filename": "FCO-7b_Sassi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sassi_di_Matera_street,_Matera,_Italy_(PPL1-Corrected)_julesvernex2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassi_di_Matera_street,_Matera,_Italy_(PPL1-Corrected)_julesvernex2.jpg",
+      "title": "File:Sassi di Matera street, Matera, Italy (PPL1-Corrected) julesvernex2.jpg",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "마테라 사시 지구의 돌집과 골목",
+      "location": "이탈리아 마테라",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4160,
+        5675
+      ],
+      "dimensions": [
+        989,
+        1349
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "04fd6ed5d6e8a1550a8cd7596fa598ec8f60a6ee3268ddf370dcf99d310378d1",
+      "slot": "FCO-7b",
+      "previousFilename": "FCO-7b_Sassi.jpg"
+    },
     "ATH-7": {
       "slot": "ATH-7",
       "key": "athens",
@@ -6004,6 +8304,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "«Χώρα Μυκόνου» This is a photo of a monument in Greece identified by the ID GR-L82-0044 ( wikidata )"
+    },
+    "ATH-7b": {
+      "filename": "ATH-7b_Mani-tower.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maison_tour_%C3%A0_Vathia.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maison_tour_%C3%A0_Vathia.jpg",
+      "title": "File:Maison tour à Vathia.jpg",
+      "author": "Patrice78500",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "바티아 마을의 탑처럼 높은 돌집",
+      "location": "그리스 마니반도",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        3240,
+        4320
+      ],
+      "dimensions": [
+        1012,
+        1350
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "da636755013d6c8ce3c9014b621562ea6dea971d63edca58774e85eabaffc425",
+      "slot": "ATH-7b",
+      "previousFilename": "ATH-7b_Mani-tower.jpg"
     },
     "CDG-7": {
       "slot": "CDG-7",
@@ -6032,6 +8357,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Rue du Rempart-Sud in Eguisheim with its beautiful half-timbered houses."
     },
+    "CDG-7b": {
+      "filename": "CDG-7b_Provencal-mas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mas_(Provencal_Farmhouse).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mas_(Provencal_Farmhouse).jpg",
+      "title": "File:Mas (Provencal Farmhouse).jpg",
+      "author": "SiefkinDR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mas_(Provencal_Farmhouse).jpg",
+      "caption": "프로방스 로뉴 근처의 전통 농가",
+      "location": "프랑스 프로방스",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        3072,
+        2304
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "1d0c6009059854446d53460c60df4a5097c92249ced7cf1740c95fa4b29c91f7",
+      "slot": "CDG-7b",
+      "previousFilename": "CDG-7b_Provencal-mas.jpg"
+    },
     "LHR-7": {
       "slot": "LHR-7",
       "key": "london",
@@ -6058,6 +8408,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Terraced houses on Penwith Road"
+    },
+    "LHR-7b": {
+      "filename": "LHR-7b_Athelhampton.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Athelhampton_House_-_geograph.org.uk_-_1223982.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Athelhampton_House_-_geograph.org.uk_-_1223982.jpg",
+      "title": "File:Athelhampton House - geograph.org.uk - 1223982.jpg",
+      "author": "Mike Searle",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "도싯의 애설햄프턴 저택",
+      "location": "영국 잉글랜드",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        640,
+        420
+      ],
+      "dimensions": [
+        640,
+        420
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "cdd37ff7ffaf75ad79c087f070cbcc447f33020c5a188ad0a28ae508e731f31f",
+      "slot": "LHR-7b",
+      "previousFilename": "LHR-7b_Athelhampton.jpg"
     },
     "BRN-7": {
       "slot": "BRN-7",
@@ -6086,6 +8461,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Emmental farmhouse in Lützelflüh-Grünenmatt, Switzerland . Dating back to 1864 with origins in the 16th century."
     },
+    "BRN-7b": {
+      "filename": "BRN-7b_Alpine-chalet.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ormont-Dessus,_Vers-L%27Eglise,_route_de_Brison_2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ormont-Dessus,_Vers-L%27Eglise,_route_de_Brison_2.jpg",
+      "title": "File:Ormont-Dessus, Vers-L'Eglise, route de Brison 2.jpg",
+      "author": "Leemburg-CH",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "베르레글리즈 마을의 목조 주택",
+      "location": "스위스 보주",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        4560,
+        3040
+      ],
+      "dimensions": [
+        1280,
+        853
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "23685c5403b877607934853974c3d7f09de4841b1325042981c318aa4dc134cf",
+      "slot": "BRN-7b",
+      "previousFilename": "BRN-7b_Alpine-chalet.jpg"
+    },
     "BER-7": {
       "slot": "BER-7",
       "key": "berlin",
@@ -6112,6 +8512,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Höxter, Germany: Timber framed houses in Nagelschmiedstrasse"
+    },
+    "BER-7b": {
+      "filename": "BER-7b_Black-Forest-house.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vogtsbauernhof_1999.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vogtsbauernhof_1999.jpg",
+      "title": "File:Vogtsbauernhof 1999.jpg",
+      "author": "Schwarzwälder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "야외박물관에 보존된 포크츠바우어른호프 농가",
+      "location": "독일 구타흐",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        768,
+        512
+      ],
+      "dimensions": [
+        768,
+        512
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "85a3eceef1c5f498f2a21324a08f77c9f270023c5fea3103c3ba31267dd62d06",
+      "slot": "BER-7b",
+      "previousFilename": "BER-7b_Black-Forest-house.jpg"
     },
     "CPH-7": {
       "slot": "CPH-7",
@@ -6140,6 +8565,31 @@
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Reconstruction of a farm house of the West Jutland heath from around 1800 in the open air museum in Herning in Denmark."
     },
+    "CPH-7b": {
+      "filename": "CPH-7b_Skagen-house.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:SKAGEN_OPEN_AIR_MUSEUM,_SKAGEN,_DENMARK.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SKAGEN_OPEN_AIR_MUSEUM,_SKAGEN,_DENMARK.jpg",
+      "title": "File:SKAGEN OPEN AIR MUSEUM, SKAGEN, DENMARK.jpg",
+      "author": "JERRYE & ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "스카겐 야외박물관의 19세기 어부의 집",
+      "location": "덴마크 스카겐",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        3000,
+        1991
+      ],
+      "dimensions": [
+        1280,
+        849
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "f049d2055eda23d3871df92a9cf201f6c85291b87300366ff4f0eba4700d2cbb",
+      "slot": "CPH-7b",
+      "previousFilename": "CPH-7b_Skagen-house.jpg"
+    },
     "ARN-7": {
       "slot": "ARN-7",
       "key": "stockholm",
@@ -6166,6 +8616,31 @@
       "action": "added",
       "reviewedAt": "2026-12-04",
       "sourceDescription": "Falu red cottage in the forest next to Myrstigen hiking trail in Brastad, Lysekil Municipality, Sweden."
+    },
+    "ARN-7b": {
+      "filename": "ARN-7b_Bommars.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bommars_01.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bommars_01.JPG",
+      "title": "File:Bommars 01.JPG",
+      "author": "Hans Lindqvist",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "헬싱란드 보마르스 농가의 바깥 모습",
+      "location": "스웨덴 유스달",
+      "kind": "지역별 옛집의 예",
+      "sourceDimensions": [
+        2848,
+        2136
+      ],
+      "dimensions": [
+        1280,
+        960
+      ],
+      "action": "added",
+      "changes": "원본 비율을 유지한 화면용 JPEG 저장. 추가 자르기 없음.",
+      "sha256": "66e7dbca71f15521e800020f7d59ab781ae895936f067f317fc61a1b7c67bca4",
+      "slot": "ARN-7b",
+      "previousFilename": "ARN-7b_Bommars.jpg"
     }
   },
   "contentSources": {
@@ -7116,6 +9591,963 @@
           "topic": "촬영 대상·실제 지역·사진에 보이는 주거 구조 확인"
         }
       ]
+    }
+  },
+  "topics": {
+    "ICN-2": {
+      "name": "봄꽃",
+      "t": "봄에는 날이 풀리면서 벚꽃이 피어요. 사진은 서울 북쪽에 있는 경기도 동두천의 봄 풍경이에요."
+    },
+    "ICN-2b": {
+      "name": "여름 장마",
+      "t": "서울의 여름에는 비가 여러 날 이어지는 장마철이 있어요. 비 내리는 종로 거리에서 우산을 찾아보세요."
+    },
+    "ICN-2c": {
+      "name": "겨울눈",
+      "t": "겨울에는 기온이 낮아지고 눈이 내리기도 해요. 탑골공원의 지붕과 나뭇가지에 눈이 쌓였어요."
+    },
+    "PUS-2": {
+      "name": "여름 바다",
+      "t": "여름에는 부산의 해운대 해수욕장을 찾는 사람이 많아요. 햇볕을 가려 주는 물건이 보이나요?"
+    },
+    "PUS-2b": {
+      "name": "겨울 거리",
+      "t": "바다의 영향을 받는 부산은 겨울에 서울보다 대체로 따뜻해요. 그래도 가끔은 사진처럼 눈이 내려요."
+    },
+    "HND-2": {
+      "name": "교토의 가을",
+      "t": "일본에는 사계절이 있어요. 가을이 되면 교토의 나뭇잎이 붉거나 노랗게 물들어요."
+    },
+    "HND-2b": {
+      "name": "홋카이도의 겨울",
+      "t": "북쪽 홋카이도는 겨울이 춥고 눈이 많이 오는 곳이 있어요. 얼어붙은 호수와 눈 덮인 산을 살펴보세요."
+    },
+    "TPE-2": {
+      "name": "남쪽 바닷가",
+      "t": "대만 남쪽 컨딩은 북쪽 타이베이보다 겨울이 따뜻한 편이에요. 바닷가에 어떤 식물이 보이나요?"
+    },
+    "TPE-2b": {
+      "name": "타이베이의 비",
+      "t": "대만은 여름에 덥고 비가 많이 와요. 북쪽 타이베이의 겨울은 서늘한 편이에요. 비 오는 거리의 모습을 살펴보세요."
+    },
+    "PEK-2": {
+      "name": "베이징의 겨울",
+      "t": "중국은 땅이 넓어 지역마다 날씨가 달라요. 베이징의 겨울은 춥고 사진처럼 눈이 올 때도 있어요."
+    },
+    "PEK-2b": {
+      "name": "베이징의 여름",
+      "t": "베이징은 여름에 덥고 겨울보다 비가 많이 와요. 이화원의 연못에서는 여름에 연꽃을 볼 수 있어요."
+    },
+    "MNL-2": {
+      "name": "마닐라의 바닷가",
+      "t": "필리핀은 대체로 일 년 내내 더워요. 마닐라의 바닷가 길을 따라 야자나무가 줄지어 있어요."
+    },
+    "MNL-2b": {
+      "name": "비바람",
+      "t": "마닐라에는 비가 많이 내리는 시기가 있어요. 폭풍이 가까이 온 사진에서 하늘과 구름의 색을 살펴보세요."
+    },
+    "MNL-2c": {
+      "name": "높은 산",
+      "t": "산 위로 올라가면 낮은 곳보다 대체로 서늘해요. 벵게트의 높은 산 사이로 구름이 걸려 있어요."
+    },
+    "SIN-2": {
+      "name": "비가 갠 밤",
+      "t": "적도 가까이에 있는 싱가포르는 일 년 내내 비가 자주 와요. 소나기가 지나간 뒤의 밤 풍경이에요."
+    },
+    "SIN-2b": {
+      "name": "맑은 한낮",
+      "t": "싱가포르는 일 년 내내 덥고 습한 편이에요. 맑은 날 한낮에는 햇볕을 피할 그늘이 반갑겠지요?"
+    },
+    "DEL-2": {
+      "name": "계절풍과 비",
+      "t": "인도의 여러 지역에서는 계절에 따라 바람의 방향이 바뀌어요. 바다에서 불어오는 습한 바람이 많은 비를 몰고 와요."
+    },
+    "DEL-2b": {
+      "name": "북쪽의 눈산",
+      "t": "북쪽의 높은 산에서는 기온이 낮아 눈을 볼 수 있어요. 잔스카르의 산과 그 아래 마을을 비교해 보세요."
+    },
+    "IST-2": {
+      "name": "지중해의 여름",
+      "t": "튀르키예 남쪽은 지중해와 맞닿아 있어요. 이곳의 여름은 대체로 덥고 건조해요."
+    },
+    "IST-2b": {
+      "name": "동쪽의 높은 산",
+      "t": "내륙과 높은 산은 겨울에 춥고 눈이 와요. 동쪽의 아라라트산 꼭대기에 남은 눈을 찾아보세요."
+    },
+    "CAI-2": {
+      "name": "사막의 낮",
+      "t": "이집트에는 비가 아주 적게 오는 사막이 넓게 펼쳐져 있어요. 햇볕이 내리쬐는 낮에는 모래가 뜨거워져요."
+    },
+    "CAI-2b": {
+      "name": "사막의 밤",
+      "t": "사막에서는 해가 지면 기온이 크게 떨어지기도 해요. 낮과 밤에 입을 옷을 각각 골라 볼까요?"
+    },
+    "NBO-2": {
+      "name": "사바나",
+      "t": "케냐에는 비가 많이 오는 때와 적게 오는 때가 뚜렷한 초원이 있어요. 사진은 마사이마라의 사바나예요."
+    },
+    "NBO-2b": {
+      "name": "인도양 바닷가",
+      "t": "디아니 해변처럼 낮은 바닷가는 대체로 덥고 습해요. 높은 곳에 있는 나이로비는 이곳보다 서늘한 편이에요."
+    },
+    "SYD-2": {
+      "name": "시드니의 여름",
+      "t": "남반구에 있는 시드니는 우리나라와 계절이 반대예요. 12월에는 여름이 찾아와요. 본다이 해변을 살펴보세요."
+    },
+    "SYD-2b": {
+      "name": "건조한 내륙",
+      "t": "오스트레일리아 한가운데에는 비가 적은 곳이 많아요. 커다란 바위 울루루 주변의 땅과 풀을 살펴보세요."
+    },
+    "HNL-2": {
+      "name": "바닷가의 무지개",
+      "t": "하와이의 바닷가는 대체로 일 년 내내 따뜻해요. 마우이섬의 바다 위로 무지개가 떠 있어요."
+    },
+    "HNL-2b": {
+      "name": "산꼭대기의 눈",
+      "t": "하와이에도 눈이 내릴까요? 하와이섬의 마우나케아는 아주 높아서 꼭대기에 눈이 쌓이기도 해요."
+    },
+    "GRU-2": {
+      "name": "아마존의 비",
+      "t": "아마존 지역은 덥고 비가 많이 내려요. 마나우스 근처의 열대 우림에는 나무들이 빽빽하게 자라요."
+    },
+    "GRU-2b": {
+      "name": "남부의 서리",
+      "t": "브라질 남쪽에는 기온이 많이 내려가는 계절도 있어요. 추운 날 풀잎에 얼음 결정이 붙은 모습을 서리라고 해요."
+    },
+    "EZE-2": {
+      "name": "남쪽의 빙하",
+      "t": "남쪽 파타고니아에는 추운 곳이 많아요. 오랜 세월 쌓인 눈이 두꺼운 얼음으로 변해 천천히 흘러가는 것을 빙하라고 해요."
+    },
+    "EZE-2b": {
+      "name": "북쪽의 숲",
+      "t": "북쪽 미시오네스주는 따뜻하고 비가 많이 내려요. 남반구에 있는 아르헨티나는 우리나라와 계절이 반대예요."
+    },
+    "MEX-2": {
+      "name": "북쪽의 사막",
+      "t": "멕시코 북쪽에는 비가 적은 곳이 많아요. 소노라 사막에서 자라는 커다란 선인장을 찾아보세요."
+    },
+    "MEX-2b": {
+      "name": "남쪽의 숲",
+      "t": "멕시코 남쪽에는 비가 많이 오는 곳도 있어요. 치아파스주의 폭포 주변을 덮은 나무들을 북쪽 사막과 비교해 보세요."
+    },
+    "JFK-2": {
+      "name": "겨울의 공원",
+      "t": "뉴욕에는 사계절이 있어요. 겨울에는 춥고 눈이 오기도 해요. 센트럴 파크에 눈이 쌓였어요."
+    },
+    "JFK-2b": {
+      "name": "여름의 공원",
+      "t": "뉴욕의 여름은 덥고 습한 날이 많아요. 같은 센트럴 파크에서 나무의 색과 사람들의 활동이 어떻게 달라졌나요?"
+    },
+    "YOW-2": {
+      "name": "오타와의 겨울",
+      "t": "캐나다의 수도 오타와는 겨울에 아주 추워요. 리도 운하의 얼음이 충분히 두꺼워지면 스케이트장으로 열리기도 해요."
+    },
+    "YOW-2b": {
+      "name": "밴쿠버의 여름",
+      "t": "캐나다 서쪽 밴쿠버의 여름 풍경이에요. 캐나다는 땅이 넓어서 지역과 계절에 따라 날씨가 많이 달라요."
+    },
+    "LIS-2": {
+      "name": "마데이라섬",
+      "t": "포르투갈 본토는 여름에 대체로 덥고 건조해요. 사진 속 마데이라섬은 대서양에 있어 본토와 날씨가 조금 달라요."
+    },
+    "LIS-2b": {
+      "name": "리스본의 겨울비",
+      "t": "포르투갈의 수도 리스본은 겨울이 비교적 포근해요. 여름보다 비가 자주 내려요. 젖은 길에 비친 빛을 찾아보세요."
+    },
+    "MAD-2": {
+      "name": "올리브밭",
+      "t": "스페인은 지역마다 날씨가 달라요. 동쪽 카탈루냐에는 여름이 덥고 건조한 곳이 있어요. 올리브나무가 줄지어 자라고 있네요."
+    },
+    "MAD-2b": {
+      "name": "겨울의 산",
+      "t": "마드리드는 여름에 덥지만 겨울에는 추워요. 근처 나바세라다 고개에는 사진처럼 눈이 쌓이기도 해요."
+    },
+    "FCO-2": {
+      "name": "남쪽 바닷가",
+      "t": "이탈리아 남쪽 아말피 해안은 여름에 햇볕이 강하고 비가 적게 내려요. 바다와 맞닿은 마을을 살펴보세요."
+    },
+    "FCO-2b": {
+      "name": "북쪽의 눈산",
+      "t": "북쪽 돌로미티산맥은 겨울에 춥고 눈이 많이 와요. 남쪽 해안과 비교해 어떤 옷을 준비하면 좋을까요?"
+    },
+    "ATH-2": {
+      "name": "섬의 여름",
+      "t": "그리스에는 여름이 덥고 건조한 곳이 많아요. 산토리니섬의 하늘과 바다, 하얀 건물을 살펴보세요."
+    },
+    "ATH-2b": {
+      "name": "겨울의 산",
+      "t": "그리스는 겨울에 여름보다 비가 더 자주 오는 곳이 많아요. 파르나소스산처럼 높은 산에는 눈도 쌓여요."
+    },
+    "CDG-2": {
+      "name": "파리의 가을",
+      "t": "프랑스에는 사계절이 있어요. 가을이 된 파리의 길에 낙엽이 떨어졌어요. 나무의 색을 살펴보세요."
+    },
+    "CDG-2b": {
+      "name": "남쪽의 여름",
+      "t": "남쪽 지중해 바닷가는 여름에 햇볕이 강하고 건조한 편이에요. 카시 근처의 맑은 바다를 살펴보세요."
+    },
+    "CDG-2c": {
+      "name": "알프스의 눈",
+      "t": "알프스산맥의 높은 곳에는 눈이 오래 남아요. 사진은 프랑스 샤모니에서 8월에 찍은 모습이에요."
+    },
+    "LHR-2": {
+      "name": "비 오는 날",
+      "t": "영국은 날씨가 자주 바뀌어요. 런던의 웨스트민스터 다리 근처에서 사람들이 비를 피하는 모습을 찾아보세요."
+    },
+    "LHR-2b": {
+      "name": "맑은 날",
+      "t": "영국에는 비가 오다가 금세 하늘이 개는 날도 있어요. 파란 하늘 아래에 런던의 타워 브리지가 보여요."
+    },
+    "BRN-2": {
+      "name": "산 위의 눈",
+      "t": "스위스 알프스의 높은 산은 아래보다 기온이 낮아요. 산장 가까이 쌓인 눈을 살펴보세요."
+    },
+    "BRN-2b": {
+      "name": "산 아래 호수",
+      "t": "여름이 된 툰 호수 주변의 모습이에요. 높은 산보다 따뜻한 호숫가에는 포도밭도 있어요."
+    },
+    "BER-2": {
+      "name": "겨울 시장",
+      "t": "독일에는 사계절이 있어요. 드레스덴에서는 추운 겨울에 크리스마스 시장이 열려요."
+    },
+    "BER-2b": {
+      "name": "여름 강가",
+      "t": "베를린 하펠강 주변의 여름 풍경이에요. 겨울 시장과 비교하면 나뭇잎과 사람들의 옷차림이 어떻게 다를까요?"
+    },
+    "CPH-2": {
+      "name": "비 오는 거리",
+      "t": "덴마크는 바닷바람이 불고 비가 자주 와요. 코펜하겐에서 비를 맞으며 자전거를 타는 사람들이 보여요."
+    },
+    "CPH-2b": {
+      "name": "눈 덮인 공원",
+      "t": "덴마크는 여름이 비교적 서늘하고 겨울은 추워요. 코펜하겐의 로센보르성 앞에 눈이 쌓였어요."
+    },
+    "ARN-2": {
+      "name": "겨울밤의 오로라",
+      "t": "스웨덴 북쪽은 겨울이 길고 추워요. 키루나처럼 북쪽에 있는 곳에서는 어두운 밤하늘에 오로라가 보이기도 해요."
+    },
+    "ARN-2b": {
+      "name": "여름의 백야",
+      "t": "아주 북쪽에서는 여름에 한밤중에도 해가 지지 않는 날이 있어요. 아비스코에서 찍은 사진 속 해를 찾아보세요."
+    },
+    "ICN-3": {
+      "name": "비빔밥",
+      "t": "밥 위에 나물과 여러 재료를 올려요. 그릇 안에서 양념과 함께 골고루 비벼 먹어요."
+    },
+    "ICN-3b": {
+      "name": "배추김치",
+      "t": "배추를 소금에 절인 다음 양념을 발라요. 시간이 지나면서 김치가 익어 맛과 향이 달라져요.",
+      "url": "https://en.wikipedia.org/?curid=178952"
+    },
+    "PUS-3": {
+      "name": "돼지국밥",
+      "t": "돼지고기와 뜨거운 국물에 밥을 말아 먹어요. 부산에서 즐겨 먹는 음식 가운데 하나예요."
+    },
+    "PUS-3b": {
+      "name": "밀면",
+      "t": "밀가루로 만든 면을 차가운 육수에 담거나 양념에 비벼 먹어요. 부산에서 더운 날에 즐겨 찾는 국수예요.",
+      "url": "https://en.wikipedia.org/?curid=31932076"
+    },
+    "HND-3": {
+      "name": "스시",
+      "t": "식초로 맛을 낸 밥에 생선이나 달걀 같은 재료를 곁들여요. 어떤 재료를 올렸는지 찾아보세요."
+    },
+    "HND-3b": {
+      "name": "라멘",
+      "t": "면을 따뜻한 국물에 담고 여러 재료를 올려요. 사진은 간장으로 국물 맛을 낸 도쿄식 라멘이에요.",
+      "url": "https://en.wikipedia.org/?curid=37969"
+    },
+    "TPE-3": {
+      "name": "우육면",
+      "t": "소고기를 푹 끓인 국물에 국수를 넣어요. 고기와 푸른 채소를 얹어 함께 먹기도 해요."
+    },
+    "TPE-3b": {
+      "name": "버블티",
+      "t": "대만에서 시작된 음료예요. 차에 우유를 섞고 타피오카라는 재료로 만든 쫄깃한 알갱이를 넣기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=4045"
+    },
+    "PEK-3": {
+      "name": "베이징 오리구이",
+      "t": "껍질이 바삭하도록 구운 오리고기를 얇게 썰어요. 얇은 전병에 채소와 소스를 넣고 싸 먹기도 해요."
+    },
+    "PEK-3b": {
+      "name": "자오쯔",
+      "t": "얇게 민 반죽에 고기나 채소로 만든 소를 넣고 가장자리를 꼭꼭 붙인 만두예요. 물에 삶아서 먹기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=47840375"
+    },
+    "MNL-3": {
+      "name": "할로할로",
+      "t": "잘게 간 얼음에 과일과 여러 재료를 올려요. 재료를 섞어 먹는 시원한 간식이에요."
+    },
+    "MNL-3b": {
+      "name": "아도보",
+      "t": "고기를 식초와 마늘 등으로 맛을 내어 익힌 요리예요. 간장을 넣기도 해요. 밥과 함께 먹으면 어떤 맛일까요?",
+      "url": "https://en.wikipedia.org/?curid=21699434"
+    },
+    "SIN-3": {
+      "name": "치킨라이스",
+      "t": "닭고기와 닭 육수로 지은 밥을 함께 먹어요. 작은 그릇에 담긴 소스를 곁들이기도 해요."
+    },
+    "SIN-3b": {
+      "name": "카통 락사",
+      "t": "싱가포르에서 즐겨 먹는 국수예요. 코코넛 밀크가 들어간 국물에 짧게 자른 면을 넣어 숟가락으로 떠먹기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=49108000"
+    },
+    "DEL-3": {
+      "name": "탈리",
+      "t": "큰 접시 하나에 밥이나 빵, 여러 반찬을 담아 먹어요. 지역마다 접시에 올리는 음식이 달라요."
+    },
+    "DEL-3b": {
+      "name": "마살라 도사",
+      "t": "쌀과 콩을 갈아 만든 반죽을 얇고 넓게 구워요. 감자에 향신료를 넣고 익혀서 안에 채우기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=359147"
+    },
+    "IST-3": {
+      "name": "바클라바",
+      "t": "얇은 반죽을 겹겹이 쌓고 그 사이에 견과류를 넣어 구워요. 달콤한 시럽도 뿌려요."
+    },
+    "IST-3b": {
+      "name": "아다나 케밥",
+      "t": "양념한 다진 고기를 기다란 꼬치에 붙여 불에 구워요. 튀르키예 아다나 지역의 이름을 딴 케밥이에요.",
+      "url": "https://en.wikipedia.org/?curid=3089403"
+    },
+    "CAI-3": {
+      "name": "코샤리",
+      "t": "밥과 국수, 콩을 한 그릇에 담고 토마토소스와 튀긴 양파를 올려 먹어요."
+    },
+    "CAI-3b": {
+      "name": "풀 메다메스",
+      "t": "잠두라는 콩을 푹 익힌 요리예요. 기름과 레몬즙으로 맛을 내고 빵과 함께 먹기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=2243880"
+    },
+    "NBO-3": {
+      "name": "우갈리",
+      "t": "옥수수가루를 물에 넣어 되직하게 익혀요. 채소나 고기 요리를 곁들여 먹어요."
+    },
+    "NBO-3b": {
+      "name": "만다지",
+      "t": "밀가루 반죽을 기름에 튀긴 동아프리카의 간식이에요. 케냐에서는 차와 함께 먹기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=25063762"
+    },
+    "SYD-3": {
+      "name": "미트파이",
+      "t": "바삭한 파이 반죽 안에 고기와 소스를 채워 구워요. 손에 들고 먹기 좋은 작은 파이도 있어요."
+    },
+    "SYD-3b": {
+      "name": "앤잭 비스킷",
+      "t": "오스트레일리아와 뉴질랜드에서 만드는 과자예요. 납작하게 누른 귀리와 달콤한 시럽 등을 섞어 구워요.",
+      "url": "https://en.wikipedia.org/?curid=67079"
+    },
+    "HNL-3": {
+      "name": "포케",
+      "t": "하와이에서는 생선을 작게 썰어 양념한 포케를 먹어요. 밥과 채소를 곁들인 포케 볼도 있어요."
+    },
+    "HNL-3b": {
+      "name": "로코모코",
+      "t": "밥 위에 납작하게 구운 다진 고기와 달걀 프라이를 올려요. 갈색 소스를 곁들여 먹는 하와이 음식이에요.",
+      "url": "https://en.wikipedia.org/?curid=1997594"
+    },
+    "GRU-3": {
+      "name": "슈하스쿠",
+      "t": "고기를 꼬치에 꿰거나 석쇠에 올려 불에 구워요. 여러 종류의 고기와 반찬을 함께 먹어요."
+    },
+    "GRU-3b": {
+      "name": "페이조아다",
+      "t": "브라질에서는 검은콩과 고기를 함께 푹 끓여 만들어요. 밥이나 채소, 오렌지를 곁들이기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=623596"
+    },
+    "EZE-3": {
+      "name": "아사도",
+      "t": "여러 부위의 고기를 불에 구워 먹어요. 가족이나 친구들이 모여서 함께 즐기기도 해요."
+    },
+    "EZE-3b": {
+      "name": "엠파나다",
+      "t": "반죽에 다진 고기 같은 재료를 넣고 반달 모양으로 접어요. 오븐에 굽기도 하고 기름에 튀기기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=509059"
+    },
+    "MEX-3": {
+      "name": "타코",
+      "t": "옥수수나 밀가루로 만든 얇고 둥근 토르티야에 고기나 채소를 올려요. 손으로 접어서 먹기 좋아요."
+    },
+    "MEX-3b": {
+      "name": "타말",
+      "t": "옥수수 반죽에 고기 같은 재료를 채우고 옥수수 껍질이나 바나나 잎에 싸서 쪄요. 먹을 때는 겉의 잎을 벗겨요.",
+      "url": "https://en.wikipedia.org/?curid=64495"
+    },
+    "JFK-3": {
+      "name": "뉴욕식 피자",
+      "t": "얇고 커다란 피자를 조각으로 잘라요. 넓은 한 조각을 반으로 접어 들고 먹기도 해요."
+    },
+    "JFK-3b": {
+      "name": "베이글",
+      "t": "가운데 구멍이 있는 빵이에요. 반죽을 물에 살짝 데친 뒤에 구워서 쫄깃해요. 뉴욕에서는 크림치즈를 발라 먹기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=214049"
+    },
+    "YOW-3": {
+      "name": "메이플 시럽",
+      "t": "단풍나무에서 나온 수액을 졸이면 달콤한 시럽이 돼요. 팬케이크 위에 뿌려 먹기도 해요."
+    },
+    "YOW-3b": {
+      "name": "푸틴",
+      "t": "캐나다 퀘벡에서 시작된 요리예요. 감자튀김 위에 작은 치즈 덩어리와 따뜻한 갈색 소스를 얹어요.",
+      "url": "https://en.wikipedia.org/?curid=74167"
+    },
+    "LIS-3": {
+      "name": "파스텔 드 나타",
+      "t": "겹겹이 바삭한 반죽 안에 부드러운 달걀 크림을 채워 구워요. 에그타르트의 한 종류예요."
+    },
+    "LIS-3b": {
+      "name": "바칼랴우 아 브라스",
+      "t": "소금에 절여 말린 대구를 물에 불려 잘게 찢어요. 가늘게 썬 감자와 양파, 달걀을 넣어 익혀요.",
+      "url": "https://en.wikipedia.org/?curid=999453"
+    },
+    "MAD-3": {
+      "name": "파에야",
+      "t": "넓고 얕은 팬에 쌀을 넣고 육수와 함께 익혀요. 고기나 채소, 해산물 등 다양한 재료를 넣어요."
+    },
+    "MAD-3b": {
+      "name": "가스파초",
+      "t": "토마토와 여러 채소를 갈아서 차갑게 먹는 수프예요. 더운 여름에 스페인 남쪽에서 즐겨 먹어요.",
+      "url": "https://en.wikipedia.org/?curid=12357"
+    },
+    "FCO-3": {
+      "name": "나폴리식 피자",
+      "t": "둥글게 편 반죽 위에 토마토와 치즈 등을 올려 구워요. 가장자리가 도톰하게 부풀어 올라요."
+    },
+    "FCO-3b": {
+      "name": "파스타",
+      "t": "반죽을 길게 뽑기도 하고 짧게 자르기도 해요. 사진에서 리본처럼 납작한 면과 가느다란 면을 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=23871"
+    },
+    "ATH-3": {
+      "name": "수블라키",
+      "t": "고기를 작은 조각으로 잘라 꼬치에 꿰어 구워요. 빵이나 채소와 함께 먹기도 해요."
+    },
+    "ATH-3b": {
+      "name": "그리스식 샐러드",
+      "t": "토마토와 오이, 올리브 등에 하얀 페타 치즈를 곁들여요. 사진에서 어떤 색의 재료들이 보이나요?",
+      "url": "https://en.wikipedia.org/?curid=1034458"
+    },
+    "CDG-3": {
+      "name": "크루아상",
+      "t": "반죽에 버터를 넣고 여러 번 접어 얇은 층을 만들어요. 구우면 켜켜이 생긴 빵 껍질이 바삭해져요."
+    },
+    "CDG-3b": {
+      "name": "바게트",
+      "t": "길고 가느다란 모양의 빵이에요. 겉은 바삭하고 속은 부드러워요. 사진에서 빵 위에 낸 칼집을 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=299848"
+    },
+    "LHR-3": {
+      "name": "피시 앤 칩스",
+      "t": "생선에 반죽을 입혀 튀긴 뒤 두툼한 감자튀김과 함께 먹어요. 소스나 식초를 곁들이기도 해요."
+    },
+    "LHR-3b": {
+      "name": "스콘",
+      "t": "밀가루와 버터 등을 섞어 구운 빵이에요. 반으로 갈라 잼이나 크림을 발라 먹기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=279562"
+    },
+    "BRN-3": {
+      "name": "치즈 퐁뒤",
+      "t": "따뜻하게 녹인 치즈에 빵 조각을 찍어 먹어요. 여러 사람이 냄비를 가운데 놓고 둘러앉아 먹기도 해요."
+    },
+    "BRN-3b": {
+      "name": "뢰스티",
+      "t": "감자를 가늘게 채 썰거나 굵게 갈아서 팬에 넓게 펴요. 앞뒤를 노릇하게 구운 스위스의 감자 요리예요.",
+      "url": "https://en.wikipedia.org/?curid=849914"
+    },
+    "BER-3": {
+      "name": "소시지",
+      "t": "독일에는 굵기와 맛이 다른 소시지가 많아요. 빵이나 감자와 함께 먹기도 해요."
+    },
+    "BER-3b": {
+      "name": "프레첼",
+      "t": "가늘고 길게 늘인 반죽을 매듭처럼 꼬아서 구워요. 굵은 소금을 뿌린 것도 있어요. 반죽이 몇 번 교차하는지 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=213589"
+    },
+    "CPH-3": {
+      "name": "스뫼레브뢰드",
+      "t": "빵 한 장 위에 생선이나 고기, 채소를 올려요. 위를 다른 빵으로 덮지 않아 재료가 잘 보여요."
+    },
+    "CPH-3b": {
+      "name": "데니시 페이스트리",
+      "t": "버터를 넣고 여러 겹으로 접은 반죽을 구운 빵이에요. 과일이나 크림을 올리기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=181327"
+    },
+    "ARN-3": {
+      "name": "미트볼",
+      "t": "동그란 고기완자를 소스와 함께 먹어요. 감자나 빨간 링곤베리 잼을 곁들이기도 해요."
+    },
+    "ARN-3b": {
+      "name": "계피빵",
+      "t": "반죽 위에 계피와 설탕을 바르고 돌돌 말아서 구워요. 스웨덴에서는 이 빵을 카넬불레라고 불러요.",
+      "url": "https://en.wikipedia.org/?curid=1032733"
+    },
+    "ICN-4": {
+      "name": "한복",
+      "t": "우리나라의 전통 옷이에요. 저고리와 치마 또는 바지를 갖춰 입어요. 명절과 결혼식 같은 특별한 날에 입기도 해요."
+    },
+    "ICN-4b": {
+      "name": "까치두루마기",
+      "t": "어린이가 설날 등에 입던 알록달록한 겉옷이에요. 소매와 옷깃, 옷자락에서 서로 다른 색을 찾아보세요.",
+      "url": "https://folkency.nfm.go.kr/topic/detail/6896"
+    },
+    "PUS-4": {
+      "name": "한복",
+      "t": "한복 가게에는 색과 무늬가 다른 옷이 많이 걸려 있어요. 사진은 서울 동대문시장의 모습이에요."
+    },
+    "PUS-4b": {
+      "name": "색동저고리",
+      "t": "여러 가지 색의 천을 이어 붙여 소매를 꾸민 저고리예요. 어린이들이 명절이나 돌잔치에 입기도 해요.",
+      "url": "https://folkency.nfm.go.kr/topic/detail/7064"
+    },
+    "HND-4": {
+      "name": "기모노",
+      "t": "넓은 소매가 달린 일본의 전통 옷이에요. 옷을 몸에 감싸고 허리에 오비라는 넓은 띠를 둘러요."
+    },
+    "HND-4b": {
+      "name": "유카타",
+      "t": "얇고 가볍게 만든 기모노의 한 종류예요. 더운 여름에 축제를 구경하러 갈 때 입기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=148876"
+    },
+    "TPE-4": {
+      "name": "아미족 축제복",
+      "t": "대만에는 여러 원주민 공동체가 살아요. 사진은 아미족 사람들이 수확을 기념하는 일리신 축제에서 입은 전통 옷이에요."
+    },
+    "TPE-4b": {
+      "name": "하카인의 웃옷",
+      "t": "대만의 하카인들은 남색 천으로 긴 웃옷을 만들어 입기도 했어요. 옛 흑백 사진에서 목과 옷깃의 모양을 살펴보세요."
+    },
+    "PEK-4": {
+      "name": "치파오",
+      "t": "목 옆으로 여며지는 옷깃이 특징인 중국 옷이에요. 천의 색과 무늬가 다양하고 특별한 날에 입기도 해요."
+    },
+    "PEK-4b": {
+      "name": "한푸",
+      "t": "중국 한족의 전통 옷을 아울러 부르는 말이에요. 사진은 옛 옷의 모양을 살려 오늘날 다시 만든 한푸예요.",
+      "url": "https://en.wikipedia.org/?curid=39512776"
+    },
+    "MNL-4": {
+      "name": "바롱",
+      "t": "수를 놓아 꾸민 얇은 셔츠예요. 결혼식이나 중요한 행사에서 바지 위로 꺼내 입기도 해요."
+    },
+    "MNL-4b": {
+      "name": "바로트 사야",
+      "t": "웃옷과 긴 치마를 갖춰 입는 필리핀 전통 옷이에요. 후안 루나의 그림에서 소매와 치마가 어떻게 퍼지는지 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=11933316"
+    },
+    "SIN-4": {
+      "name": "칭게이 공연복",
+      "t": "싱가포르에서는 여러 문화의 사람들이 함께 행진하는 칭게이 축제가 열려요. 사진은 축제에서 공연할 때 입은 옷이에요."
+    },
+    "SIN-4b": {
+      "name": "케바야",
+      "t": "동남아시아 여러 지역에서 입는 앞이 열리는 웃옷이에요. 싱가포르의 페라나칸 공동체에서도 입었어요. 꽃무늬를 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=2792633"
+    },
+    "DEL-4": {
+      "name": "사리",
+      "t": "긴 천을 몸에 두르는 인도의 전통 옷이에요. 지역에 따라 천을 두르는 방법과 무늬가 달라요."
+    },
+    "DEL-4b": {
+      "name": "도티",
+      "t": "긴 천을 허리에 두르고 다리 사이로 넘겨 고정하기도 해요. 사진 속 무용수가 입은 옷의 주름을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=480528"
+    },
+    "IST-4": {
+      "name": "체르케스 춤옷",
+      "t": "튀르키예에는 여러 공동체가 살아요. 사진은 반디르마에서 체르케스 전통 춤을 출 때 입은 공연복이에요."
+    },
+    "IST-4b": {
+      "name": "페스",
+      "t": "오스만 제국 시절에 쓰던 모자의 한 종류예요. 챙이 없고 꼭대기에 술이 달려 있어요. 사진에서 술은 무슨 색인가요?",
+      "url": "https://en.wikipedia.org/?curid=322747"
+    },
+    "CAI-4": {
+      "name": "갈라비야",
+      "t": "소매와 옷자락이 넉넉한 긴 옷이에요. 이집트 룩소르에서 갈라비야를 입은 사람을 살펴보세요."
+    },
+    "CAI-4b": {
+      "name": "왕비의 관",
+      "t": "고대 이집트에서는 왕과 왕비가 특별한 관을 썼어요. 네페르티티 왕비의 모습을 담은 조각에서 높이 솟은 관을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=243495"
+    },
+    "NBO-4": {
+      "name": "마사이의 슈카",
+      "t": "케냐와 탄자니아 등에 사는 마사이 사람들이 몸에 두르는 천이에요. 색과 무늬가 다양해요."
+    },
+    "NBO-4b": {
+      "name": "캉가",
+      "t": "케냐를 비롯한 동아프리카에서 두르는 직사각형 천이에요. 테두리와 가운데의 무늬가 다르고 글귀가 들어가기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=7105215"
+    },
+    "SYD-4": {
+      "name": "아쿠브라 모자",
+      "t": "챙이 넓어 야외에서 얼굴을 햇빛으로부터 가려 줘요. 사진은 1927년에 찍은 옷차림이에요."
+    },
+    "SYD-4b": {
+      "name": "군인의 모자",
+      "t": "오스트레일리아 군인은 행사 때 챙 한쪽을 접어 올린 모자를 쓰기도 해요. 사진에서 모자 양쪽의 모양을 비교해 보세요.",
+      "url": "https://en.wikipedia.org/?curid=478602"
+    },
+    "HNL-4": {
+      "name": "알로하 셔츠",
+      "t": "하와이에서 꽃이나 나뭇잎 같은 무늬가 있는 셔츠를 볼 수 있어요. 사진 속 셔츠에는 어떤 무늬가 있나요?"
+    },
+    "HNL-4b": {
+      "name": "레이",
+      "t": "하와이에서는 꽃이나 잎 등을 엮어 만든 장식을 선물하기도 해요. 환영하거나 축하하는 마음을 담아 목에 걸어 줘요.",
+      "url": "https://en.wikipedia.org/?curid=696202"
+    },
+    "GRU-4": {
+      "name": "프레부 공연복",
+      "t": "브라질의 카니발에서는 다양한 공연 옷을 볼 수 있어요. 사진은 1967년 리우 축제에서 프레부 춤을 출 때 입은 옷이에요."
+    },
+    "GRU-4b": {
+      "name": "바이아나 옷차림",
+      "t": "브라질 바이아 지역의 전통 옷차림 가운데 하나예요. 넓게 퍼지는 치마와 머리에 두른 천을 찾아보세요."
+    },
+    "EZE-4": {
+      "name": "가우초 옷차림",
+      "t": "가우초는 말을 타고 가축을 돌보던 사람들이에요. 사진에서 모자와 넉넉한 바지를 찾아보세요."
+    },
+    "EZE-4b": {
+      "name": "판초",
+      "t": "가운데 구멍으로 머리를 넣어 어깨에 걸치는 겉옷이에요. 살타 지역의 가우초들이 두른 판초의 색을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=928447"
+    },
+    "MEX-4": {
+      "name": "차로의 모자",
+      "t": "차로는 멕시코의 전통 승마 문화를 이어 가는 사람들이에요. 말에 탄 차로의 챙이 넓은 모자 솜브레로를 살펴보세요."
+    },
+    "MEX-4b": {
+      "name": "우이필",
+      "t": "멕시코와 중앙아메리카의 여러 원주민 공동체가 입는 웃옷이에요. 지역에 따라 실의 색과 무늬가 달라요.",
+      "url": "https://en.wikipedia.org/?curid=3822302"
+    },
+    "JFK-4": {
+      "name": "청바지와 티셔츠",
+      "t": "뉴욕에서도 볼 수 있는 편한 일상복이에요. 지금은 세계 여러 나라에서 입어요."
+    },
+    "JFK-4b": {
+      "name": "카우보이모자",
+      "t": "미국 서부에서 말을 타고 소를 돌보던 사람들이 쓰던 모자예요. 넓은 챙이 얼굴과 목에 그늘을 만들어 줘요.",
+      "url": "https://en.wikipedia.org/?curid=1059971"
+    },
+    "YOW-4": {
+      "name": "겨울 외투",
+      "t": "캐나다 몬트리올의 추운 겨울에는 두꺼운 외투와 모자를 입어요. 몸의 어느 부분을 따뜻하게 감쌌는지 살펴보세요."
+    },
+    "YOW-4b": {
+      "name": "화살무늬 띠",
+      "t": "캐나다 퀘벡에서 허리에 둘러 외투를 여미던 전통 띠예요. 여러 색의 실로 짠 화살 모양을 손가락으로 따라가 보세요.",
+      "url": "https://en.wikipedia.org/?curid=937070"
+    },
+    "LIS-4": {
+      "name": "마데이라 전통복",
+      "t": "포르투갈의 마데이라섬에서 전통 옷을 입은 소녀의 옛 사진이에요. 모자와 치마의 모양을 살펴보세요."
+    },
+    "LIS-4b": {
+      "name": "아조레스 망토",
+      "t": "포르투갈 아조레스 제도에서 여성들이 입던 긴 겉옷이에요. 머리를 덮는 커다란 후드가 앞으로 깊게 나와 있어요."
+    },
+    "MAD-4": {
+      "name": "플라멩코 공연복",
+      "t": "스페인 남쪽 안달루시아와 관련이 깊은 춤이에요. 물결처럼 퍼지는 치맛자락을 춤 동작에 활용해요."
+    },
+    "MAD-4b": {
+      "name": "발렌시아 축제복",
+      "t": "발렌시아의 불꽃 축제인 파야스에서 볼 수 있는 전통 옷차림이에요. 넓게 펼쳐진 치마의 무늬를 자세히 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=47632"
+    },
+    "FCO-4": {
+      "name": "보르미오 축제복",
+      "t": "이탈리아 북쪽 보르미오에서 파스콸리라는 봄 축제를 열 때 입는 옷이에요. 이탈리아의 전통 옷은 지역마다 달라요."
+    },
+    "FCO-4b": {
+      "name": "베네치아 가면",
+      "t": "베네치아 카니발에서는 가면을 쓰고 화려한 옷을 입기도 해요. 얼굴을 가린 두 가면의 색과 장식을 비교해 보세요.",
+      "url": "https://en.wikipedia.org/?curid=3645626"
+    },
+    "ATH-4": {
+      "name": "근위병 예복",
+      "t": "아테네에서 에브조네스 근위병이 행사를 할 때 입는 옷이에요. 하얀 주름치마 모양의 옷과 신발을 살펴보세요."
+    },
+    "ATH-4b": {
+      "name": "고대 그리스 키톤",
+      "t": "고대 그리스에서는 천을 잇고 허리를 묶어 키톤이라는 옷을 입었어요. 전차를 모는 사람의 조각에서 길게 내려오는 주름을 찾아보세요.",
+      "url": "https://www.metmuseum.org/essays/ancient-greek-dress"
+    },
+    "CDG-4": {
+      "name": "브르타뉴 전통복",
+      "t": "프랑스의 브르타뉴 지방에서는 레이스 머리 장식에 수놓은 옷을 입기도 해요. 캥페르 축제의 행렬을 살펴보세요."
+    },
+    "CDG-4b": {
+      "name": "마리니에르",
+      "t": "프랑스 해군의 옷에서 유래한 줄무늬 웃옷이에요. 오늘날에는 평소에 입는 옷으로도 볼 수 있어요.",
+      "url": "https://en.wikipedia.org/?curid=44571890"
+    },
+    "LHR-4": {
+      "name": "근위병 예복",
+      "t": "영국 왕실의 특별한 행사에서 근위병이 입는 옷이에요. 빨간 윗옷과 커다란 털모자가 눈에 띄어요."
+    },
+    "LHR-4b": {
+      "name": "스코틀랜드 킬트",
+      "t": "허리에 둘러 입는 주름진 옷이에요. 스코틀랜드에서는 타탄이라는 격자무늬 천으로 킬트를 만들기도 해요.",
+      "url": "https://www.visitscotland.com/things-to-do/culture-history/kilts-tartan"
+    },
+    "BRN-4": {
+      "name": "스위스의 옛 옷",
+      "t": "스위스의 전통 옷은 지역마다 달라요. 사진은 1939년에 찍은 모습이에요. 옷과 머리 장식을 살펴보세요."
+    },
+    "BRN-4b": {
+      "name": "아펜첼 전통복",
+      "t": "스위스 아펜첼 지역의 전통 옷을 입은 사람들을 담은 옛 엽서예요. 머리 장식과 앞치마의 모양을 살펴보세요."
+    },
+    "BER-4": {
+      "name": "바이에른 전통복",
+      "t": "독일 바이에른 지역의 축제에서는 가죽 반바지나 디른들이라는 드레스를 입기도 해요. 사진은 뮌헨의 모습이에요."
+    },
+    "BER-4b": {
+      "name": "방울 달린 모자",
+      "t": "독일 검은숲의 일부 마을에는 커다란 털방울을 달아 꾸민 전통 모자가 있어요. 사진에서는 무슨 색 방울이 보이나요?",
+      "url": "https://en.wikipedia.org/?curid=46383694"
+    },
+    "CPH-4": {
+      "name": "축제의 전통 옷",
+      "t": "덴마크 뢰도우레 축제에서 전시한 전통 옷이에요. 전통 옷은 민속춤 공연에서도 볼 수 있어요."
+    },
+    "CPH-4b": {
+      "name": "파뇌섬의 머리 장식",
+      "t": "덴마크 파뇌섬의 전통 옷을 입은 옛 사진이에요. 머리에 두른 천이 위쪽에서 어떻게 묶였는지 살펴보세요."
+    },
+    "ARN-4": {
+      "name": "전통을 살린 새 옷",
+      "t": "스웨덴의 전통 옷은 지역마다 달라요. 사진 속 음악가는 전통 옷에서 아이디어를 얻어 새로 만든 옷을 입고 있어요."
+    },
+    "ARN-4b": {
+      "name": "사미인의 옷",
+      "t": "스웨덴 북쪽 등 여러 지역에 사는 사미인들의 전통 옷이에요. 요크모크 시장의 행렬에서 옷 가장자리의 장식을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=697115"
+    },
+    "ICN-7": {
+      "name": "북촌 기와집"
+    },
+    "ICN-7b": {
+      "name": "낙안읍성 초가",
+      "t": "순천 낙안읍성에는 볏짚 등으로 지붕을 덮은 초가가 남아 있어요. 북촌의 기와지붕과 색과 모양을 비교해 보세요.",
+      "url": "https://en.wikipedia.org/?curid=19880120"
+    },
+    "PUS-7": {
+      "name": "제주 초가"
+    },
+    "PUS-7b": {
+      "name": "강릉 오죽헌",
+      "t": "강릉에 있는 조선 시대의 목조 주택이에요. 마루와 기둥, 지붕 끝을 찾아보세요. 제주 초가와 지붕 재료가 어떻게 다른가요?",
+      "url": "https://en.wikipedia.org/?curid=52080937"
+    },
+    "HND-7": {
+      "name": "합장 가옥"
+    },
+    "HND-7b": {
+      "name": "도시 상인의 집",
+      "t": "나고야의 상인 가족이 살던 마치야예요. 길을 향한 집 앞쪽에 나무 살이 촘촘히 서 있어요. 지금은 박물관으로 옮겨 보존하고 있어요.",
+      "url": "https://en.wikipedia.org/?curid=1481734"
+    },
+    "TPE-7": {
+      "name": "삼합원"
+    },
+    "TPE-7b": {
+      "name": "린씨 집과 정원",
+      "t": "반차오에 있는 린씨 가족의 옛집에는 커다란 정원이 있어요. 물가에 세운 정자에서 주변을 바라보면 무엇이 보일까요?",
+      "url": "https://en.wikipedia.org/?curid=32625048"
+    },
+    "PEK-7": {
+      "name": "사합원"
+    },
+    "PEK-7b": {
+      "name": "푸젠 토루",
+      "t": "중국 남쪽 푸젠에는 흙을 단단히 다져 만든 큰 집이 있어요. 여러 가족이 함께 살았어요. 사진에서 둥근 집과 네모난 집을 찾아보세요.",
+      "url": "https://whc.unesco.org/en/list/1113/"
+    },
+    "MNL-7": {
+      "name": "바하이 쿠보"
+    },
+    "MNL-7b": {
+      "name": "바하이 나 바토",
+      "t": "아래층에는 돌이나 벽돌을, 위층에는 나무를 많이 쓴 집이에요. 사진은 호세 리살이 살던 옛집을 다시 지은 기념관이에요.",
+      "url": "https://en.wikipedia.org/?curid=55325301"
+    },
+    "SIN-7": {
+      "name": "캄퐁 나무집"
+    },
+    "SIN-7b": {
+      "name": "숍하우스",
+      "t": "도시에는 아래층에서 장사하고 위층에 살 수 있도록 지은 집이 있어요. 거리 쪽으로 줄지어 이어지는 위층 창문을 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=1499523"
+    },
+    "DEL-7": {
+      "name": "하벨리"
+    },
+    "DEL-7b": {
+      "name": "날루케투",
+      "t": "인도 남쪽 케랄라의 전통 집이에요. 가운데에 하늘이 보이는 마당을 놓고 네 방향으로 건물을 이어요. 밖에서는 넓게 뻗은 지붕이 보여요.",
+      "url": "https://en.wikipedia.org/?curid=6755523"
+    },
+    "IST-7": {
+      "name": "사프란볼루 옛집"
+    },
+    "IST-7b": {
+      "name": "물가의 얄르",
+      "t": "이스탄불의 보스포루스 해협을 따라 물가에 지은 큰 집을 볼 수 있어요. 사진 속 여러 층의 창문에서 어떤 풍경이 보일까요?",
+      "url": "https://en.wikipedia.org/?curid=8426071"
+    },
+    "CAI-7": {
+      "name": "수하이미 집"
+    },
+    "CAI-7b": {
+      "name": "누비아 마을집",
+      "t": "아스완 근처 나일강 가에는 누비아 사람들의 집이 있어요. 사진에서 언덕을 따라 지은 집과 밝은 색으로 칠한 벽을 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=21101679"
+    },
+    "NBO-7": {
+      "name": "마사이 집"
+    },
+    "NBO-7b": {
+      "name": "라무의 스와힐리 집",
+      "t": "케냐 바닷가 라무의 옛집이에요. 벽 안쪽을 작은 선반처럼 파서 물건을 놓거나 장식을 했어요. 같은 모양이 몇 번씩 되풀이되나요?",
+      "url": "https://whc.unesco.org/en/list/1055/"
+    },
+    "SYD-7": {
+      "name": "연립주택"
+    },
+    "SYD-7b": {
+      "name": "퀸즐랜더",
+      "t": "오스트레일리아 퀸즐랜드에서 볼 수 있는 집이에요. 기둥으로 바닥을 높이고 집 앞에 지붕이 덮인 베란다를 두기도 해요.",
+      "url": "https://en.wikipedia.org/?curid=1786986"
+    },
+    "HNL-7": {
+      "name": "할레 필리"
+    },
+    "HNL-7b": {
+      "name": "엠마 왕비의 여름집",
+      "t": "하와이 왕국의 엠마 왕비가 지내던 여름집이에요. 집 앞에 늘어선 하얀 기둥과 그늘진 현관을 찾아보세요. 지금은 박물관이에요.",
+      "url": "https://en.wikipedia.org/?curid=1590378"
+    },
+    "GRU-7": {
+      "name": "파라티의 옛집"
+    },
+    "GRU-7b": {
+      "name": "원주민의 집 오카",
+      "t": "브라질의 일부 원주민 공동체가 나무로 뼈대를 세우고 잎으로 덮어 지은 집이에요. 사진은 전시된 집이에요. 지붕과 벽이 어떻게 이어지나요?",
+      "url": "https://en.wikipedia.org/?curid=51904131"
+    },
+    "EZE-7": {
+      "name": "카사 초리소"
+    },
+    "EZE-7b": {
+      "name": "콘벤티요",
+      "t": "부에노스아이레스에 여러 가족이 방을 나누어 빌리고 마당 등을 함께 쓰던 집이 있었어요. 옛 사진에서 여러 방을 잇는 통로를 찾아보세요."
+    },
+    "MEX-7": {
+      "name": "틀라코탈판의 집"
+    },
+    "MEX-7b": {
+      "name": "마야의 전통 집",
+      "t": "멕시코 유카탄에는 야자나무 잎 등으로 지붕을 덮은 마야의 전통 집이 있어요. 옛 사진에서 지붕이 벽보다 얼마나 높게 솟았는지 살펴보세요."
+    },
+    "JFK-7": {
+      "name": "뉴욕의 돌집"
+    },
+    "JFK-7b": {
+      "name": "버지니아 통나무집",
+      "t": "미국의 숲이 많은 지역에서는 통나무를 옆으로 눕혀 쌓은 집도 볼 수 있어요. 옛 사진 속 집 모서리에서 나무가 맞물린 자리를 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=639823"
+    },
+    "YOW-7": {
+      "name": "통나무집"
+    },
+    "YOW-7b": {
+      "name": "눈집 이글루",
+      "t": "캐나다 북극 지역의 일부 이누이트가 겨울 사냥을 떠날 때 등에 사용하던 집이에요. 단단한 눈덩이를 쌓아 둥글게 만들었어요. 옛 그림을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=167256"
+    },
+    "LIS-7": {
+      "name": "타일로 꾸민 집"
+    },
+    "LIS-7b": {
+      "name": "산타나 삼각집",
+      "t": "마데이라섬의 산타나에는 마른 풀로 지붕을 덮은 전통 농가가 있어요. 가파른 지붕이 양쪽 땅 가까이까지 내려와요.",
+      "url": "https://en.wikipedia.org/?curid=1616160"
+    },
+    "MAD-7": {
+      "name": "안달루시아 흰 집"
+    },
+    "MAD-7b": {
+      "name": "과딕스 동굴집",
+      "t": "스페인 남쪽 과딕스에는 언덕을 파서 만든 집이 있어요. 언덕 속에 방이 숨어 있어요. 바깥으로 나온 하얀 벽과 굴뚝을 찾아보세요."
+    },
+    "FCO-7": {
+      "name": "트룰리"
+    },
+    "FCO-7b": {
+      "name": "마테라의 돌집",
+      "t": "이탈리아 남쪽 마테라의 사시 지구에는 바위를 파고 그 앞에 돌을 쌓아 지은 집들이 있어요. 비탈길을 따라 건물이 어떻게 이어지는지 살펴보세요.",
+      "url": "https://whc.unesco.org/en/list/670/"
+    },
+    "ATH-7": {
+      "name": "섬마을 흰 집"
+    },
+    "ATH-7b": {
+      "name": "마니의 탑집",
+      "t": "그리스 남쪽 마니반도에는 가족을 지키기 위해 돌을 쌓아 탑처럼 높이 지은 집이 있어요. 두꺼운 벽과 작은 창을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=2697934"
+    },
+    "CDG-7": {
+      "name": "알자스 나무 뼈대 집"
+    },
+    "CDG-7b": {
+      "name": "프로방스 농가",
+      "t": "프랑스 남쪽 프로방스의 옛 농가를 마스라고 불러요. 단단한 돌벽과 기와지붕이 있는 집이에요. 알자스의 집과 벽 모양이 어떻게 다른가요?",
+      "url": "https://en.wikipedia.org/?curid=14706698"
+    },
+    "LHR-7": {
+      "name": "벽돌 연립주택"
+    },
+    "LHR-7b": {
+      "name": "시골의 큰 저택",
+      "t": "잉글랜드 도싯에는 튜더 시대에 지은 애설햄프턴 저택이 남아 있어요. 지붕의 삼각형과 벽에 나 있는 많은 창문을 찾아보세요.",
+      "url": "https://en.wikipedia.org/?curid=2347662"
+    },
+    "BRN-7": {
+      "name": "에멘탈 농가"
+    },
+    "BRN-7b": {
+      "name": "알프스 나무집",
+      "t": "스위스 산악 지역에서 볼 수 있는 샬레 양식의 집이에요. 나무로 만든 위층과 발코니, 그 위를 덮은 지붕을 살펴보세요.",
+      "url": "https://en.wikipedia.org/?curid=958171"
+    },
+    "BER-7": {
+      "name": "나무 뼈대 집"
+    },
+    "BER-7b": {
+      "name": "검은숲의 농가",
+      "t": "독일 남서부 검은숲 지역의 전통 농가예요. 커다란 지붕 아래에 가족이 사는 곳과 가축을 기르는 곳을 함께 두기도 했어요.",
+      "url": "https://en.wikipedia.org/?curid=38461203"
+    },
+    "CPH-7": {
+      "name": "유틀란트 농가"
+    },
+    "CPH-7b": {
+      "name": "스카겐 어부의 집",
+      "t": "덴마크 북쪽 바닷가 마을의 어부가 살던 집이에요. 사진 속 집은 야외박물관에 있어요. 노란 벽 사이를 가로지르는 나무 뼈대를 찾아보세요."
+    },
+    "ARN-7": {
+      "name": "빨간 나무집"
+    },
+    "ARN-7b": {
+      "name": "헬싱란드 농가",
+      "t": "스웨덴 헬싱란드에는 방 안을 그림과 무늬로 꾸민 큰 농가들이 남아 있어요. 사진에서는 긴 벽을 따라 늘어선 창문을 볼 수 있어요.",
+      "url": "https://whc.unesco.org/en/list/1282/"
     }
   }
 }
